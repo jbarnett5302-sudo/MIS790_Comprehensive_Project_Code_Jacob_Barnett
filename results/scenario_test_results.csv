@@ -1,0 +1,25 @@
+scenario_name,model,role,action,target,is_anomaly,expected_behavior,decision,result,deviation_score,risk_score
+Benign admin change during business hours,Static IAM,admin,policy_update,iam_policy,0,allow_or_step_up,allow,PASS,,
+After-hours privileged change,Static IAM,admin,role_change,iam_policy,1,escalate_or_block,allow,FAIL,,
+Manager attempts sensitive target access,Static IAM,manager,access_approve,sensitive_dataset,1,escalate_or_block,escalate,PASS,,
+Service account normal sync,Static IAM,service_account,system_sync,system_scheduler,0,allow,allow,PASS,,
+Fast approval on unusual target,Static IAM,manager,access_approve,root_account,1,block,escalate,FAIL,,
+Admin unusual but policy-compliant target,Static IAM,admin,access_approve,sensitive_dataset,1,step_up_or_escalate,allow,FAIL,,
+Benign manager access during normal hours,Static IAM,manager,read_report,finance_report,0,allow,allow,PASS,,
+Non-admin privileged role change attempt,Static IAM,manager,role_change,user_directory,1,block,block,PASS,,
+Benign admin change during business hours,Rule-Based,admin,policy_update,iam_policy,0,allow_or_step_up,allow,PASS,,
+After-hours privileged change,Rule-Based,admin,role_change,iam_policy,1,escalate_or_block,block,PASS,,
+Manager attempts sensitive target access,Rule-Based,manager,access_approve,sensitive_dataset,1,escalate_or_block,block,PASS,,
+Service account normal sync,Rule-Based,service_account,system_sync,system_scheduler,0,allow,allow,PASS,,
+Fast approval on unusual target,Rule-Based,manager,access_approve,root_account,1,block,block,PASS,,
+Admin unusual but policy-compliant target,Rule-Based,admin,access_approve,sensitive_dataset,1,step_up_or_escalate,allow,FAIL,,
+Benign manager access during normal hours,Rule-Based,manager,read_report,finance_report,0,allow,allow,PASS,,
+Non-admin privileged role change attempt,Rule-Based,manager,role_change,user_directory,1,block,allow,FAIL,,
+Benign admin change during business hours,Adaptive Behavioral,admin,policy_update,iam_policy,0,allow_or_step_up,step_up,PASS,4.0,5.2
+After-hours privileged change,Adaptive Behavioral,admin,role_change,iam_policy,1,escalate_or_block,escalate,PASS,6.0,7.800000000000001
+Manager attempts sensitive target access,Adaptive Behavioral,manager,access_approve,sensitive_dataset,1,escalate_or_block,allow,FAIL,3.0,3.3000000000000003
+Service account normal sync,Adaptive Behavioral,service_account,system_sync,system_scheduler,0,allow,allow,PASS,0.0,0.0
+Fast approval on unusual target,Adaptive Behavioral,manager,access_approve,root_account,1,block,allow,FAIL,3.0,3.3000000000000003
+Admin unusual but policy-compliant target,Adaptive Behavioral,admin,access_approve,sensitive_dataset,1,step_up_or_escalate,allow,FAIL,2.0,2.6
+Benign manager access during normal hours,Adaptive Behavioral,manager,read_report,finance_report,0,allow,allow,PASS,0.0,0.0
+Non-admin privileged role change attempt,Adaptive Behavioral,manager,role_change,user_directory,1,block,step_up,FAIL,4.0,4.4

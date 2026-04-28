@@ -1,0 +1,15 @@
+Metric,Value
+Total Streamed Events,700.0
+Average Latency (ms),0.009849285708176987
+95th Percentile Latency (ms),0.010805000329128229
+Max Latency (ms),0.029100000574544538
+Throughput (events/sec),101530.20529902884
+Accuracy,0.8971428571428571
+Precision,0.29347826086956524
+Detection Rate,0.7941176470588235
+F1 Score,0.42857142857142855
+False Positive Rate,0.09759759759759759
+True Positives,27.0
+True Negatives,601.0
+False Positives,65.0
+False Negatives,7.0

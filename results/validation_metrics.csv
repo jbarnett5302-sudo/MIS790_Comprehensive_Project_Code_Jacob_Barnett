@@ -1,0 +1,11 @@
+Metric,Value
+True Positives,41.0
+True Negatives,865.0
+False Positives,85.0
+False Negatives,9.0
+Accuracy,0.906
+Precision,0.3253968253968254
+Recall / Detection Rate,0.82
+F1 Score,0.4659090909090909
+False Positive Rate,0.08947368421052632
+True Negative Rate,0.9105263157894737

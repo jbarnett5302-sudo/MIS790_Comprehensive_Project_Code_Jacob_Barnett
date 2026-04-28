@@ -1,0 +1,9 @@
+scenario_name,Expected Behavior,Adaptive Decision,Rule-Based Decision,Static IAM Decision,Adaptive Result,Rule Result,Static Result
+Benign admin change during business hours,allow_or_step_up,step_up,allow,allow,PASS,PASS,PASS
+After-hours privileged change,escalate_or_block,escalate,block,allow,PASS,PASS,FAIL
+Manager attempts sensitive target access,escalate_or_block,allow,block,escalate,FAIL,PASS,PASS
+Service account normal sync,allow,allow,allow,allow,PASS,PASS,PASS
+Fast approval on unusual target,block,allow,block,escalate,FAIL,PASS,FAIL
+Admin unusual but policy-compliant target,step_up_or_escalate,allow,allow,allow,FAIL,FAIL,FAIL
+Benign manager access during normal hours,allow,allow,allow,allow,PASS,PASS,PASS
+Non-admin privileged role change attempt,block,step_up,allow,block,FAIL,FAIL,PASS

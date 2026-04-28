@@ -1,0 +1,4 @@
+model,FAIL,PASS,Pass Rate
+Adaptive Behavioral,4,4,0.5
+Rule-Based,2,6,0.75
+Static IAM,3,5,0.625

@@ -1,0 +1,4 @@
+Model,Accuracy,Precision,Recall / Detection Rate,F1 Score,False Positive Rate,True Positives,True Negatives,False Positives,False Negatives
+Static IAM,0.969,1.0,0.38,0.5507246376811594,0.0,19,950,0,31
+Rule-Based,0.724,0.15337423312883436,1.0,0.26595744680851063,0.2905263157894737,50,674,276,0
+Adaptive Behavioral,0.906,0.3253968253968254,0.82,0.4659090909090909,0.08947368421052632,41,865,85,9

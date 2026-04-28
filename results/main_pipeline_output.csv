@@ -1,0 +1,1001 @@
+event_id,timestamp,user_id,role,action,target,mfa_used,approval_time,is_anomaly,anomaly_type,source_ip,location,device_type,session_id,result,hour,date,deviation_score,risk_score,decision
+evt_a140bf780f72,2026-03-01 07:08:46,u6,service_account,token_issue,api_gateway,no,2,0,none,10.24.22.6,Unknown,server_instance,sess_7f5ffe3a75,success,7,2026-03-01,1,2.0,allow
+evt_604cc1c1d482,2026-03-01 09:03:50,u6,service_account,api_call,api_gateway,no,1,0,none,172.16.138.12,San Diego,server_instance,sess_cf551da2fd,success,9,2026-03-01,1,2.0,allow
+evt_fabe42e2d9b5,2026-03-01 10:17:43,u4,manager,read_report,team_portal,yes,5,0,none,10.12.239.64,San Diego,vpn_session,sess_830cfcdbec,success,10,2026-03-01,0,0.0,allow
+evt_0085b94dd7ee,2026-03-01 10:44:06,u5,service_account,token_issue,api_gateway,no,2,0,none,10.12.125.33,London,ci_cd_runner,sess_07bd34119a,success,10,2026-03-01,0,0.0,allow
+evt_b5f02589abd5,2026-03-01 11:01:02,u5,service_account,api_call,api_gateway,no,0,0,none,10.24.50.104,New York,api_client,sess_99e7459f67,success,11,2026-03-01,1,2.0,allow
+evt_8db7d8d5baeb,2026-03-01 11:20:33,u1,admin,access_approve,user_directory,no,9,0,none,172.16.235.222,New York,admin_workstation,sess_c40372cf82,success,11,2026-03-01,0,0.0,allow
+evt_51e9b605eb6e,2026-03-01 11:34:19,u6,service_account,system_sync,system_scheduler,no,0,0,none,10.12.61.18,London,server_instance,sess_70af9a64b2,success,11,2026-03-01,1,2.0,allow
+evt_99115f5765f4,2026-03-01 11:45:55,u3,manager,read_report,team_portal,no,13,0,none,172.16.149.180,Unknown,vpn_session,sess_bf94f78978,success,11,2026-03-01,0,0.0,allow
+evt_6983bd76f231,2026-03-01 12:17:53,u2,admin,token_issue,iam_policy,no,9,0,none,172.16.247.202,New York,admin_workstation,sess_ad74bac1b1,success,12,2026-03-01,0,0.0,allow
+evt_bfdaffb030c5,2026-03-01 12:18:39,u6,service_account,system_sync,backup_service,no,0,0,none,10.24.168.70,Los Angeles,server_instance,sess_898c70bdc1,success,12,2026-03-01,1,2.0,allow
+evt_33ec03d7fda0,2026-03-01 12:36:27,u4,manager,access_approve,team_portal,yes,9,0,none,172.16.223.227,Unknown,vpn_session,sess_f16a2220e0,success,12,2026-03-01,0,0.0,allow
+evt_1d11faaaf7f4,2026-03-01 13:05:31,u6,service_account,system_sync,backup_service,no,2,0,none,172.16.5.123,New York,server_instance,sess_9e17e846d9,success,13,2026-03-01,0,0.0,allow
+evt_c5adee07483a,2026-03-01 13:20:36,u3,manager,access_approve,internal_docs,no,4,0,none,192.168.113.213,San Diego,vpn_session,sess_11c9e36efc,success,13,2026-03-01,0,0.0,allow
+evt_24d7f6c2ccb4,2026-03-01 13:30:42,u6,service_account,system_sync,system_scheduler,no,0,0,none,192.168.84.155,San Diego,ci_cd_runner,sess_aaa3cde5a4,success,13,2026-03-01,1,2.0,allow
+evt_dc79794f34bb,2026-03-01 13:42:30,u3,manager,access_approve,finance_report,yes,13,0,none,10.24.39.74,San Diego,managed_laptop,sess_211836b7c7,success,13,2026-03-01,0,0.0,allow
+evt_c9ac0e8d8dfe,2026-03-01 13:42:36,u4,manager,access_approve,finance_report,yes,9,0,none,10.12.238.187,Austin,managed_laptop,sess_ddf554233b,success,13,2026-03-01,0,0.0,allow
+evt_539ee68b5fbb,2026-03-01 13:53:23,u4,manager,read_report,team_portal,yes,6,0,none,10.12.120.120,Los Angeles,managed_laptop,sess_213d0a3f38,success,13,2026-03-01,0,0.0,allow
+evt_b6441d0edd6d,2026-03-01 14:11:27,u4,manager,read_report,team_portal,yes,14,0,none,10.12.190.172,Los Angeles,managed_laptop,sess_2959d84211,success,14,2026-03-01,0,0.0,allow
+evt_2a62af63d5fa,2026-03-01 14:14:49,u3,manager,access_approve,team_portal,no,6,0,none,10.12.41.56,Unknown,vpn_session,sess_da41f17c47,success,14,2026-03-01,0,0.0,allow
+evt_d91df790b781,2026-03-01 14:27:13,u1,admin,policy_update,identity_console,yes,5,0,none,172.16.24.13,San Diego,vpn_session,sess_5d938f6175,success,14,2026-03-01,2,2.6,allow
+evt_c75913b4f31c,2026-03-01 14:30:04,u5,service_account,token_issue,api_gateway,no,1,0,none,192.168.209.196,Unknown,api_client,sess_616d22e330,success,14,2026-03-01,1,2.0,allow
+evt_8e2bd57ef627,2026-03-01 14:30:09,u6,service_account,token_issue,backup_service,no,2,0,none,10.24.159.188,Unknown,ci_cd_runner,sess_1d80525e65,success,14,2026-03-01,0,0.0,allow
+evt_850d74134302,2026-03-01 14:59:00,u2,admin,user_create,prod_db,yes,10,0,none,192.168.115.147,Unknown,admin_workstation,sess_901bf307df,success,14,2026-03-01,0,0.0,allow
+evt_91093e6c11e5,2026-03-01 15:01:36,u6,service_account,system_sync,backup_service,no,2,0,none,172.20.94.34,Unknown,ci_cd_runner,sess_72776cdafe,success,15,2026-03-01,0,0.0,allow
+evt_bf8d7ea466ec,2026-03-01 15:26:35,u3,manager,access_approve,team_portal,no,3,0,none,10.12.65.78,Austin,managed_laptop,sess_c2ce222d1f,success,15,2026-03-01,0,0.0,allow
+evt_a7b9211b7290,2026-03-01 15:42:10,u4,manager,team_update,internal_docs,yes,11,0,none,10.12.145.133,London,managed_laptop,sess_a56bf206cb,success,15,2026-03-01,0,0.0,allow
+evt_8a76c969c227,2026-03-01 15:49:18,u3,manager,read_report,finance_report,yes,7,0,none,172.16.96.50,Austin,managed_laptop,sess_9333a5dfee,success,15,2026-03-01,0,0.0,allow
+evt_b021e3285ba1,2026-03-01 15:49:18,u6,service_account,system_sync,api_gateway,no,1,0,none,172.16.101.57,Los Angeles,server_instance,sess_01ec5566cd,success,15,2026-03-01,1,2.0,allow
+evt_373e6202218e,2026-03-01 16:50:08,u2,admin,policy_update,identity_console,no,11,0,none,172.20.178.40,Austin,admin_workstation,sess_2b58055ffa,success,16,2026-03-01,2,2.6,allow
+evt_d651cd7ec24e,2026-03-01 17:09:12,u6,service_account,token_issue,system_scheduler,no,2,0,none,10.12.131.9,Austin,server_instance,sess_39924329b9,success,17,2026-03-01,0,0.0,allow
+evt_e76187e3d119,2026-03-01 17:15:48,u1,admin,access_approve,prod_db,yes,11,0,none,172.16.244.63,New York,admin_workstation,sess_50faf42c67,success,17,2026-03-01,0,0.0,allow
+evt_3ad13be25bfa,2026-03-01 17:35:29,u1,admin,policy_update,prod_db,yes,9,0,none,10.12.219.215,San Diego,managed_laptop,sess_33150c47bc,success,17,2026-03-01,2,2.6,allow
+evt_9b6f153e6b7b,2026-03-01 17:47:59,u2,admin,token_issue,user_directory,yes,11,0,none,10.24.194.2,New York,admin_workstation,sess_106a93d9e5,success,17,2026-03-01,2,2.6,allow
+evt_23ad7a77f0ab,2026-03-01 17:53:40,u3,manager,access_approve,internal_docs,yes,14,0,none,10.24.154.37,Unknown,vpn_session,sess_5b7d93a223,success,17,2026-03-01,0,0.0,allow
+evt_efc5ab3e2eb8,2026-03-01 17:59:17,u6,service_account,system_sync,system_scheduler,no,0,0,none,192.168.231.92,Unknown,api_client,sess_d3c60d24e3,success,17,2026-03-01,1,2.0,allow
+evt_cde54bfc6ede,2026-03-01 18:12:43,u2,admin,user_create,prod_db,yes,6,0,none,10.12.75.21,London,admin_workstation,sess_c8f686d087,success,18,2026-03-01,0,0.0,allow
+evt_e0cb592a16c0,2026-03-01 18:32:46,u5,service_account,token_issue,backup_service,no,1,0,none,192.168.225.44,Los Angeles,server_instance,sess_8a30c339bd,success,18,2026-03-01,1,2.0,allow
+evt_775a1b2d67bf,2026-03-01 18:42:12,u3,manager,access_approve,finance_report,yes,10,0,none,192.168.212.224,New York,managed_laptop,sess_a98ef55b9a,success,18,2026-03-01,0,0.0,allow
+evt_af2810f01a9b,2026-03-01 19:24:05,u1,admin,policy_update,iam_policy,yes,10,0,none,10.12.238.168,Unknown,managed_laptop,sess_3c2f4ec4ab,success,19,2026-03-01,5,6.5,escalate
+evt_3204aab3da73,2026-03-01 19:26:10,u5,service_account,token_issue,api_gateway,no,1,0,none,10.12.139.136,San Diego,server_instance,sess_54b91c9862,success,19,2026-03-01,2,4.0,step_up
+evt_80ef2f5da1a7,2026-03-01 19:52:07,u2,admin,access_approve,prod_db,no,4,0,none,172.20.40.5,Los Angeles,managed_laptop,sess_4a9bf151b1,success,19,2026-03-01,1,1.3,allow
+evt_ccecbbd3903c,2026-03-01 20:36:43,u1,admin,role_change,iam_policy,yes,5,0,none,10.12.74.54,Unknown,managed_laptop,sess_def1f76140,success,20,2026-03-01,5,6.5,escalate
+evt_05b82198eb5a,2026-03-02 01:11:05,u5,service_account,system_sync,api_gateway,no,0,0,none,192.168.122.180,London,api_client,sess_81e7ef6066,success,1,2026-03-02,2,4.0,step_up
+evt_39574d4e042f,2026-03-02 07:08:00,u2,admin,user_create,iam_policy,yes,8,0,none,172.20.183.157,London,vpn_session,sess_463edc1d0b,success,7,2026-03-02,1,1.3,allow
+evt_f86005d63349,2026-03-02 08:41:03,u5,service_account,token_issue,api_gateway,no,2,0,none,172.16.50.190,London,ci_cd_runner,sess_833b0ebb5f,success,8,2026-03-02,0,0.0,allow
+evt_55541afe27fe,2026-03-02 11:29:44,u1,admin,access_approve,prod_db,no,12,0,none,10.24.35.228,Los Angeles,admin_workstation,sess_2ddac1df85,success,11,2026-03-02,0,0.0,allow
+evt_e69c3242d0dc,2026-03-02 11:36:13,u1,admin,access_approve,prod_db,yes,6,0,none,10.24.17.29,New York,admin_workstation,sess_1887244a83,success,11,2026-03-02,0,0.0,allow
+evt_7311ff6701de,2026-03-02 11:46:53,u4,manager,read_report,team_portal,no,7,0,none,10.24.21.251,Austin,managed_laptop,sess_7c6a406215,success,11,2026-03-02,0,0.0,allow
+evt_8adcd239cd28,2026-03-02 11:48:17,u3,manager,access_approve,finance_report,no,14,0,none,172.16.75.104,San Diego,vpn_session,sess_31d2aac4e9,success,11,2026-03-02,0,0.0,allow
+evt_0ebc95c218c9,2026-03-02 11:53:30,u4,manager,access_approve,internal_docs,yes,4,0,none,172.16.91.33,San Diego,vpn_session,sess_cb21441a09,success,11,2026-03-02,0,0.0,allow
+evt_d237f8589b9f,2026-03-02 12:45:01,u3,manager,read_report,internal_docs,yes,12,0,none,172.16.221.53,Austin,managed_laptop,sess_8c1382b1a4,success,12,2026-03-02,0,0.0,allow
+evt_d085164bafb2,2026-03-02 12:46:57,u3,manager,team_update,finance_report,yes,5,0,none,172.20.193.81,London,managed_laptop,sess_602207a538,success,12,2026-03-02,0,0.0,allow
+evt_540b7a9ab4df,2026-03-02 12:49:39,u2,admin,token_issue,prod_db,no,10,0,none,192.168.121.73,London,managed_laptop,sess_7a177def76,success,12,2026-03-02,0,0.0,allow
+evt_37c16488a269,2026-03-02 12:56:45,u2,admin,policy_update,prod_db,yes,7,0,none,172.20.207.163,New York,managed_laptop,sess_844674da2b,success,12,2026-03-02,2,2.6,allow
+evt_547f19621e4f,2026-03-02 13:08:31,u1,admin,access_approve,prod_db,yes,10,0,none,172.20.24.106,Unknown,admin_workstation,sess_67a3d8afdf,success,13,2026-03-02,0,0.0,allow
+evt_7a0730029f20,2026-03-02 13:16:46,u5,service_account,token_issue,backup_service,no,1,0,none,172.20.81.209,Unknown,ci_cd_runner,sess_33e5574db9,success,13,2026-03-02,1,2.0,allow
+evt_cb62e9e6ebe9,2026-03-02 13:41:41,u1,admin,access_approve,user_directory,yes,6,0,none,192.168.245.101,London,admin_workstation,sess_80ad585377,success,13,2026-03-02,0,0.0,allow
+evt_608499599827,2026-03-02 13:48:38,u3,manager,read_report,internal_docs,no,9,0,none,10.12.48.170,New York,managed_laptop,sess_e18cac0842,success,13,2026-03-02,0,0.0,allow
+evt_82ee751193ec,2026-03-02 13:56:12,u1,admin,policy_update,prod_db,yes,4,0,none,192.168.229.5,New York,admin_workstation,sess_ddaf6b2d95,success,13,2026-03-02,2,2.6,allow
+evt_8b36fed7d23e,2026-03-02 13:57:49,u2,admin,token_issue,identity_console,yes,11,0,none,10.12.63.242,Los Angeles,managed_laptop,sess_aead497d60,success,13,2026-03-02,0,0.0,allow
+evt_abca88861f33,2026-03-02 14:03:25,u3,manager,read_report,finance_report,yes,9,0,none,10.12.153.80,San Diego,managed_laptop,sess_6fe657396e,success,14,2026-03-02,0,0.0,allow
+evt_7520c76a1fad,2026-03-02 14:37:21,u1,admin,access_approve,identity_console,no,2,0,none,172.20.47.105,Austin,managed_laptop,sess_6955ead32b,success,14,2026-03-02,0,0.0,allow
+evt_baef708f5911,2026-03-02 14:37:30,u3,manager,access_approve,team_portal,yes,3,0,none,192.168.133.4,Austin,vpn_session,sess_e727504c16,success,14,2026-03-02,0,0.0,allow
+evt_85c25a8783ea,2026-03-02 14:49:18,u4,manager,access_approve,finance_report,yes,13,0,none,172.16.8.30,Austin,vpn_session,sess_2de3909b94,success,14,2026-03-02,0,0.0,allow
+evt_4024922dc1e1,2026-03-02 14:58:04,u4,manager,team_update,internal_docs,yes,13,0,none,192.168.75.121,New York,vpn_session,sess_d75435d528,success,14,2026-03-02,0,0.0,allow
+evt_420accf34029,2026-03-02 15:04:00,u3,manager,access_approve,internal_docs,yes,11,0,none,10.12.41.101,London,managed_laptop,sess_420c8b3d50,success,15,2026-03-02,0,0.0,allow
+evt_a82c5dad695d,2026-03-02 15:09:08,u5,service_account,api_call,api_gateway,no,0,0,none,10.24.179.190,San Diego,ci_cd_runner,sess_21efaa88a3,success,15,2026-03-02,1,2.0,allow
+evt_bf47801fc8c1,2026-03-02 15:23:23,u4,manager,team_update,finance_report,yes,4,0,none,172.16.143.9,Los Angeles,vpn_session,sess_fd0fe1472a,success,15,2026-03-02,0,0.0,allow
+evt_2206c106cbec,2026-03-02 15:30:56,u4,manager,team_update,team_portal,yes,13,0,none,10.24.108.219,New York,managed_laptop,sess_39b1c1e436,success,15,2026-03-02,0,0.0,allow
+evt_1e0db2e185e2,2026-03-02 15:47:58,u3,manager,access_approve,finance_report,yes,9,0,none,192.168.183.243,Unknown,managed_laptop,sess_42961cfe9f,success,15,2026-03-02,0,0.0,allow
+evt_70c9cb8f1f5e,2026-03-02 16:02:09,u5,service_account,system_sync,api_gateway,no,2,0,none,10.12.76.137,Unknown,ci_cd_runner,sess_1846e92edc,success,16,2026-03-02,0,0.0,allow
+evt_0303d42c5bb7,2026-03-02 16:03:25,u4,manager,read_report,internal_docs,yes,3,0,none,172.16.118.220,London,vpn_session,sess_cdb8bea2b3,success,16,2026-03-02,0,0.0,allow
+evt_2b5c87533033,2026-03-02 16:09:42,u5,service_account,system_sync,backup_service,no,1,0,none,192.168.141.59,Austin,server_instance,sess_5160555968,success,16,2026-03-02,1,2.0,allow
+evt_e3a344170486,2026-03-02 16:15:33,u1,admin,token_issue,prod_db,yes,3,0,none,192.168.124.141,Austin,managed_laptop,sess_9bda5b6c2e,success,16,2026-03-02,0,0.0,allow
+evt_ec5e6262da21,2026-03-02 16:18:09,u4,manager,team_update,team_portal,no,7,0,none,10.24.225.84,London,vpn_session,sess_b6c0fb2d32,success,16,2026-03-02,0,0.0,allow
+evt_c01ea8e08119,2026-03-02 16:53:20,u1,admin,policy_update,prod_db,yes,2,0,none,172.16.112.174,Unknown,admin_workstation,sess_601c284762,success,16,2026-03-02,2,2.6,allow
+evt_f84f6fb8714e,2026-03-02 16:55:52,u1,admin,user_create,iam_policy,yes,8,0,none,172.20.225.148,San Diego,managed_laptop,sess_2bfbe0e9dc,success,16,2026-03-02,2,2.6,allow
+evt_27e84a255e6f,2026-03-02 17:16:50,u3,manager,access_approve,team_portal,yes,12,0,none,10.12.68.85,Unknown,managed_laptop,sess_8ba9dac93b,success,17,2026-03-02,0,0.0,allow
+evt_baad9f1058d1,2026-03-02 17:18:34,u6,service_account,token_issue,backup_service,no,0,0,none,192.168.91.42,London,api_client,sess_21c7243491,success,17,2026-03-02,1,2.0,allow
+evt_13b60f15a259,2026-03-02 17:26:41,u5,service_account,system_sync,system_scheduler,no,0,0,none,172.20.177.237,London,api_client,sess_073cd1ab3f,success,17,2026-03-02,1,2.0,allow
+evt_6a3417820f1e,2026-03-02 17:34:52,u6,service_account,api_call,backup_service,no,2,0,none,172.16.255.48,London,ci_cd_runner,sess_b6a64e3ba5,success,17,2026-03-02,0,0.0,allow
+evt_6a2057af0368,2026-03-02 17:43:15,u3,manager,team_update,internal_docs,yes,5,0,none,10.12.196.55,Austin,vpn_session,sess_fe671dcf87,success,17,2026-03-02,0,0.0,allow
+evt_9a212939dfbd,2026-03-02 17:46:07,u1,admin,user_create,iam_policy,yes,4,0,none,192.168.68.188,London,admin_workstation,sess_bffabf3a84,success,17,2026-03-02,2,2.6,allow
+evt_b34b9eadeb0c,2026-03-02 18:07:18,u6,service_account,token_issue,system_scheduler,no,0,0,none,172.16.143.231,Los Angeles,api_client,sess_079d2c52cd,success,18,2026-03-02,1,2.0,allow
+evt_77c079daf34d,2026-03-02 18:23:34,u6,service_account,api_call,api_gateway,no,1,0,none,192.168.70.239,London,server_instance,sess_1f41de1b95,success,18,2026-03-02,1,2.0,allow
+evt_f9837147f01c,2026-03-02 18:52:19,u3,manager,team_update,internal_docs,no,15,0,none,172.20.119.24,Los Angeles,vpn_session,sess_83dbbb9f26,success,18,2026-03-02,0,0.0,allow
+evt_69522b40cf7a,2026-03-02 19:12:41,u5,service_account,system_sync,system_scheduler,no,0,0,none,10.12.242.116,Los Angeles,server_instance,sess_cd71663e69,success,19,2026-03-02,2,4.0,step_up
+evt_ce5beeb997eb,2026-03-02 19:28:17,u6,service_account,token_issue,system_scheduler,no,1,0,none,10.12.21.103,Unknown,ci_cd_runner,sess_48d8ad67a8,success,19,2026-03-02,2,4.0,step_up
+evt_b720f82533c5,2026-03-02 19:36:34,u2,admin,token_issue,iam_policy,yes,2,0,none,172.20.91.138,Los Angeles,vpn_session,sess_48bf3f6ad0,success,19,2026-03-02,1,1.3,allow
+evt_39db61c2d8dc,2026-03-02 19:44:43,u6,service_account,api_call,system_scheduler,no,2,0,none,172.16.90.67,San Diego,api_client,sess_e478e42719,success,19,2026-03-02,1,2.0,allow
+evt_6bd5a90e35f4,2026-03-02 20:26:31,u1,admin,access_approve,identity_console,no,5,0,none,10.24.92.239,New York,managed_laptop,sess_6a85c6b9f5,success,20,2026-03-02,1,1.3,allow
+evt_1c5da7284e7c,2026-03-02 20:28:01,u6,service_account,system_sync,api_gateway,no,1,0,none,10.24.2.55,Unknown,api_client,sess_c6f8c5849c,success,20,2026-03-02,2,4.0,step_up
+evt_ac22028069fc,2026-03-02 22:12:41,u4,manager,role_change,iam_policy,no,1,1,high_risk_action,172.20.211.114,San Diego,vpn_session,sess_77e3fb9d7b,success,22,2026-03-02,6,6.6000000000000005,escalate
+evt_d0cd0b5c633d,2026-03-03 02:35:46,u2,admin,token_issue,prod_db,no,0,1,fast_approval,10.24.107.190,Austin,managed_laptop,sess_3d3d8fef12,success,2,2026-03-03,2,2.6,allow
+evt_be9a42823cec,2026-03-03 03:09:32,u5,service_account,token_issue,backup_service,no,1,0,none,172.20.126.189,Austin,api_client,sess_a7378b13cc,success,3,2026-03-03,2,4.0,step_up
+evt_828df81ddf55,2026-03-03 04:21:40,u5,service_account,system_sync,system_scheduler,no,0,0,none,172.16.21.59,London,server_instance,sess_b2f9521ae3,success,4,2026-03-03,2,4.0,step_up
+evt_26930354aa4d,2026-03-03 05:17:52,u6,service_account,api_call,system_scheduler,no,1,0,none,10.12.223.61,Austin,ci_cd_runner,sess_4f190de98b,success,5,2026-03-03,2,4.0,step_up
+evt_994d0d9bac18,2026-03-03 08:06:30,u6,service_account,system_sync,system_scheduler,no,1,0,none,172.16.202.165,Los Angeles,ci_cd_runner,sess_8965d735c6,success,8,2026-03-03,1,2.0,allow
+evt_f3eb659db1bd,2026-03-03 08:27:37,u5,service_account,api_call,api_gateway,no,2,0,none,172.20.168.199,Unknown,ci_cd_runner,sess_fb4fc2ded3,success,8,2026-03-03,0,0.0,allow
+evt_06a1e43b2c44,2026-03-03 08:48:31,u5,service_account,token_issue,system_scheduler,no,1,0,none,172.20.109.161,Los Angeles,ci_cd_runner,sess_787634a92c,success,8,2026-03-03,1,2.0,allow
+evt_27cf645b1af7,2026-03-03 09:49:39,u5,service_account,system_sync,backup_service,no,2,0,none,192.168.182.139,San Diego,api_client,sess_f4b5804ab6,success,9,2026-03-03,0,0.0,allow
+evt_ed52bccefd35,2026-03-03 10:07:38,u5,service_account,api_call,backup_service,no,0,0,none,172.20.28.198,Los Angeles,api_client,sess_1c3f7ad1b6,success,10,2026-03-03,1,2.0,allow
+evt_b7a5b90895cc,2026-03-03 10:18:04,u2,admin,policy_update,identity_console,no,5,0,none,10.24.246.67,London,admin_workstation,sess_b7ba870cf4,success,10,2026-03-03,2,2.6,allow
+evt_2a058f328686,2026-03-03 11:15:53,u2,admin,user_create,prod_db,yes,5,0,none,172.16.120.217,New York,managed_laptop,sess_a7dda1fabd,success,11,2026-03-03,0,0.0,allow
+evt_607386799a57,2026-03-03 12:06:08,u4,manager,read_report,team_portal,yes,3,0,none,192.168.204.201,Austin,managed_laptop,sess_546e2f95ab,success,12,2026-03-03,0,0.0,allow
+evt_ae6734c5162d,2026-03-03 12:21:38,u3,manager,read_report,finance_report,yes,10,0,none,10.24.47.83,Austin,vpn_session,sess_24e4e6231d,success,12,2026-03-03,0,0.0,allow
+evt_f3b864f26f48,2026-03-03 12:23:37,u2,admin,policy_update,user_directory,no,11,0,none,10.24.234.224,Unknown,managed_laptop,sess_65a4936389,success,12,2026-03-03,4,5.2,step_up
+evt_a94a7f955c97,2026-03-03 12:24:38,u3,manager,read_report,finance_report,yes,7,0,none,172.20.96.28,New York,managed_laptop,sess_85319ccc8f,success,12,2026-03-03,0,0.0,allow
+evt_0cc55d6f5dab,2026-03-03 12:37:44,u3,manager,team_update,team_portal,yes,7,0,none,10.12.245.78,San Diego,managed_laptop,sess_3a98b3c40e,success,12,2026-03-03,0,0.0,allow
+evt_54995cc03f35,2026-03-03 12:41:19,u4,manager,team_update,team_portal,yes,14,0,none,172.16.31.153,Unknown,managed_laptop,sess_91bbae2dfc,success,12,2026-03-03,0,0.0,allow
+evt_f89172767db5,2026-03-03 13:16:31,u1,admin,role_change,user_directory,yes,6,0,none,10.12.105.132,Unknown,managed_laptop,sess_581bb8862c,success,13,2026-03-03,2,2.6,allow
+evt_f1e15f9ad577,2026-03-03 13:30:58,u4,manager,access_approve,team_portal,yes,4,0,none,10.12.64.164,Austin,vpn_session,sess_c8629a3600,success,13,2026-03-03,0,0.0,allow
+evt_c65d9afbb0bb,2026-03-03 13:35:47,u4,manager,read_report,internal_docs,yes,12,0,none,172.16.189.52,Austin,managed_laptop,sess_c2ac09a39a,success,13,2026-03-03,0,0.0,allow
+evt_b65f214c2f42,2026-03-03 14:12:50,u2,admin,policy_update,identity_console,yes,2,0,none,192.168.127.12,Los Angeles,admin_workstation,sess_d6458ea4dc,success,14,2026-03-03,2,2.6,allow
+evt_ad9fc3872c24,2026-03-03 14:20:05,u6,service_account,system_sync,api_gateway,no,1,0,none,172.16.79.53,New York,api_client,sess_025c8b503e,success,14,2026-03-03,1,2.0,allow
+evt_3616c95b766a,2026-03-03 14:23:13,u2,admin,token_issue,user_directory,yes,10,0,none,10.12.25.162,Unknown,managed_laptop,sess_814a4bf2e0,success,14,2026-03-03,2,2.6,allow
+evt_a3e1fab1cce5,2026-03-03 15:32:38,u1,admin,policy_update,iam_policy,yes,5,0,none,10.24.186.124,Unknown,admin_workstation,sess_690c541d5c,success,15,2026-03-03,4,5.2,step_up
+evt_84287771b34c,2026-03-03 15:42:26,u5,service_account,api_call,backup_service,no,2,0,none,192.168.243.204,Unknown,ci_cd_runner,sess_d6721e5c7d,success,15,2026-03-03,0,0.0,allow
+evt_5e60e3689921,2026-03-03 15:43:52,u3,manager,team_update,internal_docs,yes,6,0,none,172.16.133.100,Unknown,vpn_session,sess_c9bed62aae,success,15,2026-03-03,0,0.0,allow
+evt_1712c40d6b86,2026-03-03 16:27:29,u5,service_account,api_call,system_scheduler,no,1,0,none,10.24.3.150,London,server_instance,sess_1c30d85ece,success,16,2026-03-03,1,2.0,allow
+evt_f424f0ab665e,2026-03-03 17:51:06,u6,service_account,api_call,api_gateway,no,0,0,none,172.20.120.96,New York,api_client,sess_ac9e70edb5,success,17,2026-03-03,1,2.0,allow
+evt_1ba762c1aff6,2026-03-03 18:35:55,u3,manager,read_report,team_portal,yes,7,0,none,172.20.210.223,London,managed_laptop,sess_3249e1d9ae,success,18,2026-03-03,0,0.0,allow
+evt_de28ec60fa41,2026-03-03 19:17:20,u2,admin,token_issue,prod_db,yes,6,0,none,172.16.157.88,Austin,managed_laptop,sess_efe1d11dd1,success,19,2026-03-03,1,1.3,allow
+evt_58bb728adecd,2026-03-03 21:23:47,u6,service_account,system_sync,api_gateway,no,2,0,none,10.12.254.83,New York,api_client,sess_46a6da0555,success,21,2026-03-03,1,2.0,allow
+evt_c7c66db606e2,2026-03-03 22:50:41,u1,admin,role_change,root_account,no,0,1,high_risk_action,10.12.186.100,London,admin_workstation,sess_7840680d5b,success,22,2026-03-03,6,7.800000000000001,escalate
+evt_c9c6781341be,2026-03-04 02:18:54,u4,manager,role_change,root_account,no,1,1,unusual_target,10.12.225.218,Los Angeles,managed_laptop,sess_6750e38045,success,2,2026-03-04,6,6.6000000000000005,escalate
+evt_faad08a6a2c5,2026-03-04 03:40:18,u4,manager,read_report,iam_policy,no,0,1,fast_approval,172.20.24.231,London,vpn_session,sess_3b56e531b8,success,3,2026-03-04,4,4.4,step_up
+evt_480a2e285fd6,2026-03-04 03:52:27,u5,service_account,api_call,system_scheduler,no,2,0,none,10.24.16.128,New York,api_client,sess_48381dff74,success,3,2026-03-04,1,2.0,allow
+evt_c8e04b198ef3,2026-03-04 05:11:27,u2,admin,policy_update,root_account,no,0,1,fast_approval,10.12.76.5,Unknown,admin_workstation,sess_a3a1dffb13,success,5,2026-03-04,6,7.800000000000001,escalate
+evt_f141fe67b14a,2026-03-04 06:17:51,u6,service_account,system_sync,backup_service,no,2,0,none,172.16.174.111,Unknown,ci_cd_runner,sess_4023f80180,success,6,2026-03-04,1,2.0,allow
+evt_4fc5533a7b87,2026-03-04 06:28:17,u6,service_account,system_sync,api_gateway,no,0,0,none,10.12.117.138,London,api_client,sess_b224319902,success,6,2026-03-04,2,4.0,step_up
+evt_08533343668b,2026-03-04 06:28:33,u5,service_account,token_issue,system_scheduler,no,2,0,none,10.24.74.237,San Diego,server_instance,sess_08987ea00f,success,6,2026-03-04,1,2.0,allow
+evt_314d41b67281,2026-03-04 06:40:48,u6,service_account,token_issue,api_gateway,no,2,0,none,172.16.167.151,San Diego,server_instance,sess_f3d4cf2503,success,6,2026-03-04,1,2.0,allow
+evt_fcb58a178c0c,2026-03-04 07:51:34,u6,service_account,api_call,backup_service,no,2,0,none,172.16.250.219,Austin,server_instance,sess_40ffd9f954,success,7,2026-03-04,1,2.0,allow
+evt_43cdbef768ac,2026-03-04 09:09:24,u6,service_account,api_call,api_gateway,no,1,0,none,10.12.128.117,San Diego,ci_cd_runner,sess_383831c3d2,success,9,2026-03-04,1,2.0,allow
+evt_24b5b62eabda,2026-03-04 09:12:04,u3,manager,read_report,finance_report,yes,13,0,none,10.12.182.94,New York,managed_laptop,sess_9928e06055,success,9,2026-03-04,0,0.0,allow
+evt_42320f722826,2026-03-04 09:16:39,u3,manager,team_update,internal_docs,no,14,0,none,192.168.240.249,London,vpn_session,sess_4f39e5160c,success,9,2026-03-04,0,0.0,allow
+evt_056de5a8ccec,2026-03-04 10:49:09,u2,admin,access_approve,iam_policy,no,2,0,none,10.24.232.202,Los Angeles,admin_workstation,sess_656f36f6d9,success,10,2026-03-04,0,0.0,allow
+evt_048bfddda9f3,2026-03-04 10:56:05,u3,manager,team_update,team_portal,no,3,0,none,10.12.12.111,Los Angeles,managed_laptop,sess_7f357b450e,success,10,2026-03-04,0,0.0,allow
+evt_f940e95ed46d,2026-03-04 11:01:30,u1,admin,policy_update,prod_db,no,4,0,none,10.24.108.95,New York,managed_laptop,sess_a607e59cac,success,11,2026-03-04,2,2.6,allow
+evt_6db6dc3b537a,2026-03-04 11:15:24,u4,manager,read_report,internal_docs,no,11,0,none,192.168.126.142,Los Angeles,vpn_session,sess_cc356d1cdf,success,11,2026-03-04,0,0.0,allow
+evt_d024979174cd,2026-03-04 11:17:32,u4,manager,read_report,team_portal,no,3,0,none,10.24.217.152,New York,managed_laptop,sess_88e002de8a,success,11,2026-03-04,0,0.0,allow
+evt_51587f4df4db,2026-03-04 11:41:03,u4,manager,access_approve,finance_report,yes,5,0,none,172.16.101.106,Austin,managed_laptop,sess_5083a91982,success,11,2026-03-04,0,0.0,allow
+evt_2347d7160f29,2026-03-04 11:43:54,u2,admin,policy_update,iam_policy,yes,2,0,none,172.20.203.31,San Diego,vpn_session,sess_80b1ee778b,success,11,2026-03-04,2,2.6,allow
+evt_bea0d83379fd,2026-03-04 11:48:40,u4,manager,read_report,team_portal,no,9,0,none,192.168.247.37,London,managed_laptop,sess_fd32e9805b,success,11,2026-03-04,0,0.0,allow
+evt_7a743420cce1,2026-03-04 11:51:26,u5,service_account,token_issue,system_scheduler,no,2,0,none,172.20.83.173,Los Angeles,api_client,sess_c46194e0f3,success,11,2026-03-04,0,0.0,allow
+evt_ee01b079b755,2026-03-04 11:52:32,u3,manager,access_approve,internal_docs,no,13,0,none,172.16.120.165,Unknown,managed_laptop,sess_f6b7b378b4,success,11,2026-03-04,0,0.0,allow
+evt_a435b0f85afb,2026-03-04 11:58:58,u5,service_account,system_sync,system_scheduler,no,0,0,none,192.168.59.102,New York,ci_cd_runner,sess_8bd050e039,success,11,2026-03-04,1,2.0,allow
+evt_4007ae59a8ed,2026-03-04 12:24:27,u3,manager,access_approve,finance_report,no,5,0,none,10.24.128.129,New York,vpn_session,sess_1ee6a558b7,success,12,2026-03-04,0,0.0,allow
+evt_12a41d6c2ad5,2026-03-04 12:24:39,u3,manager,read_report,internal_docs,yes,10,0,none,192.168.100.60,Los Angeles,managed_laptop,sess_37e35d5926,success,12,2026-03-04,0,0.0,allow
+evt_fd5c9d95dd1d,2026-03-04 12:44:59,u3,manager,team_update,internal_docs,yes,11,0,none,10.24.245.182,New York,vpn_session,sess_ecaeffb7f6,success,12,2026-03-04,0,0.0,allow
+evt_46ec59cc8d01,2026-03-04 12:53:48,u3,manager,team_update,internal_docs,no,12,0,none,10.12.48.194,Unknown,managed_laptop,sess_18dadf4f1a,success,12,2026-03-04,0,0.0,allow
+evt_e62fd164230f,2026-03-04 13:33:55,u1,admin,token_issue,identity_console,yes,8,0,none,10.24.25.204,San Diego,admin_workstation,sess_0651dadd26,success,13,2026-03-04,0,0.0,allow
+evt_530508a8c414,2026-03-04 13:52:18,u4,manager,read_report,team_portal,yes,7,0,none,192.168.209.41,London,vpn_session,sess_db9a44acce,success,13,2026-03-04,0,0.0,allow
+evt_1e6533e5c612,2026-03-04 13:55:24,u3,manager,read_report,internal_docs,yes,12,0,none,10.24.217.52,New York,vpn_session,sess_b1f9f91df1,success,13,2026-03-04,0,0.0,allow
+evt_2c813b7c8afc,2026-03-04 14:07:24,u4,manager,team_update,team_portal,yes,14,0,none,10.24.16.15,New York,managed_laptop,sess_ceea6da900,success,14,2026-03-04,0,0.0,allow
+evt_9cf5d20e5a6c,2026-03-04 14:13:34,u3,manager,read_report,finance_report,yes,4,0,none,10.24.170.24,Los Angeles,vpn_session,sess_c612a62c24,success,14,2026-03-04,0,0.0,allow
+evt_49e099502436,2026-03-04 14:34:56,u3,manager,team_update,team_portal,no,10,0,none,192.168.124.125,Unknown,managed_laptop,sess_7763209d0a,success,14,2026-03-04,0,0.0,allow
+evt_44f24e530b38,2026-03-04 14:36:26,u5,service_account,api_call,backup_service,no,2,0,none,172.16.54.129,Austin,api_client,sess_be4f018d0c,success,14,2026-03-04,0,0.0,allow
+evt_d3c5136ece56,2026-03-04 15:01:01,u4,manager,team_update,team_portal,yes,9,0,none,172.16.245.94,Unknown,managed_laptop,sess_b007541a8a,success,15,2026-03-04,0,0.0,allow
+evt_6d409e3e7a27,2026-03-04 15:01:44,u3,manager,team_update,finance_report,yes,5,0,none,192.168.247.145,New York,vpn_session,sess_5cacee60cf,success,15,2026-03-04,0,0.0,allow
+evt_3f0bc575a985,2026-03-04 15:03:52,u1,admin,role_change,user_directory,yes,7,0,none,10.24.43.225,Unknown,managed_laptop,sess_da634b8ba9,success,15,2026-03-04,2,2.6,allow
+evt_310c12a19c1f,2026-03-04 15:04:34,u4,manager,access_approve,internal_docs,yes,12,0,none,192.168.252.170,London,vpn_session,sess_ab21b73eca,success,15,2026-03-04,0,0.0,allow
+evt_d5dd23d42883,2026-03-04 15:04:56,u3,manager,team_update,internal_docs,no,5,0,none,172.20.221.186,London,vpn_session,sess_b55eaaf29e,success,15,2026-03-04,0,0.0,allow
+evt_19b560c0390e,2026-03-04 15:11:06,u6,service_account,token_issue,api_gateway,no,1,0,none,10.24.134.51,Austin,api_client,sess_ad4a65bccd,success,15,2026-03-04,1,2.0,allow
+evt_33b7bfcabd43,2026-03-04 15:37:47,u4,manager,access_approve,team_portal,no,13,0,none,10.24.174.240,New York,vpn_session,sess_250deabb07,success,15,2026-03-04,0,0.0,allow
+evt_a610c06f8b63,2026-03-04 15:51:48,u3,manager,read_report,team_portal,yes,3,0,none,10.24.17.151,San Diego,vpn_session,sess_aa605f3324,success,15,2026-03-04,0,0.0,allow
+evt_8e42271ae696,2026-03-04 15:58:42,u3,manager,access_approve,internal_docs,yes,14,0,none,10.24.170.196,Unknown,vpn_session,sess_7e3bcdd394,success,15,2026-03-04,0,0.0,allow
+evt_1e30f946c940,2026-03-04 16:13:35,u1,admin,token_issue,identity_console,yes,10,0,none,10.24.75.157,Austin,vpn_session,sess_3f806a823c,success,16,2026-03-04,0,0.0,allow
+evt_c8721ed120e7,2026-03-04 16:13:52,u1,admin,policy_update,iam_policy,yes,7,0,none,172.20.163.235,New York,admin_workstation,sess_7a7f327d2a,success,16,2026-03-04,4,5.2,step_up
+evt_c169751fee3d,2026-03-04 16:15:35,u1,admin,token_issue,identity_console,yes,2,0,none,172.20.114.111,Austin,admin_workstation,sess_162fd2e507,success,16,2026-03-04,0,0.0,allow
+evt_22308b9cd6d2,2026-03-04 16:16:48,u3,manager,read_report,internal_docs,yes,13,0,none,172.20.208.194,Austin,vpn_session,sess_f812aedb8f,success,16,2026-03-04,0,0.0,allow
+evt_68661cff5dc4,2026-03-04 16:45:01,u3,manager,access_approve,internal_docs,yes,4,0,none,192.168.17.185,Unknown,vpn_session,sess_89b8bd8a2f,success,16,2026-03-04,0,0.0,allow
+evt_b5ab99462a88,2026-03-04 16:57:56,u1,admin,token_issue,user_directory,yes,9,0,none,172.16.178.136,Austin,managed_laptop,sess_306de65a09,success,16,2026-03-04,0,0.0,allow
+evt_dbf9e7baa04b,2026-03-04 17:30:02,u2,admin,policy_update,iam_policy,yes,6,0,none,172.20.142.120,London,vpn_session,sess_f506349a81,success,17,2026-03-04,2,2.6,allow
+evt_0a763a483c24,2026-03-04 18:01:04,u4,manager,read_report,team_portal,yes,11,0,none,172.20.150.236,Austin,managed_laptop,sess_572a634a10,success,18,2026-03-04,0,0.0,allow
+evt_6de35a98aa27,2026-03-04 18:27:59,u5,service_account,system_sync,backup_service,no,1,0,none,172.20.130.159,Unknown,api_client,sess_7e5240eab1,success,18,2026-03-04,1,2.0,allow
+evt_8984b77b0bdb,2026-03-04 19:22:28,u2,admin,policy_update,prod_db,no,11,0,none,172.16.114.109,Unknown,managed_laptop,sess_2a49dab0d6,success,19,2026-03-04,3,3.9000000000000004,allow
+evt_9b583138cf1e,2026-03-04 19:55:20,u6,service_account,system_sync,system_scheduler,no,0,0,none,10.12.198.248,London,ci_cd_runner,sess_ca12ae73eb,success,19,2026-03-04,2,4.0,step_up
+evt_0c5b4378ab6f,2026-03-04 21:21:55,u6,service_account,token_issue,system_scheduler,no,0,0,none,172.16.44.90,Unknown,ci_cd_runner,sess_ea94a9228a,success,21,2026-03-04,2,4.0,step_up
+evt_f175ecb705cd,2026-03-04 21:46:55,u5,service_account,system_sync,system_scheduler,no,1,0,none,192.168.3.155,San Diego,server_instance,sess_bda6fdc412,success,21,2026-03-04,2,4.0,step_up
+evt_9ed34744f75e,2026-03-05 00:26:37,u2,admin,policy_update,sensitive_dataset,no,0,1,high_risk_action,172.16.204.73,Unknown,vpn_session,sess_67919d6dfa,success,0,2026-03-05,6,7.800000000000001,escalate
+evt_bb7185341ca9,2026-03-05 00:35:44,u6,service_account,token_issue,identity_console,no,0,1,burst_behavior,10.12.2.85,Austin,ci_cd_runner,sess_e83c2d7435,success,0,2026-03-05,4,8.0,block
+evt_40c122e4ef23,2026-03-05 01:42:19,u2,admin,policy_update,root_account,no,0,1,fast_approval,172.16.21.200,Austin,managed_laptop,sess_7a13b21a75,success,1,2026-03-05,6,7.800000000000001,escalate
+evt_27e976aeddd8,2026-03-05 03:53:04,u6,service_account,token_issue,api_gateway,no,0,1,burst_behavior,10.24.29.183,New York,api_client,sess_09e535a6ae,success,3,2026-03-05,2,4.0,step_up
+evt_f114e6c2cac7,2026-03-05 04:25:48,u4,manager,access_approve,sensitive_dataset,no,3,1,unusual_target,10.12.29.167,Unknown,managed_laptop,sess_769db25165,success,4,2026-03-05,3,3.3000000000000003,allow
+evt_c66b0acfca57,2026-03-05 04:38:17,u6,service_account,system_sync,backup_service,no,0,0,none,10.24.95.252,Los Angeles,server_instance,sess_82fb9f8e4b,success,4,2026-03-05,2,4.0,step_up
+evt_3c395415494a,2026-03-05 08:48:12,u5,service_account,token_issue,system_scheduler,no,1,0,none,10.24.31.138,Los Angeles,api_client,sess_26d63c5351,success,8,2026-03-05,1,2.0,allow
+evt_a1c522ff8b0a,2026-03-05 08:56:16,u5,service_account,system_sync,backup_service,no,2,0,none,192.168.180.109,London,ci_cd_runner,sess_b434496735,success,8,2026-03-05,0,0.0,allow
+evt_86604d468b79,2026-03-05 09:33:29,u6,service_account,system_sync,backup_service,no,0,0,none,172.20.72.54,London,ci_cd_runner,sess_05e88757c9,success,9,2026-03-05,1,2.0,allow
+evt_aed50f232ec6,2026-03-05 09:41:21,u2,admin,user_create,prod_db,no,7,0,none,192.168.249.136,San Diego,admin_workstation,sess_43c6a4e833,success,9,2026-03-05,0,0.0,allow
+evt_87f60ba04160,2026-03-05 09:45:05,u1,admin,access_approve,identity_console,yes,12,0,none,10.24.215.133,Los Angeles,managed_laptop,sess_9af7a76a23,success,9,2026-03-05,0,0.0,allow
+evt_322a03b5415e,2026-03-05 09:57:56,u5,service_account,api_call,system_scheduler,no,0,0,none,172.20.98.228,Unknown,server_instance,sess_ea9a48c27c,success,9,2026-03-05,1,2.0,allow
+evt_19d3d4266b0b,2026-03-05 10:04:27,u2,admin,user_create,prod_db,yes,3,0,none,10.12.253.100,Unknown,admin_workstation,sess_f81634c967,success,10,2026-03-05,0,0.0,allow
+evt_91982a5a75a8,2026-03-05 10:19:56,u6,service_account,system_sync,backup_service,no,0,0,none,172.16.162.71,Los Angeles,ci_cd_runner,sess_d434acf9ae,success,10,2026-03-05,1,2.0,allow
+evt_3cac8bff0d15,2026-03-05 10:41:25,u2,admin,token_issue,user_directory,yes,9,0,none,172.20.94.123,Austin,vpn_session,sess_19adb280d2,success,10,2026-03-05,2,2.6,allow
+evt_2bc4e901b048,2026-03-05 10:45:16,u3,manager,read_report,internal_docs,yes,12,0,none,172.20.78.149,Los Angeles,vpn_session,sess_26988f9837,success,10,2026-03-05,0,0.0,allow
+evt_6d5b4b4c8b62,2026-03-05 11:06:29,u4,manager,team_update,team_portal,yes,12,0,none,172.20.247.158,London,vpn_session,sess_b3223ae16e,success,11,2026-03-05,0,0.0,allow
+evt_7bcf4cad9bb9,2026-03-05 11:08:41,u4,manager,access_approve,finance_report,yes,10,0,none,192.168.75.219,New York,managed_laptop,sess_4db4aeb5e5,success,11,2026-03-05,0,0.0,allow
+evt_662277c0e0d7,2026-03-05 11:08:53,u4,manager,read_report,team_portal,yes,3,0,none,172.20.143.248,Unknown,managed_laptop,sess_31c1ff85ad,success,11,2026-03-05,0,0.0,allow
+evt_c472ee304dd6,2026-03-05 11:13:48,u5,service_account,token_issue,api_gateway,no,1,0,none,10.12.101.98,Unknown,ci_cd_runner,sess_4f4261c78a,success,11,2026-03-05,1,2.0,allow
+evt_7bfc5df293cb,2026-03-05 11:18:53,u2,admin,role_change,iam_policy,yes,10,0,none,10.12.179.32,San Diego,managed_laptop,sess_787614d16a,success,11,2026-03-05,2,2.6,allow
+evt_bbb26fc9c752,2026-03-05 11:25:58,u3,manager,read_report,team_portal,yes,9,0,none,10.24.7.246,Los Angeles,managed_laptop,sess_7664200866,success,11,2026-03-05,0,0.0,allow
+evt_a85edafeffe8,2026-03-05 11:44:41,u3,manager,access_approve,team_portal,yes,8,0,none,172.20.201.220,Unknown,vpn_session,sess_c025a557be,success,11,2026-03-05,0,0.0,allow
+evt_83ab90f2ec7b,2026-03-05 11:52:32,u1,admin,policy_update,user_directory,no,7,0,none,10.12.84.60,Los Angeles,managed_laptop,sess_3fd75c883e,success,11,2026-03-05,2,2.6,allow
+evt_78a2c15cdfd0,2026-03-05 12:06:47,u3,manager,team_update,finance_report,yes,8,0,none,10.12.174.138,London,managed_laptop,sess_8fa354cf1e,success,12,2026-03-05,0,0.0,allow
+evt_f0ff6611b587,2026-03-05 12:45:40,u6,service_account,token_issue,system_scheduler,no,0,0,none,172.20.158.209,London,server_instance,sess_503d9866e8,success,12,2026-03-05,1,2.0,allow
+evt_139b83512c46,2026-03-05 12:49:46,u6,service_account,token_issue,api_gateway,no,2,0,none,172.20.34.227,San Diego,ci_cd_runner,sess_39792a5d14,success,12,2026-03-05,0,0.0,allow
+evt_f5b0a21486db,2026-03-05 12:49:55,u5,service_account,api_call,backup_service,no,2,0,none,10.12.194.98,Los Angeles,ci_cd_runner,sess_9e105ce528,success,12,2026-03-05,0,0.0,allow
+evt_bc62174861bc,2026-03-05 12:59:57,u4,manager,access_approve,team_portal,yes,10,0,none,192.168.73.38,Los Angeles,vpn_session,sess_14bfb29830,success,12,2026-03-05,0,0.0,allow
+evt_1732aa6a294b,2026-03-05 13:00:20,u4,manager,read_report,internal_docs,no,3,0,none,172.16.18.126,Unknown,vpn_session,sess_f39b55f591,success,13,2026-03-05,0,0.0,allow
+evt_661c1440a466,2026-03-05 13:30:51,u3,manager,access_approve,internal_docs,no,4,0,none,172.16.222.40,Los Angeles,managed_laptop,sess_323b64cf05,success,13,2026-03-05,0,0.0,allow
+evt_d94cce2a395e,2026-03-05 14:16:21,u2,admin,role_change,prod_db,yes,2,0,none,10.24.16.149,London,admin_workstation,sess_ea59f093b8,success,14,2026-03-05,2,2.6,allow
+evt_2a375c8ba7e6,2026-03-05 14:54:42,u3,manager,read_report,internal_docs,yes,12,0,none,192.168.207.72,Unknown,managed_laptop,sess_0a8eee7911,success,14,2026-03-05,0,0.0,allow
+evt_23e91017da32,2026-03-05 14:55:22,u4,manager,team_update,team_portal,yes,9,0,none,172.20.136.12,New York,managed_laptop,sess_b43d898f4c,success,14,2026-03-05,0,0.0,allow
+evt_81dc433918b9,2026-03-05 15:01:39,u3,manager,team_update,finance_report,yes,8,0,none,10.24.0.102,Los Angeles,vpn_session,sess_c1d79ce337,success,15,2026-03-05,0,0.0,allow
+evt_2b32e4561e07,2026-03-05 15:02:02,u4,manager,access_approve,finance_report,yes,12,0,none,172.16.203.222,Los Angeles,vpn_session,sess_b4f8b8ee42,success,15,2026-03-05,0,0.0,allow
+evt_2109318ba42b,2026-03-05 15:10:49,u4,manager,team_update,team_portal,yes,10,0,none,172.16.197.158,Austin,vpn_session,sess_65d39b7991,success,15,2026-03-05,0,0.0,allow
+evt_081ebbde4b13,2026-03-05 15:36:37,u5,service_account,system_sync,api_gateway,no,0,0,none,10.12.237.123,Los Angeles,ci_cd_runner,sess_b00d473bb6,success,15,2026-03-05,1,2.0,allow
+evt_a528051ffbc8,2026-03-05 15:49:59,u2,admin,policy_update,identity_console,yes,9,0,none,172.16.215.226,Los Angeles,managed_laptop,sess_7ae04f498e,success,15,2026-03-05,2,2.6,allow
+evt_c31a048f84d5,2026-03-05 15:59:46,u5,service_account,token_issue,backup_service,no,1,0,none,10.12.28.153,London,server_instance,sess_586c6ab953,success,15,2026-03-05,1,2.0,allow
+evt_b6a95272cc4d,2026-03-05 16:09:38,u2,admin,user_create,identity_console,yes,3,0,none,10.12.206.73,New York,managed_laptop,sess_c20fbfe1c0,success,16,2026-03-05,0,0.0,allow
+evt_a355cdfe0c38,2026-03-05 17:12:59,u2,admin,user_create,user_directory,yes,4,0,none,172.20.178.159,New York,vpn_session,sess_7d1606e32a,success,17,2026-03-05,2,2.6,allow
+evt_283bbb834aa5,2026-03-05 17:36:20,u4,manager,read_report,internal_docs,yes,12,0,none,172.16.157.71,Austin,managed_laptop,sess_119ae645c1,success,17,2026-03-05,0,0.0,allow
+evt_7c030f31887b,2026-03-05 18:10:52,u1,admin,access_approve,iam_policy,yes,5,0,none,10.12.213.184,San Diego,admin_workstation,sess_35671ee48d,success,18,2026-03-05,2,2.6,allow
+evt_b6cc7e73b68b,2026-03-05 20:34:03,u1,admin,user_create,prod_db,yes,4,0,none,172.20.43.148,New York,managed_laptop,sess_6aacff9804,success,20,2026-03-05,1,1.3,allow
+evt_d635ad4fdc81,2026-03-06 02:39:42,u1,admin,policy_update,iam_policy,yes,0,1,high_risk_action,192.168.45.84,Los Angeles,managed_laptop,sess_86605f66b7,success,2,2026-03-06,6,7.800000000000001,escalate
+evt_522474cb5ef7,2026-03-06 02:48:27,u5,service_account,token_issue,api_gateway,no,2,0,none,172.20.51.188,London,server_instance,sess_7aae0c1986,success,2,2026-03-06,1,2.0,allow
+evt_298ed3295109,2026-03-06 03:06:22,u4,manager,policy_update,root_account,no,1,1,high_risk_action,172.16.38.13,Austin,vpn_session,sess_7d9828cb91,success,3,2026-03-06,6,6.6000000000000005,escalate
+evt_4a740ddb3272,2026-03-06 03:14:06,u4,manager,access_approve,sensitive_dataset,no,1,1,unusual_target,192.168.115.35,New York,managed_laptop,sess_b082fcaa89,success,3,2026-03-06,4,4.4,step_up
+evt_cc58050c6b91,2026-03-06 03:47:05,u3,manager,role_change,sensitive_dataset,no,1,1,high_risk_action,10.12.90.177,Los Angeles,managed_laptop,sess_0fe2b993ce,success,3,2026-03-06,6,6.6000000000000005,escalate
+evt_ad727db654fe,2026-03-06 06:47:04,u5,service_account,api_call,api_gateway,no,2,0,none,10.12.249.27,Austin,api_client,sess_29dd443b53,success,6,2026-03-06,1,2.0,allow
+evt_280b49986ed8,2026-03-06 08:08:08,u2,admin,policy_update,identity_console,yes,6,0,none,10.12.35.80,San Diego,admin_workstation,sess_8997a593d9,success,8,2026-03-06,2,2.6,allow
+evt_40350512c314,2026-03-06 08:18:26,u2,admin,role_change,user_directory,no,10,0,none,192.168.161.17,Unknown,admin_workstation,sess_3227da02c7,success,8,2026-03-06,4,5.2,step_up
+evt_894949f5044f,2026-03-06 08:55:59,u6,service_account,token_issue,system_scheduler,no,1,0,none,10.24.210.66,San Diego,server_instance,sess_2aaff882a7,success,8,2026-03-06,1,2.0,allow
+evt_3424c2929d59,2026-03-06 09:09:21,u3,manager,read_report,internal_docs,no,8,0,none,172.16.135.30,Unknown,vpn_session,sess_37d82fba3e,success,9,2026-03-06,0,0.0,allow
+evt_aa9fb9901de5,2026-03-06 09:36:38,u3,manager,access_approve,team_portal,no,6,0,none,10.24.172.73,Unknown,vpn_session,sess_ed1995fa52,success,9,2026-03-06,0,0.0,allow
+evt_bee18703fbb6,2026-03-06 09:36:39,u4,manager,team_update,team_portal,yes,12,0,none,172.20.213.215,Los Angeles,vpn_session,sess_1b39ec5f0a,success,9,2026-03-06,0,0.0,allow
+evt_3e1ff12518ad,2026-03-06 09:36:53,u2,admin,access_approve,iam_policy,yes,3,0,none,10.24.110.9,San Diego,vpn_session,sess_51aa95fb0f,success,9,2026-03-06,0,0.0,allow
+evt_0ba56a06ddcd,2026-03-06 09:43:08,u6,service_account,api_call,api_gateway,no,2,0,none,172.20.16.93,London,server_instance,sess_3b6b7d7e3d,success,9,2026-03-06,0,0.0,allow
+evt_3c241551a130,2026-03-06 09:53:56,u6,service_account,api_call,api_gateway,no,1,0,none,10.24.131.155,Unknown,api_client,sess_c0fc29ec4d,success,9,2026-03-06,1,2.0,allow
+evt_0bb64f88e5b4,2026-03-06 09:58:08,u5,service_account,token_issue,backup_service,no,2,0,none,10.12.184.31,Los Angeles,ci_cd_runner,sess_0eceb90b12,success,9,2026-03-06,0,0.0,allow
+evt_53eb7fd24d54,2026-03-06 09:59:18,u3,manager,read_report,internal_docs,yes,14,0,none,192.168.226.142,London,vpn_session,sess_d25bca9c6e,success,9,2026-03-06,0,0.0,allow
+evt_f477dadf4415,2026-03-06 10:08:33,u5,service_account,token_issue,api_gateway,no,0,0,none,172.16.55.93,Los Angeles,server_instance,sess_8f159c2a6f,success,10,2026-03-06,1,2.0,allow
+evt_c63d332f97a1,2026-03-06 10:15:27,u4,manager,read_report,finance_report,yes,15,0,none,10.12.87.185,Austin,vpn_session,sess_212957df25,success,10,2026-03-06,0,0.0,allow
+evt_13660e91606e,2026-03-06 10:40:26,u2,admin,policy_update,prod_db,yes,12,0,none,10.24.125.101,Unknown,admin_workstation,sess_b9b821e8b1,success,10,2026-03-06,2,2.6,allow
+evt_325c81f631ee,2026-03-06 10:51:41,u2,admin,token_issue,prod_db,no,7,0,none,192.168.186.119,Unknown,managed_laptop,sess_bc9d126111,success,10,2026-03-06,0,0.0,allow
+evt_0a269c439c3c,2026-03-06 11:18:59,u5,service_account,system_sync,backup_service,no,0,0,none,10.12.164.217,San Diego,server_instance,sess_0cd1b97c0c,success,11,2026-03-06,1,2.0,allow
+evt_9bbe3e1ab844,2026-03-06 11:31:36,u3,manager,team_update,finance_report,yes,7,0,none,172.20.204.136,Unknown,managed_laptop,sess_842a1d1786,success,11,2026-03-06,0,0.0,allow
+evt_e0aed9fc0666,2026-03-06 11:31:37,u4,manager,access_approve,team_portal,yes,3,0,none,172.20.57.128,New York,vpn_session,sess_049d1e5992,success,11,2026-03-06,0,0.0,allow
+evt_09b850a2b63b,2026-03-06 11:37:12,u6,service_account,system_sync,system_scheduler,no,1,0,none,10.12.9.209,London,ci_cd_runner,sess_e96e411c90,success,11,2026-03-06,1,2.0,allow
+evt_af5924164e94,2026-03-06 11:43:31,u1,admin,policy_update,identity_console,yes,7,0,none,192.168.220.3,New York,admin_workstation,sess_ddf8533f47,success,11,2026-03-06,2,2.6,allow
+evt_cae97ea02cde,2026-03-06 11:52:35,u2,admin,access_approve,iam_policy,yes,8,0,none,10.12.91.25,Unknown,managed_laptop,sess_d26499ed2d,success,11,2026-03-06,0,0.0,allow
+evt_aa575dd191e9,2026-03-06 12:55:09,u3,manager,team_update,finance_report,yes,3,0,none,172.16.90.100,New York,vpn_session,sess_56e66cdab7,success,12,2026-03-06,0,0.0,allow
+evt_ae1d2e278c06,2026-03-06 13:01:47,u4,manager,access_approve,internal_docs,no,7,0,none,172.20.195.48,Unknown,managed_laptop,sess_26255cc2e7,success,13,2026-03-06,0,0.0,allow
+evt_4fd65501437e,2026-03-06 13:12:21,u3,manager,access_approve,team_portal,yes,10,0,none,172.16.63.210,London,vpn_session,sess_159dfbe604,success,13,2026-03-06,0,0.0,allow
+evt_7a67a8c3dff2,2026-03-06 13:56:39,u3,manager,team_update,team_portal,no,15,0,none,192.168.125.101,New York,vpn_session,sess_60d2f8bd97,success,13,2026-03-06,0,0.0,allow
+evt_37a5a2a87963,2026-03-06 14:06:16,u3,manager,access_approve,team_portal,no,13,0,none,172.16.10.190,Los Angeles,managed_laptop,sess_9cb2c315a0,success,14,2026-03-06,0,0.0,allow
+evt_2ee20a45347f,2026-03-06 14:17:34,u3,manager,team_update,finance_report,yes,15,0,none,172.20.185.244,New York,managed_laptop,sess_b1e844c559,success,14,2026-03-06,0,0.0,allow
+evt_bfef48e1f0f0,2026-03-06 14:23:36,u1,admin,token_issue,prod_db,no,6,0,none,192.168.170.246,New York,vpn_session,sess_3c367b135a,success,14,2026-03-06,0,0.0,allow
+evt_1bc392134bf6,2026-03-06 14:46:17,u4,manager,access_approve,team_portal,yes,15,0,none,172.16.40.106,Los Angeles,managed_laptop,sess_000625b052,success,14,2026-03-06,0,0.0,allow
+evt_2188df5580ef,2026-03-06 14:47:05,u5,service_account,token_issue,system_scheduler,no,1,0,none,172.20.85.44,Unknown,server_instance,sess_6cdca5304a,success,14,2026-03-06,1,2.0,allow
+evt_73c332576942,2026-03-06 15:07:14,u3,manager,read_report,team_portal,no,14,0,none,10.12.245.120,New York,vpn_session,sess_63581b074c,success,15,2026-03-06,0,0.0,allow
+evt_b89634e18034,2026-03-06 15:13:05,u3,manager,read_report,finance_report,yes,4,0,none,172.16.231.186,London,vpn_session,sess_723a7cd78b,success,15,2026-03-06,0,0.0,allow
+evt_93284dded356,2026-03-06 15:17:23,u4,manager,access_approve,internal_docs,yes,8,0,none,172.20.114.2,New York,vpn_session,sess_f8b209fe57,success,15,2026-03-06,0,0.0,allow
+evt_a22bb3d49289,2026-03-06 15:19:13,u1,admin,policy_update,iam_policy,yes,12,0,none,172.20.166.121,Los Angeles,admin_workstation,sess_e845a64a88,success,15,2026-03-06,4,5.2,step_up
+evt_5b3b8f1ef3e4,2026-03-06 15:46:04,u2,admin,policy_update,prod_db,yes,12,0,none,10.24.233.250,Los Angeles,managed_laptop,sess_45bcfd3ed7,success,15,2026-03-06,2,2.6,allow
+evt_c2c5d1af0508,2026-03-06 16:05:20,u6,service_account,token_issue,system_scheduler,no,2,0,none,192.168.119.108,San Diego,server_instance,sess_f9d2989c5e,success,16,2026-03-06,0,0.0,allow
+evt_9a497e28a36e,2026-03-06 16:22:33,u2,admin,user_create,identity_console,yes,10,0,none,192.168.33.181,Unknown,managed_laptop,sess_4ffd09e69e,success,16,2026-03-06,0,0.0,allow
+evt_663506d947f2,2026-03-06 16:52:00,u4,manager,team_update,internal_docs,no,12,0,none,172.16.13.43,Unknown,managed_laptop,sess_f6eeb0cec4,success,16,2026-03-06,0,0.0,allow
+evt_db331c8b1530,2026-03-06 17:12:15,u4,manager,team_update,internal_docs,yes,15,0,none,172.16.162.47,New York,vpn_session,sess_32dc05f89c,success,17,2026-03-06,0,0.0,allow
+evt_62006d6f1e58,2026-03-06 17:29:12,u2,admin,policy_update,iam_policy,yes,5,0,none,10.24.205.167,Austin,admin_workstation,sess_46775db1ac,success,17,2026-03-06,2,2.6,allow
+evt_7da72f5447f6,2026-03-06 17:58:29,u5,service_account,api_call,backup_service,no,2,0,none,192.168.0.150,Unknown,server_instance,sess_0cb1cfa1d2,success,17,2026-03-06,0,0.0,allow
+evt_00eaa5651557,2026-03-06 18:18:05,u5,service_account,system_sync,backup_service,no,0,0,none,172.16.97.158,San Diego,server_instance,sess_9c4809101e,success,18,2026-03-06,1,2.0,allow
+evt_babf2d339218,2026-03-06 18:26:18,u4,manager,team_update,team_portal,no,8,0,none,10.12.25.59,Los Angeles,managed_laptop,sess_3c62345862,success,18,2026-03-06,0,0.0,allow
+evt_9b2dc749214c,2026-03-06 22:33:53,u5,service_account,api_call,backup_service,no,1,0,none,10.24.193.142,Austin,ci_cd_runner,sess_0a514ced89,success,22,2026-03-06,2,4.0,step_up
+evt_771b9d6580f3,2026-03-07 03:31:34,u1,admin,role_change,sensitive_dataset,no,2,1,burst_behavior,10.24.116.127,San Diego,managed_laptop,sess_32dca0cd1e,success,3,2026-03-07,5,6.5,escalate
+evt_9855d5f8c572,2026-03-07 08:33:58,u1,admin,access_approve,iam_policy,yes,7,0,none,10.12.42.199,Austin,vpn_session,sess_c2b73a2a6e,success,8,2026-03-07,2,2.6,allow
+evt_e2ce65facccf,2026-03-07 08:41:18,u3,manager,read_report,finance_report,no,9,0,none,172.16.217.130,New York,managed_laptop,sess_61f9512390,success,8,2026-03-07,0,0.0,allow
+evt_fbb586c6779a,2026-03-07 09:59:39,u4,manager,read_report,team_portal,yes,4,0,none,192.168.120.176,London,vpn_session,sess_12269856a1,success,9,2026-03-07,0,0.0,allow
+evt_2cf75b546f99,2026-03-07 10:29:16,u6,service_account,api_call,backup_service,no,2,0,none,10.24.13.110,Los Angeles,server_instance,sess_64956172e2,success,10,2026-03-07,0,0.0,allow
+evt_944d30348046,2026-03-07 10:34:25,u3,manager,access_approve,finance_report,no,11,0,none,172.20.125.39,San Diego,vpn_session,sess_e112b201e2,success,10,2026-03-07,0,0.0,allow
+evt_29ee1ed1a8b9,2026-03-07 10:36:18,u2,admin,access_approve,user_directory,yes,7,0,none,10.24.66.139,London,admin_workstation,sess_42269928f4,success,10,2026-03-07,2,2.6,allow
+evt_2fcfd54da3dc,2026-03-07 10:44:40,u2,admin,user_create,iam_policy,yes,3,0,none,10.12.148.12,Austin,managed_laptop,sess_b2b612e955,success,10,2026-03-07,0,0.0,allow
+evt_9148838c95af,2026-03-07 10:55:00,u4,manager,access_approve,internal_docs,yes,12,0,none,172.20.248.180,San Diego,vpn_session,sess_5d3572a857,success,10,2026-03-07,0,0.0,allow
+evt_1d69b2fd8a6e,2026-03-07 11:17:27,u2,admin,policy_update,iam_policy,no,12,0,none,10.24.233.234,London,vpn_session,sess_d23c2d12c0,success,11,2026-03-07,2,2.6,allow
+evt_60ec14d7ac9f,2026-03-07 11:29:00,u3,manager,read_report,internal_docs,yes,5,0,none,192.168.41.168,San Diego,vpn_session,sess_f0d78b34bc,success,11,2026-03-07,0,0.0,allow
+evt_41bb3f2a9023,2026-03-07 12:13:54,u5,service_account,system_sync,api_gateway,no,1,0,none,172.20.69.101,Austin,server_instance,sess_439a926f5a,success,12,2026-03-07,1,2.0,allow
+evt_b7295489d750,2026-03-07 12:39:03,u2,admin,role_change,prod_db,yes,11,0,none,172.20.225.229,San Diego,managed_laptop,sess_167680dbd9,success,12,2026-03-07,2,2.6,allow
+evt_2cd237ee240d,2026-03-07 12:56:21,u2,admin,user_create,identity_console,yes,2,0,none,172.16.187.234,Austin,admin_workstation,sess_b90eebf1c2,success,12,2026-03-07,0,0.0,allow
+evt_4b6a6bece5ed,2026-03-07 13:02:49,u1,admin,policy_update,prod_db,yes,4,0,none,172.20.172.211,London,managed_laptop,sess_7cb5f31a27,success,13,2026-03-07,2,2.6,allow
+evt_69d9394399e0,2026-03-07 13:19:46,u6,service_account,api_call,system_scheduler,no,1,0,none,192.168.1.44,Austin,ci_cd_runner,sess_7958a39a04,success,13,2026-03-07,1,2.0,allow
+evt_90809c06b3fa,2026-03-07 13:22:46,u1,admin,user_create,identity_console,yes,7,0,none,192.168.189.121,New York,managed_laptop,sess_ec3cb820f3,success,13,2026-03-07,0,0.0,allow
+evt_a91df2d2c05b,2026-03-07 13:44:40,u3,manager,read_report,finance_report,yes,9,0,none,172.20.112.58,Unknown,vpn_session,sess_e170f1987a,success,13,2026-03-07,0,0.0,allow
+evt_fa76b3c0ec84,2026-03-07 13:50:14,u3,manager,read_report,finance_report,yes,15,0,none,172.20.154.45,San Diego,managed_laptop,sess_2913118061,success,13,2026-03-07,0,0.0,allow
+evt_1f01fa17a7cc,2026-03-07 13:52:16,u6,service_account,api_call,system_scheduler,no,2,0,none,10.12.248.162,New York,api_client,sess_c0f40a9956,success,13,2026-03-07,0,0.0,allow
+evt_345a010b4b29,2026-03-07 13:54:05,u4,manager,access_approve,team_portal,yes,4,0,none,10.24.68.166,Austin,managed_laptop,sess_09b6db5efd,success,13,2026-03-07,0,0.0,allow
+evt_6071661a9141,2026-03-07 13:56:33,u6,service_account,api_call,api_gateway,no,0,0,none,172.20.188.245,Unknown,server_instance,sess_d68819e140,success,13,2026-03-07,1,2.0,allow
+evt_18a838c46ac4,2026-03-07 14:10:47,u4,manager,read_report,internal_docs,yes,9,0,none,172.20.178.94,Los Angeles,vpn_session,sess_8b5ce23f3b,success,14,2026-03-07,0,0.0,allow
+evt_1e4ade5486a4,2026-03-07 14:19:06,u5,service_account,system_sync,api_gateway,no,0,0,none,192.168.106.134,Unknown,api_client,sess_8beefc080d,success,14,2026-03-07,1,2.0,allow
+evt_6f2330f74c71,2026-03-07 14:27:58,u3,manager,access_approve,finance_report,yes,3,0,none,172.16.190.37,Unknown,managed_laptop,sess_c1fa9ce41f,success,14,2026-03-07,0,0.0,allow
+evt_238d73d35523,2026-03-07 14:33:43,u2,admin,user_create,iam_policy,yes,7,0,none,10.12.84.20,London,admin_workstation,sess_9459caaf30,success,14,2026-03-07,0,0.0,allow
+evt_4c80c571deb5,2026-03-07 14:37:57,u4,manager,team_update,team_portal,yes,10,0,none,172.16.85.136,Unknown,managed_laptop,sess_3bdc58dd1e,success,14,2026-03-07,0,0.0,allow
+evt_f95916362567,2026-03-07 14:38:10,u4,manager,team_update,team_portal,no,15,0,none,172.16.63.65,London,managed_laptop,sess_a68ec05d5f,success,14,2026-03-07,0,0.0,allow
+evt_1cc376b968ae,2026-03-07 14:39:31,u1,admin,policy_update,identity_console,no,5,0,none,10.24.35.138,London,managed_laptop,sess_9fc771c7aa,success,14,2026-03-07,2,2.6,allow
+evt_0077e90e8400,2026-03-07 14:46:08,u5,service_account,token_issue,api_gateway,no,1,0,none,192.168.109.31,Los Angeles,ci_cd_runner,sess_458dbe0227,success,14,2026-03-07,1,2.0,allow
+evt_c4800cdf23a0,2026-03-07 14:57:48,u3,manager,read_report,finance_report,yes,14,0,none,172.16.78.195,Los Angeles,managed_laptop,sess_df857841a4,success,14,2026-03-07,0,0.0,allow
+evt_34a705dda40e,2026-03-07 15:00:16,u3,manager,read_report,internal_docs,yes,5,0,none,172.20.183.62,Unknown,managed_laptop,sess_6d15294e90,success,15,2026-03-07,0,0.0,allow
+evt_e8320a3472d4,2026-03-07 15:01:35,u4,manager,read_report,team_portal,yes,12,0,none,10.24.104.120,Los Angeles,vpn_session,sess_96328a4c6b,success,15,2026-03-07,0,0.0,allow
+evt_0732cf23cfe3,2026-03-07 15:02:27,u2,admin,access_approve,identity_console,no,8,0,none,10.24.41.248,New York,vpn_session,sess_b0770543e9,success,15,2026-03-07,0,0.0,allow
+evt_a3a9b0d6e77a,2026-03-07 15:08:47,u6,service_account,token_issue,system_scheduler,no,2,0,none,10.24.204.176,Austin,ci_cd_runner,sess_12c3da8b10,success,15,2026-03-07,0,0.0,allow
+evt_4027cf567267,2026-03-07 15:09:49,u5,service_account,system_sync,backup_service,no,1,0,none,172.16.153.98,New York,ci_cd_runner,sess_232caa81a6,success,15,2026-03-07,1,2.0,allow
+evt_01cd455d73b2,2026-03-07 15:43:31,u5,service_account,api_call,api_gateway,no,2,0,none,192.168.43.193,Unknown,server_instance,sess_85cf0a6b96,success,15,2026-03-07,0,0.0,allow
+evt_66f0a722379f,2026-03-07 15:59:32,u3,manager,access_approve,finance_report,yes,9,0,none,192.168.57.107,London,vpn_session,sess_ed67f91829,success,15,2026-03-07,0,0.0,allow
+evt_143beddd8abd,2026-03-07 16:16:22,u2,admin,role_change,iam_policy,yes,3,0,none,172.20.78.136,London,admin_workstation,sess_346afbae92,success,16,2026-03-07,2,2.6,allow
+evt_9429fae33714,2026-03-07 17:08:22,u6,service_account,token_issue,backup_service,no,1,0,none,172.16.235.78,Unknown,api_client,sess_944ba6de8d,success,17,2026-03-07,1,2.0,allow
+evt_80a3cc82f5da,2026-03-07 17:11:17,u1,admin,policy_update,prod_db,yes,10,0,none,172.20.201.159,London,managed_laptop,sess_3bbeeee8db,success,17,2026-03-07,2,2.6,allow
+evt_ae20d0fa920e,2026-03-07 17:14:36,u6,service_account,system_sync,backup_service,no,0,0,none,172.20.75.86,New York,api_client,sess_bcb0c889fc,success,17,2026-03-07,1,2.0,allow
+evt_6fb4b0130efe,2026-03-07 17:29:29,u1,admin,access_approve,user_directory,no,2,0,none,172.16.98.89,London,admin_workstation,sess_bb39a72582,success,17,2026-03-07,0,0.0,allow
+evt_b51cd6d62523,2026-03-07 17:40:11,u5,service_account,api_call,system_scheduler,no,1,0,none,192.168.126.16,Austin,api_client,sess_f5dbf34db8,success,17,2026-03-07,1,2.0,allow
+evt_536cae875920,2026-03-07 18:21:56,u1,admin,access_approve,prod_db,yes,9,0,none,192.168.24.1,Los Angeles,vpn_session,sess_eeef90a2b7,success,18,2026-03-07,0,0.0,allow
+evt_c3e18aaddf03,2026-03-07 18:29:30,u1,admin,token_issue,identity_console,yes,11,0,none,10.12.19.17,New York,managed_laptop,sess_c021ab89f7,success,18,2026-03-07,0,0.0,allow
+evt_07f3c1219faf,2026-03-07 18:51:10,u1,admin,policy_update,identity_console,yes,11,0,none,172.16.141.188,Los Angeles,vpn_session,sess_616f8697af,success,18,2026-03-07,2,2.6,allow
+evt_6047eafe46df,2026-03-07 19:23:32,u2,admin,access_approve,user_directory,yes,4,0,none,10.24.75.40,New York,managed_laptop,sess_4b24a5cb5c,success,19,2026-03-07,3,3.9000000000000004,allow
+evt_95cf11483dd0,2026-03-07 19:32:56,u1,admin,role_change,user_directory,yes,8,0,none,192.168.240.91,Austin,vpn_session,sess_b4bf4ee6bc,success,19,2026-03-07,3,3.9000000000000004,allow
+evt_e42cf36534a5,2026-03-07 23:16:08,u5,service_account,token_issue,api_gateway,no,1,0,none,10.12.104.91,Austin,api_client,sess_3497e8d994,success,23,2026-03-07,2,4.0,step_up
+evt_197a40835d8b,2026-03-07 23:54:27,u4,manager,read_report,sensitive_dataset,yes,1,1,fast_approval,192.168.8.148,Unknown,vpn_session,sess_074fd1ff41,success,23,2026-03-07,4,4.4,step_up
+evt_5e83499a55eb,2026-03-08 05:10:00,u6,service_account,token_issue,system_scheduler,no,0,0,none,172.20.110.68,San Diego,server_instance,sess_228f5cce24,success,5,2026-03-08,2,4.0,step_up
+evt_abfe6dd15f7f,2026-03-08 08:45:33,u4,manager,read_report,internal_docs,yes,15,0,none,172.16.200.85,London,managed_laptop,sess_a641b9519e,success,8,2026-03-08,0,0.0,allow
+evt_edece2e888d3,2026-03-08 08:45:36,u5,service_account,system_sync,system_scheduler,no,0,0,none,172.16.154.99,London,ci_cd_runner,sess_77b3d90a7b,success,8,2026-03-08,1,2.0,allow
+evt_ccb7e317f2d3,2026-03-08 09:06:18,u4,manager,access_approve,team_portal,yes,15,0,none,172.20.93.75,Austin,managed_laptop,sess_1305dc9b37,success,9,2026-03-08,0,0.0,allow
+evt_c6dddd25a5cc,2026-03-08 10:15:02,u5,service_account,api_call,system_scheduler,no,0,0,none,172.16.182.59,London,server_instance,sess_96813817f2,success,10,2026-03-08,1,2.0,allow
+evt_44bfe482cd21,2026-03-08 10:35:40,u5,service_account,token_issue,backup_service,no,0,0,none,172.20.59.123,Los Angeles,api_client,sess_b569c3d95f,success,10,2026-03-08,1,2.0,allow
+evt_3c0feb4b3e21,2026-03-08 10:53:08,u5,service_account,api_call,backup_service,no,0,0,none,10.24.44.72,New York,ci_cd_runner,sess_bce0212332,success,10,2026-03-08,1,2.0,allow
+evt_aaab0d926b35,2026-03-08 10:56:52,u5,service_account,token_issue,api_gateway,no,1,0,none,192.168.224.19,Los Angeles,server_instance,sess_efee57757d,success,10,2026-03-08,1,2.0,allow
+evt_5cf68c8bdbea,2026-03-08 11:11:03,u4,manager,access_approve,finance_report,no,8,0,none,10.24.233.244,Los Angeles,managed_laptop,sess_2fd4aa60d2,success,11,2026-03-08,0,0.0,allow
+evt_1a8657f16678,2026-03-08 11:20:22,u4,manager,access_approve,finance_report,yes,14,0,none,172.20.132.191,New York,managed_laptop,sess_4e5a55b8cb,success,11,2026-03-08,0,0.0,allow
+evt_51114cb53643,2026-03-08 11:41:12,u4,manager,read_report,team_portal,yes,4,0,none,192.168.171.74,New York,vpn_session,sess_259fc22d18,success,11,2026-03-08,0,0.0,allow
+evt_3757fa6dd0c0,2026-03-08 12:01:46,u4,manager,team_update,finance_report,yes,6,0,none,192.168.186.252,New York,vpn_session,sess_f22b468bf4,success,12,2026-03-08,0,0.0,allow
+evt_3f9deca694d6,2026-03-08 12:10:22,u4,manager,team_update,finance_report,no,12,0,none,192.168.140.183,Austin,vpn_session,sess_76f2776fc0,success,12,2026-03-08,0,0.0,allow
+evt_0eadf3f50c9d,2026-03-08 12:16:12,u5,service_account,system_sync,api_gateway,no,0,0,none,192.168.95.77,New York,ci_cd_runner,sess_00ea8dcd2a,success,12,2026-03-08,1,2.0,allow
+evt_969e892620da,2026-03-08 12:27:42,u1,admin,policy_update,prod_db,yes,8,0,none,10.24.231.236,San Diego,admin_workstation,sess_ffa48df06e,success,12,2026-03-08,2,2.6,allow
+evt_d5c51709863e,2026-03-08 13:04:13,u3,manager,access_approve,team_portal,yes,4,0,none,10.24.60.183,Austin,vpn_session,sess_258f9f5be6,success,13,2026-03-08,0,0.0,allow
+evt_f506d6b55ae7,2026-03-08 13:15:34,u2,admin,user_create,iam_policy,yes,4,0,none,192.168.156.77,New York,managed_laptop,sess_7f4a2fc9f4,success,13,2026-03-08,0,0.0,allow
+evt_26224a209a2b,2026-03-08 13:45:54,u4,manager,access_approve,team_portal,no,12,0,none,192.168.63.74,San Diego,vpn_session,sess_aa88bca949,success,13,2026-03-08,0,0.0,allow
+evt_c31468521ed1,2026-03-08 13:57:25,u3,manager,access_approve,internal_docs,yes,14,0,none,172.16.81.170,Austin,managed_laptop,sess_3ce33c4554,success,13,2026-03-08,0,0.0,allow
+evt_2924dae1a3a8,2026-03-08 14:23:29,u6,service_account,api_call,system_scheduler,no,0,0,none,172.16.234.31,London,ci_cd_runner,sess_141cd8b5d0,success,14,2026-03-08,1,2.0,allow
+evt_2c78b3b73eca,2026-03-08 14:47:13,u1,admin,role_change,iam_policy,yes,9,0,none,172.16.239.225,Los Angeles,vpn_session,sess_d2e81d2c5a,success,14,2026-03-08,4,5.2,step_up
+evt_eda99ca2a6b8,2026-03-08 15:12:59,u1,admin,access_approve,prod_db,yes,7,0,none,10.12.139.167,San Diego,managed_laptop,sess_477600cce8,success,15,2026-03-08,0,0.0,allow
+evt_52dfdbb669ca,2026-03-08 15:29:01,u1,admin,user_create,prod_db,yes,8,0,none,10.24.171.84,San Diego,vpn_session,sess_f40099d750,success,15,2026-03-08,0,0.0,allow
+evt_f15886526ab5,2026-03-08 15:41:06,u4,manager,read_report,internal_docs,yes,7,0,none,172.20.206.214,Unknown,managed_laptop,sess_1ba67614cc,success,15,2026-03-08,0,0.0,allow
+evt_0278df8fd8cd,2026-03-08 15:54:46,u4,manager,team_update,team_portal,yes,5,0,none,192.168.146.132,Los Angeles,vpn_session,sess_355ec68a50,success,15,2026-03-08,0,0.0,allow
+evt_da5914badcdd,2026-03-08 16:03:54,u6,service_account,system_sync,backup_service,no,1,0,none,172.16.172.16,London,server_instance,sess_c4373d0578,success,16,2026-03-08,1,2.0,allow
+evt_65c40f887031,2026-03-08 16:06:16,u4,manager,team_update,team_portal,no,5,0,none,192.168.223.86,Austin,vpn_session,sess_47489bd315,success,16,2026-03-08,0,0.0,allow
+evt_c5efe8477890,2026-03-08 16:21:05,u1,admin,user_create,user_directory,yes,8,0,none,192.168.255.106,New York,admin_workstation,sess_dda2078376,success,16,2026-03-08,0,0.0,allow
+evt_be52316297e7,2026-03-08 16:26:07,u1,admin,token_issue,iam_policy,yes,10,0,none,172.20.23.188,London,admin_workstation,sess_79f62361a5,success,16,2026-03-08,2,2.6,allow
+evt_c7fefe39587d,2026-03-08 16:55:11,u3,manager,read_report,finance_report,yes,5,0,none,172.16.200.112,Unknown,vpn_session,sess_ffa93714b7,success,16,2026-03-08,0,0.0,allow
+evt_3a50ebeaec68,2026-03-08 16:55:53,u6,service_account,system_sync,backup_service,no,0,0,none,10.12.253.66,Austin,ci_cd_runner,sess_1d4ec89eb4,success,16,2026-03-08,1,2.0,allow
+evt_79027577e044,2026-03-08 17:17:01,u2,admin,access_approve,user_directory,no,9,0,none,10.12.165.231,Austin,managed_laptop,sess_a4c796e1d5,success,17,2026-03-08,2,2.6,allow
+evt_3eeb14d72d48,2026-03-08 17:28:22,u4,manager,team_update,finance_report,no,11,0,none,10.12.68.215,Unknown,managed_laptop,sess_7b6a63f821,success,17,2026-03-08,0,0.0,allow
+evt_76e3a4f26188,2026-03-08 17:51:49,u1,admin,policy_update,iam_policy,yes,9,0,none,10.12.12.17,Unknown,vpn_session,sess_b306d03c9a,success,17,2026-03-08,4,5.2,step_up
+evt_28973d6c0c09,2026-03-08 18:41:02,u1,admin,policy_update,prod_db,yes,3,0,none,192.168.152.214,San Diego,managed_laptop,sess_cee6b58050,success,18,2026-03-08,2,2.6,allow
+evt_16219889b4e9,2026-03-08 20:36:50,u2,admin,user_create,identity_console,yes,8,0,none,172.20.237.240,London,vpn_session,sess_796fa61041,success,20,2026-03-08,1,1.3,allow
+evt_2bdcbd14affc,2026-03-09 03:23:46,u6,service_account,api_call,prod_db,no,0,1,after_hours_activity,192.168.123.196,Los Angeles,server_instance,sess_8a611883ab,success,3,2026-03-09,4,8.0,block
+evt_5932c4bdba60,2026-03-09 03:29:44,u5,service_account,api_call,system_scheduler,no,1,0,none,10.24.118.236,New York,server_instance,sess_d3085b23c1,success,3,2026-03-09,2,4.0,step_up
+evt_85360194f596,2026-03-09 04:42:15,u6,service_account,system_sync,backup_service,no,1,0,none,172.20.170.11,London,api_client,sess_1bb5e63ed9,success,4,2026-03-09,2,4.0,step_up
+evt_b52fe2874f45,2026-03-09 08:34:44,u3,manager,access_approve,finance_report,yes,10,0,none,192.168.152.210,San Diego,managed_laptop,sess_ebd46e960a,success,8,2026-03-09,0,0.0,allow
+evt_ebacbac5e4d9,2026-03-09 09:35:10,u1,admin,user_create,identity_console,yes,8,0,none,10.12.60.165,London,managed_laptop,sess_9e5bfb72c1,success,9,2026-03-09,0,0.0,allow
+evt_888b7e6d4d10,2026-03-09 09:35:57,u3,manager,access_approve,internal_docs,yes,12,0,none,172.20.116.39,Los Angeles,managed_laptop,sess_0d9db2c436,success,9,2026-03-09,0,0.0,allow
+evt_7cb4748574b1,2026-03-09 09:39:17,u6,service_account,system_sync,api_gateway,no,1,0,none,10.12.15.154,San Diego,ci_cd_runner,sess_b022394d2d,success,9,2026-03-09,1,2.0,allow
+evt_18e02ce9d0f6,2026-03-09 09:49:49,u1,admin,access_approve,iam_policy,yes,2,0,none,10.12.146.81,New York,vpn_session,sess_1a40884cba,success,9,2026-03-09,2,2.6,allow
+evt_e576d917fcf7,2026-03-09 09:50:56,u5,service_account,system_sync,backup_service,no,1,0,none,172.16.67.210,New York,server_instance,sess_316c85f66d,success,9,2026-03-09,1,2.0,allow
+evt_2ff927bc002d,2026-03-09 09:54:15,u5,service_account,api_call,api_gateway,no,1,0,none,10.12.39.171,New York,ci_cd_runner,sess_08c4ee0daa,success,9,2026-03-09,1,2.0,allow
+evt_1b8747327387,2026-03-09 09:54:43,u6,service_account,system_sync,api_gateway,no,2,0,none,10.24.185.17,San Diego,server_instance,sess_d9b8cf9dd3,success,9,2026-03-09,0,0.0,allow
+evt_0b261f9632f6,2026-03-09 10:40:23,u3,manager,access_approve,finance_report,yes,11,0,none,10.24.206.171,Austin,managed_laptop,sess_d7d0b8ccc2,success,10,2026-03-09,0,0.0,allow
+evt_b267768ad4f9,2026-03-09 11:23:37,u4,manager,access_approve,team_portal,yes,4,0,none,10.12.224.103,Los Angeles,vpn_session,sess_c2697e5557,success,11,2026-03-09,0,0.0,allow
+evt_4ca9673df498,2026-03-09 11:25:12,u3,manager,access_approve,finance_report,yes,4,0,none,192.168.88.15,San Diego,vpn_session,sess_f834ac022c,success,11,2026-03-09,0,0.0,allow
+evt_0b9a29287512,2026-03-09 11:29:40,u6,service_account,token_issue,api_gateway,no,2,0,none,10.12.160.189,San Diego,ci_cd_runner,sess_08a18944bb,success,11,2026-03-09,0,0.0,allow
+evt_8cae5f4d0ace,2026-03-09 11:32:24,u3,manager,team_update,internal_docs,yes,13,0,none,10.24.72.39,Austin,vpn_session,sess_a2a68d1747,success,11,2026-03-09,0,0.0,allow
+evt_433c614e0cc5,2026-03-09 11:55:14,u4,manager,team_update,team_portal,yes,13,0,none,172.20.163.185,San Diego,vpn_session,sess_14d6e810f5,success,11,2026-03-09,0,0.0,allow
+evt_903fb5e26ba0,2026-03-09 12:09:07,u6,service_account,system_sync,api_gateway,no,2,0,none,10.12.92.27,Los Angeles,api_client,sess_ec768689b0,success,12,2026-03-09,0,0.0,allow
+evt_fc3eb02fdf92,2026-03-09 12:16:06,u2,admin,policy_update,prod_db,yes,8,0,none,10.12.74.52,London,vpn_session,sess_b4f12576f1,success,12,2026-03-09,2,2.6,allow
+evt_6820bc5e5017,2026-03-09 12:22:41,u3,manager,access_approve,team_portal,yes,9,0,none,10.12.172.89,Unknown,managed_laptop,sess_5a231e9ab8,success,12,2026-03-09,0,0.0,allow
+evt_9a2c3395b329,2026-03-09 12:31:22,u3,manager,read_report,team_portal,yes,10,0,none,192.168.144.217,Austin,managed_laptop,sess_30c817aeea,success,12,2026-03-09,0,0.0,allow
+evt_f9ba6b3b24e8,2026-03-09 12:57:47,u6,service_account,system_sync,api_gateway,no,1,0,none,10.12.148.3,New York,ci_cd_runner,sess_737044a9af,success,12,2026-03-09,1,2.0,allow
+evt_3ffdf494fae8,2026-03-09 13:08:45,u2,admin,role_change,prod_db,yes,8,0,none,172.20.40.89,London,managed_laptop,sess_5afe3ddb35,success,13,2026-03-09,2,2.6,allow
+evt_5aed63067901,2026-03-09 13:24:39,u6,service_account,system_sync,api_gateway,no,0,0,none,10.12.89.240,Austin,api_client,sess_9998e12f7f,success,13,2026-03-09,1,2.0,allow
+evt_fea90685b1f2,2026-03-09 13:27:05,u2,admin,token_issue,prod_db,no,7,0,none,172.20.159.238,Los Angeles,managed_laptop,sess_3913944b56,success,13,2026-03-09,0,0.0,allow
+evt_471a5b0edc51,2026-03-09 13:56:49,u1,admin,user_create,identity_console,yes,11,0,none,192.168.188.165,San Diego,admin_workstation,sess_e7dab9ac7d,success,13,2026-03-09,0,0.0,allow
+evt_99af6b8f6260,2026-03-09 14:27:14,u4,manager,access_approve,internal_docs,yes,11,0,none,10.24.37.136,San Diego,vpn_session,sess_8589db2603,success,14,2026-03-09,0,0.0,allow
+evt_8740d431938a,2026-03-09 14:39:36,u6,service_account,system_sync,system_scheduler,no,2,0,none,172.20.203.252,Austin,server_instance,sess_f7705b0168,success,14,2026-03-09,0,0.0,allow
+evt_a3382cfbb1c3,2026-03-09 14:47:09,u4,manager,read_report,finance_report,no,7,0,none,172.16.43.243,San Diego,managed_laptop,sess_04ffc4de2e,success,14,2026-03-09,0,0.0,allow
+evt_10a53b22d5cf,2026-03-09 15:21:06,u2,admin,user_create,identity_console,no,9,0,none,172.16.144.183,London,admin_workstation,sess_76071b67eb,success,15,2026-03-09,0,0.0,allow
+evt_895e973e4109,2026-03-09 15:21:10,u2,admin,token_issue,iam_policy,yes,7,0,none,10.24.62.4,New York,vpn_session,sess_fa3a729824,success,15,2026-03-09,0,0.0,allow
+evt_8d51546c3249,2026-03-09 15:26:46,u4,manager,access_approve,finance_report,yes,13,0,none,10.12.214.96,San Diego,managed_laptop,sess_36ee692b26,success,15,2026-03-09,0,0.0,allow
+evt_bae797aed88e,2026-03-09 15:43:00,u3,manager,access_approve,team_portal,yes,4,0,none,172.16.7.246,Unknown,managed_laptop,sess_d7d9d22cb8,success,15,2026-03-09,0,0.0,allow
+evt_c794772d3771,2026-03-09 16:32:08,u4,manager,read_report,internal_docs,yes,14,0,none,10.24.22.205,London,vpn_session,sess_7ca28ca780,success,16,2026-03-09,0,0.0,allow
+evt_0377cc108fad,2026-03-09 16:40:15,u5,service_account,system_sync,api_gateway,no,0,0,none,172.16.141.72,San Diego,server_instance,sess_1318c4e811,success,16,2026-03-09,1,2.0,allow
+evt_201c401145a3,2026-03-09 17:04:22,u6,service_account,api_call,backup_service,no,2,0,none,10.12.255.171,Los Angeles,ci_cd_runner,sess_bad3a2a2d7,success,17,2026-03-09,0,0.0,allow
+evt_a7fb304263ce,2026-03-09 17:31:54,u3,manager,team_update,team_portal,yes,14,0,none,10.24.23.205,Unknown,vpn_session,sess_9ce720da2b,success,17,2026-03-09,0,0.0,allow
+evt_d096b36e09fb,2026-03-09 17:41:43,u6,service_account,api_call,backup_service,no,0,0,none,172.16.181.208,San Diego,server_instance,sess_2cedf6ebee,success,17,2026-03-09,1,2.0,allow
+evt_a5de512b2409,2026-03-09 20:04:48,u5,service_account,api_call,backup_service,no,1,0,none,10.24.50.212,Los Angeles,api_client,sess_b37c290642,success,20,2026-03-09,2,4.0,step_up
+evt_aa7407a52c0e,2026-03-09 20:39:02,u5,service_account,system_sync,system_scheduler,no,0,0,none,192.168.141.228,Unknown,server_instance,sess_25759f1f9e,success,20,2026-03-09,2,4.0,step_up
+evt_accee22ad491,2026-03-09 21:18:04,u6,service_account,system_sync,backup_service,no,2,0,none,10.24.34.128,Austin,server_instance,sess_d70a541bbc,success,21,2026-03-09,1,2.0,allow
+evt_15a7b2efe98d,2026-03-09 23:51:50,u5,service_account,system_sync,api_gateway,no,2,0,none,172.16.19.229,London,ci_cd_runner,sess_24e40cb5b3,success,23,2026-03-09,1,2.0,allow
+evt_721eb3e79f8a,2026-03-10 01:34:43,u4,manager,role_change,sensitive_dataset,no,0,1,fast_approval,10.12.185.104,Los Angeles,vpn_session,sess_e07f49c1d8,success,1,2026-03-10,6,6.6000000000000005,escalate
+evt_9730a0f96b10,2026-03-10 05:33:19,u1,admin,policy_update,sensitive_dataset,no,2,1,unusual_target,172.20.207.222,Los Angeles,managed_laptop,sess_c473973e50,success,5,2026-03-10,5,6.5,escalate
+evt_dbc83f1f90f2,2026-03-10 07:18:15,u5,service_account,api_call,api_gateway,no,0,0,none,192.168.213.233,Los Angeles,server_instance,sess_4b6c625c34,success,7,2026-03-10,2,4.0,step_up
+evt_cb8bfa0aab6f,2026-03-10 08:06:01,u6,service_account,token_issue,backup_service,no,0,0,none,172.16.230.175,Austin,server_instance,sess_b38c7adbc4,success,8,2026-03-10,1,2.0,allow
+evt_41aa697609e4,2026-03-10 08:09:27,u5,service_account,api_call,system_scheduler,no,2,0,none,10.24.155.199,London,api_client,sess_3680e95065,success,8,2026-03-10,0,0.0,allow
+evt_c0f7ba37bc70,2026-03-10 09:20:21,u3,manager,access_approve,finance_report,yes,13,0,none,172.20.58.141,San Diego,managed_laptop,sess_1a2ba63496,success,9,2026-03-10,0,0.0,allow
+evt_01bfab99e1af,2026-03-10 09:22:44,u4,manager,access_approve,team_portal,yes,14,0,none,172.16.207.160,New York,vpn_session,sess_d9fc8c925a,success,9,2026-03-10,0,0.0,allow
+evt_baf77a9f0dfa,2026-03-10 09:57:49,u6,service_account,token_issue,backup_service,no,1,0,none,10.12.231.155,Los Angeles,ci_cd_runner,sess_40046dc8f8,success,9,2026-03-10,1,2.0,allow
+evt_bbd4de964e1c,2026-03-10 10:29:25,u3,manager,team_update,finance_report,yes,7,0,none,172.16.101.98,Unknown,vpn_session,sess_5786cce64c,success,10,2026-03-10,0,0.0,allow
+evt_3792c0c3d85e,2026-03-10 10:40:25,u3,manager,team_update,team_portal,yes,3,0,none,192.168.208.4,Austin,vpn_session,sess_da5f46da19,success,10,2026-03-10,0,0.0,allow
+evt_1398026a5834,2026-03-10 10:46:56,u4,manager,read_report,team_portal,yes,13,0,none,10.12.57.55,Unknown,vpn_session,sess_3aa3c09f7f,success,10,2026-03-10,0,0.0,allow
+evt_c8553f66bb76,2026-03-10 11:00:58,u6,service_account,token_issue,api_gateway,no,0,0,none,172.20.3.184,Los Angeles,ci_cd_runner,sess_147905e821,success,11,2026-03-10,1,2.0,allow
+evt_3671765fc7cf,2026-03-10 11:06:30,u1,admin,policy_update,identity_console,yes,5,0,none,10.12.67.218,Austin,vpn_session,sess_fef93fdca5,success,11,2026-03-10,2,2.6,allow
+evt_f34e5b30a704,2026-03-10 11:49:09,u5,service_account,system_sync,backup_service,no,1,0,none,10.24.124.208,Unknown,ci_cd_runner,sess_5c683259d3,success,11,2026-03-10,1,2.0,allow
+evt_c89de34b8ea8,2026-03-10 12:21:08,u1,admin,role_change,user_directory,yes,9,0,none,172.20.187.171,Los Angeles,managed_laptop,sess_96361917bd,success,12,2026-03-10,2,2.6,allow
+evt_0992606ca984,2026-03-10 12:50:04,u4,manager,access_approve,finance_report,yes,14,0,none,172.20.24.233,Austin,managed_laptop,sess_79b12c70db,success,12,2026-03-10,0,0.0,allow
+evt_4d4a819ffc96,2026-03-10 12:52:22,u2,admin,access_approve,iam_policy,no,10,0,none,10.24.152.164,Los Angeles,managed_laptop,sess_2f9ad6cc5c,success,12,2026-03-10,0,0.0,allow
+evt_bf6a7a2e9bfe,2026-03-10 13:25:18,u5,service_account,system_sync,system_scheduler,no,1,0,none,10.12.160.211,Los Angeles,api_client,sess_d3df607791,success,13,2026-03-10,1,2.0,allow
+evt_112d6255d3c8,2026-03-10 13:30:06,u4,manager,read_report,team_portal,yes,3,0,none,10.12.119.48,San Diego,vpn_session,sess_16cd56aea0,success,13,2026-03-10,0,0.0,allow
+evt_50d853505f75,2026-03-10 13:38:54,u3,manager,access_approve,finance_report,no,10,0,none,172.20.177.96,Los Angeles,vpn_session,sess_5c34f23457,success,13,2026-03-10,0,0.0,allow
+evt_1b9ee2134db3,2026-03-10 13:51:56,u6,service_account,system_sync,api_gateway,no,0,0,none,10.24.104.234,London,api_client,sess_377220570e,success,13,2026-03-10,1,2.0,allow
+evt_49ff64eb1339,2026-03-10 14:10:08,u4,manager,access_approve,internal_docs,yes,11,0,none,172.16.225.164,Austin,managed_laptop,sess_8a38c5bca9,success,14,2026-03-10,0,0.0,allow
+evt_cd2c91d99a5b,2026-03-10 14:24:51,u6,service_account,token_issue,system_scheduler,no,1,0,none,10.24.21.235,Los Angeles,server_instance,sess_fabb9f8be5,success,14,2026-03-10,1,2.0,allow
+evt_8ed0fe10ac5d,2026-03-10 14:30:27,u5,service_account,system_sync,backup_service,no,2,0,none,172.20.82.248,Austin,ci_cd_runner,sess_3779a26bf9,success,14,2026-03-10,0,0.0,allow
+evt_30ec814fa95b,2026-03-10 14:51:02,u4,manager,access_approve,internal_docs,yes,4,0,none,172.16.57.207,San Diego,managed_laptop,sess_f519dd5269,success,14,2026-03-10,0,0.0,allow
+evt_25ee12aed90d,2026-03-10 15:00:02,u5,service_account,token_issue,backup_service,no,2,0,none,172.16.96.39,Austin,ci_cd_runner,sess_3ed3d241b0,success,15,2026-03-10,0,0.0,allow
+evt_7e87dda74508,2026-03-10 15:14:47,u6,service_account,token_issue,system_scheduler,no,0,0,none,10.12.34.131,Los Angeles,api_client,sess_77fda8c1ce,success,15,2026-03-10,1,2.0,allow
+evt_25ff2e571705,2026-03-10 15:15:13,u1,admin,access_approve,identity_console,yes,8,0,none,10.12.84.124,San Diego,managed_laptop,sess_6da4db7284,success,15,2026-03-10,0,0.0,allow
+evt_cb6927f5bd61,2026-03-10 15:25:21,u2,admin,access_approve,identity_console,no,9,0,none,10.24.143.48,Unknown,admin_workstation,sess_e95628f64a,success,15,2026-03-10,0,0.0,allow
+evt_68ef4ed521a2,2026-03-10 15:28:16,u1,admin,user_create,prod_db,yes,6,0,none,172.16.66.135,New York,vpn_session,sess_71270eb767,success,15,2026-03-10,0,0.0,allow
+evt_e19a715d2d01,2026-03-10 15:30:16,u4,manager,access_approve,internal_docs,yes,9,0,none,172.20.52.191,New York,managed_laptop,sess_66dec2156d,success,15,2026-03-10,0,0.0,allow
+evt_844d90fc6a6d,2026-03-10 15:58:34,u2,admin,role_change,identity_console,yes,11,0,none,192.168.77.87,Austin,vpn_session,sess_f8f45bdcc7,success,15,2026-03-10,2,2.6,allow
+evt_8e42185ddf60,2026-03-10 16:15:17,u1,admin,role_change,prod_db,yes,8,0,none,192.168.209.100,New York,managed_laptop,sess_0d0b247c34,success,16,2026-03-10,2,2.6,allow
+evt_97e3cff2e5bc,2026-03-10 16:29:39,u1,admin,role_change,iam_policy,yes,12,0,none,10.24.77.153,Austin,managed_laptop,sess_d6e683b313,success,16,2026-03-10,4,5.2,step_up
+evt_3e7db3dd1b4f,2026-03-10 16:31:44,u2,admin,user_create,identity_console,yes,10,0,none,172.16.187.17,New York,vpn_session,sess_726f4385e5,success,16,2026-03-10,0,0.0,allow
+evt_52f786aa7c09,2026-03-10 16:48:30,u4,manager,read_report,finance_report,yes,14,0,none,192.168.62.122,Austin,managed_laptop,sess_2932952578,success,16,2026-03-10,0,0.0,allow
+evt_bc3380c782cc,2026-03-10 16:52:36,u5,service_account,system_sync,api_gateway,no,1,0,none,10.24.59.50,San Diego,ci_cd_runner,sess_258ffbf86d,success,16,2026-03-10,1,2.0,allow
+evt_ba5b57e24a1a,2026-03-10 16:57:26,u5,service_account,api_call,backup_service,no,0,0,none,192.168.39.9,London,server_instance,sess_a46d8fe877,success,16,2026-03-10,1,2.0,allow
+evt_5b912ecbbaba,2026-03-10 17:22:17,u6,service_account,token_issue,backup_service,no,2,0,none,192.168.170.201,San Diego,ci_cd_runner,sess_a0d5beff3b,success,17,2026-03-10,0,0.0,allow
+evt_039b37a5ac5d,2026-03-10 17:36:22,u3,manager,read_report,finance_report,yes,9,0,none,172.16.232.199,London,vpn_session,sess_c2369305be,success,17,2026-03-10,0,0.0,allow
+evt_6a1943ed93c9,2026-03-10 17:52:55,u1,admin,policy_update,user_directory,yes,12,0,none,192.168.189.124,San Diego,managed_laptop,sess_3cd8b8e85e,success,17,2026-03-10,2,2.6,allow
+evt_6232b671422b,2026-03-10 17:59:45,u6,service_account,token_issue,system_scheduler,no,0,0,none,172.20.98.42,London,server_instance,sess_3a4204343e,success,17,2026-03-10,1,2.0,allow
+evt_735a5fcceb37,2026-03-10 18:13:12,u2,admin,token_issue,prod_db,yes,2,0,none,10.12.142.210,San Diego,managed_laptop,sess_de45dabf31,success,18,2026-03-10,0,0.0,allow
+evt_2f9fda20e442,2026-03-10 18:13:37,u5,service_account,api_call,api_gateway,no,2,0,none,10.12.172.126,Austin,server_instance,sess_766d7bbd32,success,18,2026-03-10,0,0.0,allow
+evt_f704f4eb10ed,2026-03-10 18:29:00,u5,service_account,system_sync,backup_service,no,1,0,none,10.12.190.99,Unknown,api_client,sess_aa8ce9c3af,success,18,2026-03-10,1,2.0,allow
+evt_b99404daf17d,2026-03-10 18:34:24,u3,manager,team_update,team_portal,yes,3,0,none,192.168.36.217,London,vpn_session,sess_45ad80420b,success,18,2026-03-10,0,0.0,allow
+evt_74eab836afe6,2026-03-10 19:22:16,u1,admin,role_change,identity_console,yes,9,0,none,192.168.9.138,London,managed_laptop,sess_580f73f5bd,success,19,2026-03-10,3,3.9000000000000004,allow
+evt_a061d9bfcab9,2026-03-10 19:30:40,u2,admin,user_create,identity_console,yes,11,0,none,192.168.207.240,New York,vpn_session,sess_a3e70ec630,success,19,2026-03-10,1,1.3,allow
+evt_3e1cf04e64c8,2026-03-10 19:58:10,u6,service_account,token_issue,api_gateway,no,0,0,none,172.16.40.83,Unknown,server_instance,sess_db439549f3,success,19,2026-03-10,2,4.0,step_up
+evt_bab1496556c3,2026-03-10 22:28:20,u4,manager,role_change,sensitive_dataset,no,2,1,after_hours_activity,10.12.171.148,Los Angeles,vpn_session,sess_ca64fe4183,success,22,2026-03-10,5,5.5,step_up
+evt_41deedf72552,2026-03-11 02:00:03,u2,admin,role_change,iam_policy,no,1,1,high_risk_action,10.12.89.234,Austin,vpn_session,sess_a4763409ba,success,2,2026-03-11,4,5.2,step_up
+evt_914fa19efeff,2026-03-11 05:53:16,u6,service_account,system_sync,backup_service,no,2,0,none,172.16.164.25,New York,server_instance,sess_58e369eaae,success,5,2026-03-11,1,2.0,allow
+evt_8ca20e99bee8,2026-03-11 07:17:07,u2,admin,token_issue,prod_db,yes,6,0,none,10.12.127.203,Unknown,vpn_session,sess_128866622c,success,7,2026-03-11,1,1.3,allow
+evt_349437b597c5,2026-03-11 07:25:11,u5,service_account,token_issue,api_gateway,no,1,0,none,172.16.107.40,London,api_client,sess_74e4c5a697,success,7,2026-03-11,2,4.0,step_up
+evt_7b72497b4634,2026-03-11 08:21:51,u6,service_account,token_issue,backup_service,no,1,0,none,172.16.4.123,New York,server_instance,sess_348d005743,success,8,2026-03-11,1,2.0,allow
+evt_a33a6ec956f9,2026-03-11 08:26:44,u5,service_account,system_sync,backup_service,no,0,0,none,192.168.252.8,Austin,server_instance,sess_b83c2cd2c3,success,8,2026-03-11,1,2.0,allow
+evt_bd3146c1a276,2026-03-11 09:12:33,u3,manager,team_update,team_portal,yes,13,0,none,172.16.95.241,London,vpn_session,sess_30903a1f7e,success,9,2026-03-11,0,0.0,allow
+evt_554823d730d3,2026-03-11 10:13:38,u6,service_account,token_issue,api_gateway,no,0,0,none,172.16.48.131,Austin,ci_cd_runner,sess_01c21387cd,success,10,2026-03-11,1,2.0,allow
+evt_ada58afffd54,2026-03-11 10:27:09,u1,admin,role_change,identity_console,yes,6,0,none,172.20.114.114,Los Angeles,vpn_session,sess_7e8bc74a69,success,10,2026-03-11,2,2.6,allow
+evt_0f4c2ff84a0b,2026-03-11 10:31:48,u1,admin,role_change,prod_db,yes,8,0,none,10.24.175.19,London,admin_workstation,sess_8bc7984b2a,success,10,2026-03-11,2,2.6,allow
+evt_68b1cab0e7bb,2026-03-11 10:32:45,u5,service_account,token_issue,system_scheduler,no,2,0,none,10.12.96.200,Austin,api_client,sess_02c029a4e8,success,10,2026-03-11,0,0.0,allow
+evt_1fc5cc35bd96,2026-03-11 10:42:21,u2,admin,policy_update,iam_policy,yes,9,0,none,10.12.13.149,San Diego,vpn_session,sess_a9192f9d39,success,10,2026-03-11,2,2.6,allow
+evt_1e169d8e6d47,2026-03-11 10:57:03,u3,manager,team_update,team_portal,yes,4,0,none,10.24.45.211,Unknown,vpn_session,sess_ba0a5f810c,success,10,2026-03-11,0,0.0,allow
+evt_01941a91045d,2026-03-11 11:18:36,u3,manager,read_report,internal_docs,yes,4,0,none,10.24.48.216,New York,managed_laptop,sess_d76fa1016b,success,11,2026-03-11,0,0.0,allow
+evt_b878cf0879f8,2026-03-11 11:33:48,u3,manager,access_approve,internal_docs,no,9,0,none,10.12.5.135,Los Angeles,managed_laptop,sess_c6f416f398,success,11,2026-03-11,0,0.0,allow
+evt_8ffda6de9563,2026-03-11 11:34:25,u3,manager,access_approve,finance_report,yes,13,0,none,10.24.3.213,Los Angeles,managed_laptop,sess_2c0860fbf0,success,11,2026-03-11,0,0.0,allow
+evt_87e9b14df40a,2026-03-11 11:44:51,u1,admin,access_approve,user_directory,yes,11,0,none,172.16.99.93,San Diego,vpn_session,sess_0f379d7a5f,success,11,2026-03-11,0,0.0,allow
+evt_d48cf1f3c875,2026-03-11 11:59:12,u1,admin,policy_update,iam_policy,yes,8,0,none,192.168.151.149,Austin,admin_workstation,sess_f8f21bb586,success,11,2026-03-11,4,5.2,step_up
+evt_98d8f7f7512d,2026-03-11 12:01:41,u1,admin,access_approve,iam_policy,no,6,0,none,10.12.183.119,London,vpn_session,sess_3e55e0220c,success,12,2026-03-11,2,2.6,allow
+evt_1dff1ead0c5d,2026-03-11 12:12:11,u1,admin,token_issue,prod_db,no,5,0,none,172.16.20.23,San Diego,managed_laptop,sess_a0e2940e44,success,12,2026-03-11,0,0.0,allow
+evt_d9338a219878,2026-03-11 12:15:24,u4,manager,read_report,finance_report,no,5,0,none,192.168.158.134,Unknown,managed_laptop,sess_f82c90dcce,success,12,2026-03-11,0,0.0,allow
+evt_e0424aefa766,2026-03-11 12:16:31,u3,manager,team_update,team_portal,yes,9,0,none,10.12.115.47,Unknown,vpn_session,sess_aff87ce7c5,success,12,2026-03-11,0,0.0,allow
+evt_f5b918afdf17,2026-03-11 12:30:31,u6,service_account,system_sync,api_gateway,no,0,0,none,172.16.122.55,Unknown,api_client,sess_eb06c2c18d,success,12,2026-03-11,1,2.0,allow
+evt_7e13bea72e29,2026-03-11 12:47:56,u1,admin,policy_update,iam_policy,yes,10,0,none,192.168.96.64,London,vpn_session,sess_151cc5088f,success,12,2026-03-11,4,5.2,step_up
+evt_23f12e9cd9d7,2026-03-11 12:52:05,u6,service_account,api_call,system_scheduler,no,2,0,none,192.168.78.221,Austin,api_client,sess_5b95697fe7,success,12,2026-03-11,0,0.0,allow
+evt_1a9b7457bcfc,2026-03-11 13:08:55,u6,service_account,api_call,api_gateway,no,2,0,none,192.168.165.221,Los Angeles,ci_cd_runner,sess_09c63a11c1,success,13,2026-03-11,0,0.0,allow
+evt_35dd5c3db861,2026-03-11 13:12:53,u2,admin,policy_update,identity_console,yes,3,0,none,10.24.223.231,London,admin_workstation,sess_4be86b8b7e,success,13,2026-03-11,2,2.6,allow
+evt_a70ba564ca0a,2026-03-11 13:48:26,u4,manager,team_update,finance_report,no,11,0,none,172.16.44.10,Austin,managed_laptop,sess_9ded7269cc,success,13,2026-03-11,0,0.0,allow
+evt_90432d56fb98,2026-03-11 13:50:01,u4,manager,access_approve,internal_docs,yes,6,0,none,10.24.46.220,Austin,managed_laptop,sess_9dd94b0918,success,13,2026-03-11,0,0.0,allow
+evt_ca07270d14c0,2026-03-11 13:56:54,u3,manager,access_approve,team_portal,no,8,0,none,172.20.16.186,Unknown,managed_laptop,sess_3dd3f483f4,success,13,2026-03-11,0,0.0,allow
+evt_2e57a8c248f2,2026-03-11 14:06:40,u1,admin,user_create,prod_db,yes,10,0,none,10.24.103.247,Los Angeles,managed_laptop,sess_fd0dd84403,success,14,2026-03-11,0,0.0,allow
+evt_875fae4c12d3,2026-03-11 14:09:45,u4,manager,access_approve,team_portal,no,14,0,none,10.12.143.246,London,managed_laptop,sess_78ee1b5649,success,14,2026-03-11,0,0.0,allow
+evt_2d8ce03f851b,2026-03-11 14:11:35,u4,manager,read_report,team_portal,yes,12,0,none,172.16.24.77,Los Angeles,managed_laptop,sess_e8513b4990,success,14,2026-03-11,0,0.0,allow
+evt_812724f971a3,2026-03-11 14:30:26,u1,admin,access_approve,user_directory,yes,9,0,none,10.24.20.191,Los Angeles,vpn_session,sess_a8bb646709,success,14,2026-03-11,0,0.0,allow
+evt_ee47d6f53167,2026-03-11 14:35:21,u5,service_account,system_sync,backup_service,no,0,0,none,10.12.198.240,San Diego,api_client,sess_e46af9cc00,success,14,2026-03-11,1,2.0,allow
+evt_8e6002177cbc,2026-03-11 14:49:25,u4,manager,team_update,internal_docs,yes,10,0,none,172.20.29.119,London,vpn_session,sess_49cdd9edb8,success,14,2026-03-11,0,0.0,allow
+evt_392459bb72c5,2026-03-11 14:50:41,u1,admin,token_issue,prod_db,no,2,0,none,10.12.217.100,Los Angeles,admin_workstation,sess_7c1d8fef35,success,14,2026-03-11,0,0.0,allow
+evt_c64dde3646e7,2026-03-11 15:09:09,u6,service_account,token_issue,api_gateway,no,1,0,none,172.16.211.147,New York,server_instance,sess_13207c18d3,success,15,2026-03-11,1,2.0,allow
+evt_72cf3122421a,2026-03-11 15:17:55,u6,service_account,api_call,api_gateway,no,1,0,none,10.12.6.202,London,api_client,sess_966990e453,success,15,2026-03-11,1,2.0,allow
+evt_757af2f33c03,2026-03-11 15:29:25,u4,manager,team_update,internal_docs,yes,5,0,none,10.12.6.137,Austin,managed_laptop,sess_29b53ffc0b,success,15,2026-03-11,0,0.0,allow
+evt_4be09368471b,2026-03-11 16:06:45,u5,service_account,token_issue,system_scheduler,no,1,0,none,172.20.151.77,Austin,server_instance,sess_db054f5d22,success,16,2026-03-11,1,2.0,allow
+evt_41fc6acde29a,2026-03-11 16:14:59,u1,admin,policy_update,identity_console,yes,2,0,none,172.20.242.55,Unknown,admin_workstation,sess_d14fa43805,success,16,2026-03-11,2,2.6,allow
+evt_ad1835a9c33d,2026-03-11 16:17:45,u3,manager,access_approve,internal_docs,yes,5,0,none,10.12.38.239,San Diego,managed_laptop,sess_04aba21652,success,16,2026-03-11,0,0.0,allow
+evt_c969160bb664,2026-03-11 16:35:41,u2,admin,policy_update,iam_policy,yes,7,0,none,172.16.179.84,New York,vpn_session,sess_c0852d988d,success,16,2026-03-11,2,2.6,allow
+evt_38c38195b72f,2026-03-11 16:43:36,u1,admin,user_create,prod_db,yes,12,0,none,192.168.159.226,Austin,admin_workstation,sess_fe992bbfbe,success,16,2026-03-11,0,0.0,allow
+evt_111351a0a267,2026-03-11 16:47:25,u2,admin,policy_update,identity_console,yes,7,0,none,10.12.78.213,Unknown,vpn_session,sess_a5cce6abdd,success,16,2026-03-11,2,2.6,allow
+evt_ae167ea6556a,2026-03-11 17:04:35,u1,admin,policy_update,iam_policy,yes,3,0,none,172.16.181.119,New York,admin_workstation,sess_87695e185a,success,17,2026-03-11,4,5.2,step_up
+evt_533cf53cfbc4,2026-03-11 17:19:31,u5,service_account,token_issue,backup_service,no,1,0,none,10.12.239.153,Austin,api_client,sess_c22bd028e5,success,17,2026-03-11,1,2.0,allow
+evt_56f4cb6d1608,2026-03-11 17:54:43,u5,service_account,system_sync,system_scheduler,no,1,0,none,10.24.252.131,London,server_instance,sess_3326979cf7,success,17,2026-03-11,1,2.0,allow
+evt_da284c174dbd,2026-03-11 17:55:40,u4,manager,read_report,team_portal,no,12,0,none,172.20.151.28,New York,managed_laptop,sess_f8e87ed90d,success,17,2026-03-11,0,0.0,allow
+evt_91e7ab2d818c,2026-03-11 18:54:55,u2,admin,token_issue,prod_db,yes,12,0,none,10.12.130.56,Los Angeles,vpn_session,sess_be0e4bd6e2,success,18,2026-03-11,0,0.0,allow
+evt_e676bb3879e1,2026-03-11 19:08:06,u6,service_account,system_sync,api_gateway,no,0,0,none,172.20.97.94,Los Angeles,server_instance,sess_d6a63afdbb,success,19,2026-03-11,2,4.0,step_up
+evt_678594909923,2026-03-11 19:18:32,u5,service_account,token_issue,backup_service,no,2,0,none,10.12.9.130,Unknown,server_instance,sess_3fd81289a3,success,19,2026-03-11,1,2.0,allow
+evt_0d63c0f17982,2026-03-11 20:52:15,u6,service_account,token_issue,system_scheduler,no,2,0,none,192.168.76.26,Austin,ci_cd_runner,sess_9440a3e8f0,success,20,2026-03-11,1,2.0,allow
+evt_8b1dacab5e35,2026-03-11 22:09:21,u4,manager,read_report,sensitive_dataset,yes,2,1,after_hours_activity,172.20.45.176,Unknown,vpn_session,sess_65bad59f4b,success,22,2026-03-11,3,3.3000000000000003,allow
+evt_b5fa246464b6,2026-03-12 02:58:29,u5,service_account,api_call,backup_service,no,0,1,after_hours_activity,10.24.169.76,Austin,api_client,sess_c82df69025,success,2,2026-03-12,2,4.0,step_up
+evt_308327d008cb,2026-03-12 05:36:08,u5,service_account,api_call,system_scheduler,no,0,0,none,172.20.26.98,Los Angeles,api_client,sess_e75bd9b18d,success,5,2026-03-12,2,4.0,step_up
+evt_9873e31dae9f,2026-03-12 05:42:07,u5,service_account,api_call,system_scheduler,no,0,0,none,10.24.216.38,London,api_client,sess_906299b000,success,5,2026-03-12,2,4.0,step_up
+evt_2d41696ef05c,2026-03-12 07:14:00,u5,service_account,token_issue,api_gateway,no,2,0,none,172.20.41.253,San Diego,ci_cd_runner,sess_8d11fae85c,success,7,2026-03-12,1,2.0,allow
+evt_ecc1a2cc4d84,2026-03-12 07:37:52,u6,service_account,api_call,api_gateway,no,2,0,none,192.168.21.91,Austin,ci_cd_runner,sess_f7e0e8e7e1,success,7,2026-03-12,1,2.0,allow
+evt_ba241665fd6f,2026-03-12 08:38:43,u4,manager,read_report,team_portal,yes,10,0,none,10.24.214.73,Austin,vpn_session,sess_901610cfe5,success,8,2026-03-12,0,0.0,allow
+evt_984bc46840ad,2026-03-12 09:01:37,u1,admin,role_change,identity_console,yes,10,0,none,192.168.223.43,Los Angeles,managed_laptop,sess_94fbf59222,success,9,2026-03-12,2,2.6,allow
+evt_9dcafb65105e,2026-03-12 09:14:17,u6,service_account,token_issue,system_scheduler,no,0,0,none,10.12.49.161,Unknown,api_client,sess_9a1b0c5445,success,9,2026-03-12,1,2.0,allow
+evt_198459e80548,2026-03-12 09:49:32,u2,admin,policy_update,iam_policy,yes,8,0,none,192.168.233.57,San Diego,vpn_session,sess_5bb370ca15,success,9,2026-03-12,2,2.6,allow
+evt_d800ae8bca85,2026-03-12 10:12:01,u3,manager,team_update,team_portal,no,4,0,none,172.20.225.134,San Diego,managed_laptop,sess_6a05a01301,success,10,2026-03-12,0,0.0,allow
+evt_ea729baf6064,2026-03-12 10:19:45,u6,service_account,api_call,backup_service,no,0,0,none,192.168.254.131,San Diego,api_client,sess_3f3a10e935,success,10,2026-03-12,1,2.0,allow
+evt_9c9f796b8b52,2026-03-12 10:32:43,u4,manager,access_approve,internal_docs,yes,3,0,none,10.24.31.166,Los Angeles,vpn_session,sess_eeb3bfc4a2,success,10,2026-03-12,0,0.0,allow
+evt_6600aa638567,2026-03-12 10:51:58,u6,service_account,api_call,system_scheduler,no,0,0,none,10.24.69.36,San Diego,api_client,sess_7fa28ce16e,success,10,2026-03-12,1,2.0,allow
+evt_1cb0bbd967fd,2026-03-12 11:06:00,u4,manager,read_report,finance_report,yes,3,0,none,192.168.65.202,Austin,vpn_session,sess_6f7ea1a32f,success,11,2026-03-12,0,0.0,allow
+evt_5078235a4902,2026-03-12 11:23:21,u4,manager,team_update,team_portal,yes,3,0,none,10.24.182.229,San Diego,vpn_session,sess_3512cc5c8c,success,11,2026-03-12,0,0.0,allow
+evt_c9df8ea3f1ff,2026-03-12 11:44:19,u1,admin,user_create,prod_db,yes,6,0,none,10.24.41.192,New York,vpn_session,sess_ef1facfaed,success,11,2026-03-12,0,0.0,allow
+evt_4ba3c732627e,2026-03-12 11:55:08,u6,service_account,token_issue,backup_service,no,0,0,none,10.12.109.240,Unknown,api_client,sess_8f158f5083,success,11,2026-03-12,1,2.0,allow
+evt_f9cd58ee2854,2026-03-12 12:02:24,u6,service_account,api_call,backup_service,no,0,0,none,10.24.74.141,Austin,ci_cd_runner,sess_9c064d8cd0,success,12,2026-03-12,1,2.0,allow
+evt_4b1806dc01ae,2026-03-12 12:20:17,u4,manager,read_report,team_portal,yes,14,0,none,192.168.18.165,Austin,managed_laptop,sess_05740a50cf,success,12,2026-03-12,0,0.0,allow
+evt_6b333e76d57e,2026-03-12 12:49:13,u3,manager,read_report,finance_report,yes,14,0,none,172.20.24.30,San Diego,managed_laptop,sess_93d6b289b5,success,12,2026-03-12,0,0.0,allow
+evt_5318606b949d,2026-03-12 12:54:05,u3,manager,team_update,finance_report,yes,3,0,none,172.16.164.114,New York,vpn_session,sess_cf315ddccf,success,12,2026-03-12,0,0.0,allow
+evt_ede86090cc04,2026-03-12 12:55:17,u3,manager,team_update,team_portal,yes,12,0,none,172.20.74.38,Los Angeles,vpn_session,sess_5ca5367c12,success,12,2026-03-12,0,0.0,allow
+evt_b4ab822525d7,2026-03-12 13:38:10,u1,admin,user_create,user_directory,yes,10,0,none,172.20.178.216,Los Angeles,managed_laptop,sess_6f075f1b3c,success,13,2026-03-12,0,0.0,allow
+evt_03b4ebfd7c06,2026-03-12 13:41:23,u5,service_account,token_issue,api_gateway,no,0,0,none,10.12.31.147,San Diego,ci_cd_runner,sess_3dcb1889ac,success,13,2026-03-12,1,2.0,allow
+evt_b944adc9da34,2026-03-12 13:55:56,u2,admin,access_approve,user_directory,no,12,0,none,10.24.185.127,Los Angeles,managed_laptop,sess_66daff978e,success,13,2026-03-12,2,2.6,allow
+evt_d77800313488,2026-03-12 13:58:34,u6,service_account,api_call,system_scheduler,no,1,0,none,192.168.26.72,Austin,ci_cd_runner,sess_661d58de8a,success,13,2026-03-12,1,2.0,allow
+evt_953fab59238c,2026-03-12 14:00:09,u3,manager,read_report,finance_report,yes,13,0,none,192.168.72.103,Austin,managed_laptop,sess_d5e1bd58e5,success,14,2026-03-12,0,0.0,allow
+evt_1f51f0cb8688,2026-03-12 14:04:53,u4,manager,access_approve,internal_docs,yes,9,0,none,10.24.102.17,Unknown,managed_laptop,sess_3dd12491be,success,14,2026-03-12,0,0.0,allow
+evt_3a56ac4e54ee,2026-03-12 14:08:50,u2,admin,access_approve,prod_db,yes,11,0,none,10.24.84.240,London,admin_workstation,sess_4a73fbdf30,success,14,2026-03-12,0,0.0,allow
+evt_a5e05e8ce074,2026-03-12 14:13:47,u1,admin,token_issue,identity_console,yes,2,0,none,172.20.49.70,Austin,vpn_session,sess_e85c515e7c,success,14,2026-03-12,0,0.0,allow
+evt_67ca879d20f4,2026-03-12 14:15:44,u6,service_account,system_sync,api_gateway,no,0,0,none,10.12.187.97,Unknown,ci_cd_runner,sess_ee1c3116aa,success,14,2026-03-12,1,2.0,allow
+evt_f4e12fee90ba,2026-03-12 14:33:30,u6,service_account,system_sync,system_scheduler,no,1,0,none,10.24.25.215,Austin,api_client,sess_e3706c73bd,success,14,2026-03-12,1,2.0,allow
+evt_8aaf9cbeb4b6,2026-03-12 14:33:35,u3,manager,read_report,team_portal,yes,13,0,none,192.168.151.211,New York,managed_laptop,sess_1552ce51c6,success,14,2026-03-12,0,0.0,allow
+evt_1173889ca9ee,2026-03-12 14:42:52,u4,manager,access_approve,finance_report,yes,6,0,none,172.20.108.60,San Diego,vpn_session,sess_54eb12b297,success,14,2026-03-12,0,0.0,allow
+evt_2c5ec56fd41f,2026-03-12 14:56:00,u2,admin,role_change,user_directory,yes,9,0,none,192.168.192.134,Los Angeles,admin_workstation,sess_f4a85318e5,success,14,2026-03-12,4,5.2,step_up
+evt_f29ef52e30a1,2026-03-12 14:57:39,u6,service_account,api_call,api_gateway,no,0,0,none,172.20.69.218,Austin,ci_cd_runner,sess_f4bbcc4af0,success,14,2026-03-12,1,2.0,allow
+evt_645aead4dd36,2026-03-12 15:18:20,u2,admin,user_create,identity_console,yes,4,0,none,192.168.212.39,Unknown,vpn_session,sess_ff6f3f95ac,success,15,2026-03-12,0,0.0,allow
+evt_35b208528959,2026-03-12 15:30:37,u4,manager,team_update,finance_report,yes,3,0,none,172.16.206.118,Austin,managed_laptop,sess_69b36f6f9e,success,15,2026-03-12,0,0.0,allow
+evt_0ceec1799a6a,2026-03-12 15:46:05,u3,manager,read_report,internal_docs,yes,14,0,none,192.168.14.163,Unknown,managed_laptop,sess_f5ee4f3732,success,15,2026-03-12,0,0.0,allow
+evt_721e99f43fc9,2026-03-12 15:48:00,u3,manager,team_update,internal_docs,yes,8,0,none,10.12.253.3,London,vpn_session,sess_80daa95a00,success,15,2026-03-12,0,0.0,allow
+evt_fe9ea93d622f,2026-03-12 16:00:42,u1,admin,policy_update,identity_console,yes,5,0,none,172.20.75.86,Austin,managed_laptop,sess_1aebad2ad3,success,16,2026-03-12,2,2.6,allow
+evt_1f16728282a1,2026-03-12 16:15:08,u1,admin,token_issue,prod_db,yes,9,0,none,10.24.159.214,Unknown,vpn_session,sess_c042892911,success,16,2026-03-12,0,0.0,allow
+evt_29c90b6e2ada,2026-03-12 16:42:43,u1,admin,token_issue,user_directory,yes,10,0,none,192.168.151.101,Los Angeles,managed_laptop,sess_6ee513698c,success,16,2026-03-12,0,0.0,allow
+evt_fe1cc8b975dd,2026-03-12 16:53:42,u5,service_account,token_issue,api_gateway,no,0,0,none,10.24.250.83,San Diego,api_client,sess_a8b20e489b,success,16,2026-03-12,1,2.0,allow
+evt_e47963576288,2026-03-12 17:06:05,u2,admin,role_change,prod_db,yes,4,0,none,10.24.25.26,San Diego,managed_laptop,sess_93ef0c8864,success,17,2026-03-12,2,2.6,allow
+evt_560dafb5f1a0,2026-03-12 17:11:20,u1,admin,access_approve,identity_console,yes,9,0,none,10.12.240.127,Los Angeles,managed_laptop,sess_8316858216,success,17,2026-03-12,0,0.0,allow
+evt_5bee57c455fb,2026-03-12 17:20:40,u3,manager,team_update,internal_docs,yes,12,0,none,172.16.49.224,Los Angeles,vpn_session,sess_cfad463d2e,success,17,2026-03-12,0,0.0,allow
+evt_51a806795970,2026-03-12 17:57:18,u6,service_account,token_issue,system_scheduler,no,1,0,none,10.24.165.25,Unknown,api_client,sess_50f4cf9f4e,success,17,2026-03-12,1,2.0,allow
+evt_7f00926ccf26,2026-03-12 18:19:30,u5,service_account,token_issue,backup_service,no,1,0,none,10.24.89.124,Unknown,api_client,sess_e395b73d36,success,18,2026-03-12,1,2.0,allow
+evt_a90fafffbfe5,2026-03-12 18:33:48,u2,admin,role_change,identity_console,yes,7,0,none,192.168.255.45,Unknown,managed_laptop,sess_b151dba98c,success,18,2026-03-12,2,2.6,allow
+evt_d8cad787e590,2026-03-12 18:49:38,u1,admin,token_issue,user_directory,yes,6,0,none,10.12.247.56,Unknown,admin_workstation,sess_0caf8cf1f3,success,18,2026-03-12,0,0.0,allow
+evt_60aec74698cb,2026-03-12 18:53:13,u2,admin,role_change,user_directory,yes,9,0,none,172.20.181.216,New York,managed_laptop,sess_64aba36ed7,success,18,2026-03-12,4,5.2,step_up
+evt_7e6570397f49,2026-03-12 19:43:46,u5,service_account,api_call,system_scheduler,no,0,0,none,172.20.247.125,New York,server_instance,sess_56a17b57aa,success,19,2026-03-12,2,4.0,step_up
+evt_dfc75ea18191,2026-03-12 20:54:26,u5,service_account,api_call,system_scheduler,no,0,0,none,192.168.213.205,Unknown,ci_cd_runner,sess_f9f812f5df,success,20,2026-03-12,2,4.0,step_up
+evt_50fbcc98afd3,2026-03-12 23:03:53,u5,service_account,token_issue,system_scheduler,no,2,0,none,10.12.172.47,Austin,ci_cd_runner,sess_5eae235ccf,success,23,2026-03-12,1,2.0,allow
+evt_4914b516a86c,2026-03-13 01:08:39,u5,service_account,token_issue,system_scheduler,no,0,0,none,192.168.29.179,Austin,ci_cd_runner,sess_210e9e6b60,success,1,2026-03-13,2,4.0,step_up
+evt_0e068fc7da71,2026-03-13 04:35:14,u5,service_account,system_sync,system_scheduler,no,1,0,none,192.168.238.160,San Diego,api_client,sess_533958eb53,success,4,2026-03-13,2,4.0,step_up
+evt_a424783f04e8,2026-03-13 07:28:15,u2,admin,user_create,prod_db,no,5,0,none,172.16.70.15,Austin,admin_workstation,sess_237fd8e762,success,7,2026-03-13,1,1.3,allow
+evt_c134354ac41c,2026-03-13 07:29:29,u6,service_account,api_call,backup_service,no,2,0,none,10.12.223.35,San Diego,ci_cd_runner,sess_1fc8d93065,success,7,2026-03-13,1,2.0,allow
+evt_1d94ec0a90b2,2026-03-13 07:38:10,u2,admin,access_approve,user_directory,yes,6,0,none,172.16.9.59,London,managed_laptop,sess_057c0e8695,success,7,2026-03-13,3,3.9000000000000004,allow
+evt_46165b7a56ba,2026-03-13 08:12:30,u6,service_account,token_issue,system_scheduler,no,0,0,none,192.168.122.151,New York,server_instance,sess_8990e4e0b8,success,8,2026-03-13,1,2.0,allow
+evt_c6c8e2b43bb2,2026-03-13 08:18:04,u5,service_account,api_call,system_scheduler,no,1,0,none,192.168.162.110,San Diego,api_client,sess_7721bddb8b,success,8,2026-03-13,1,2.0,allow
+evt_8b688f5f95a5,2026-03-13 08:27:56,u5,service_account,system_sync,api_gateway,no,1,0,none,172.20.0.54,Austin,ci_cd_runner,sess_e300ba28b4,success,8,2026-03-13,1,2.0,allow
+evt_cb7f66543934,2026-03-13 09:15:26,u5,service_account,token_issue,backup_service,no,2,0,none,172.16.89.92,San Diego,server_instance,sess_3494b8969d,success,9,2026-03-13,0,0.0,allow
+evt_c693214b8c8a,2026-03-13 09:24:01,u1,admin,role_change,prod_db,yes,9,0,none,192.168.153.11,Unknown,admin_workstation,sess_f65eb539e4,success,9,2026-03-13,2,2.6,allow
+evt_4a17a7ea496e,2026-03-13 10:06:47,u1,admin,access_approve,prod_db,yes,6,0,none,172.16.178.154,Los Angeles,vpn_session,sess_218650cf18,success,10,2026-03-13,0,0.0,allow
+evt_c6c73bfffca1,2026-03-13 10:11:50,u1,admin,user_create,prod_db,no,2,0,none,172.20.147.60,Los Angeles,managed_laptop,sess_3343f872de,success,10,2026-03-13,0,0.0,allow
+evt_9cc10f638553,2026-03-13 10:34:07,u4,manager,read_report,team_portal,yes,5,0,none,172.20.109.145,New York,vpn_session,sess_1452843591,success,10,2026-03-13,0,0.0,allow
+evt_50143a20e4ff,2026-03-13 10:46:21,u3,manager,read_report,finance_report,yes,7,0,none,172.16.43.173,Unknown,managed_laptop,sess_345867cbf3,success,10,2026-03-13,0,0.0,allow
+evt_02e5edbd48c7,2026-03-13 10:53:18,u4,manager,team_update,internal_docs,yes,13,0,none,10.24.91.21,Austin,vpn_session,sess_b085ade31e,success,10,2026-03-13,0,0.0,allow
+evt_f7ef405cacfd,2026-03-13 11:13:35,u5,service_account,system_sync,system_scheduler,no,2,0,none,10.24.224.126,New York,api_client,sess_8ac1141826,success,11,2026-03-13,0,0.0,allow
+evt_568e8d80f2b2,2026-03-13 11:20:49,u6,service_account,api_call,system_scheduler,no,2,0,none,172.20.249.184,Austin,server_instance,sess_5a4cf88c96,success,11,2026-03-13,0,0.0,allow
+evt_2e4a8bde0ede,2026-03-13 11:40:41,u1,admin,token_issue,user_directory,yes,5,0,none,10.12.23.137,Austin,admin_workstation,sess_70ef70e4f8,success,11,2026-03-13,0,0.0,allow
+evt_8fbfbcc39170,2026-03-13 11:44:16,u2,admin,policy_update,prod_db,no,3,0,none,10.12.137.27,San Diego,vpn_session,sess_75676ab417,success,11,2026-03-13,2,2.6,allow
+evt_793c01c68640,2026-03-13 12:08:00,u3,manager,access_approve,team_portal,no,8,0,none,10.24.112.75,Unknown,vpn_session,sess_f4665ceea6,success,12,2026-03-13,0,0.0,allow
+evt_20e45e34b651,2026-03-13 12:14:32,u4,manager,access_approve,finance_report,no,7,0,none,10.12.110.73,Los Angeles,managed_laptop,sess_762cf6547f,success,12,2026-03-13,0,0.0,allow
+evt_3204c46406f8,2026-03-13 12:36:17,u6,service_account,system_sync,backup_service,no,1,0,none,172.20.135.109,Los Angeles,api_client,sess_c2edb46121,success,12,2026-03-13,1,2.0,allow
+evt_94748c17e335,2026-03-13 12:46:41,u2,admin,role_change,iam_policy,yes,4,0,none,192.168.43.51,Unknown,managed_laptop,sess_2a92d3adff,success,12,2026-03-13,2,2.6,allow
+evt_71f9435901b9,2026-03-13 13:01:02,u1,admin,role_change,user_directory,yes,10,0,none,10.24.137.63,San Diego,managed_laptop,sess_ebac0b1c2b,success,13,2026-03-13,2,2.6,allow
+evt_a03846a8af53,2026-03-13 13:25:52,u6,service_account,system_sync,backup_service,no,0,0,none,10.12.106.202,San Diego,api_client,sess_d18520f33a,success,13,2026-03-13,1,2.0,allow
+evt_29dec4f62f20,2026-03-13 13:35:57,u4,manager,read_report,team_portal,yes,3,0,none,172.20.126.154,Austin,managed_laptop,sess_fd8ce00460,success,13,2026-03-13,0,0.0,allow
+evt_c9213cc413c8,2026-03-13 13:42:30,u5,service_account,token_issue,system_scheduler,no,1,0,none,10.12.180.36,Austin,server_instance,sess_528637ff8f,success,13,2026-03-13,1,2.0,allow
+evt_277e4290aeab,2026-03-13 13:58:45,u2,admin,user_create,iam_policy,yes,3,0,none,172.20.158.62,Los Angeles,admin_workstation,sess_b560ee8832,success,13,2026-03-13,0,0.0,allow
+evt_85508b01c0f6,2026-03-13 14:04:34,u5,service_account,api_call,api_gateway,no,1,0,none,172.16.225.209,New York,ci_cd_runner,sess_d7a47523f2,success,14,2026-03-13,1,2.0,allow
+evt_0d204dd8bae4,2026-03-13 14:22:52,u3,manager,team_update,internal_docs,yes,9,0,none,192.168.14.254,San Diego,vpn_session,sess_1ced8c322a,success,14,2026-03-13,0,0.0,allow
+evt_bffbc564dfda,2026-03-13 14:35:47,u1,admin,role_change,prod_db,yes,6,0,none,10.24.29.111,New York,vpn_session,sess_3296a2f7a7,success,14,2026-03-13,2,2.6,allow
+evt_97e44b50869e,2026-03-13 14:37:26,u3,manager,read_report,finance_report,no,14,0,none,10.12.113.16,London,managed_laptop,sess_9944c3881d,success,14,2026-03-13,0,0.0,allow
+evt_91bc97f890e8,2026-03-13 14:42:08,u2,admin,token_issue,iam_policy,no,5,0,none,192.168.228.131,Los Angeles,managed_laptop,sess_68d30ab18a,success,14,2026-03-13,0,0.0,allow
+evt_42a3b229c207,2026-03-13 15:03:11,u3,manager,read_report,finance_report,yes,6,0,none,10.24.188.62,London,managed_laptop,sess_e1fa7b2a17,success,15,2026-03-13,0,0.0,allow
+evt_c683013430e1,2026-03-13 15:18:35,u4,manager,access_approve,finance_report,no,3,0,none,10.24.105.2,Austin,managed_laptop,sess_872a4c600e,success,15,2026-03-13,0,0.0,allow
+evt_a8513b3c1f77,2026-03-13 15:26:02,u5,service_account,api_call,system_scheduler,no,2,0,none,10.24.236.119,Unknown,ci_cd_runner,sess_fe7a2719ff,success,15,2026-03-13,0,0.0,allow
+evt_761f54cc3283,2026-03-13 15:38:31,u6,service_account,token_issue,system_scheduler,no,2,0,none,192.168.22.217,New York,ci_cd_runner,sess_03703fb7ae,success,15,2026-03-13,0,0.0,allow
+evt_ce3746cc95f0,2026-03-13 15:42:44,u6,service_account,system_sync,api_gateway,no,2,0,none,172.16.240.25,Austin,api_client,sess_2f9ec12bc4,success,15,2026-03-13,0,0.0,allow
+evt_407bc12a05f2,2026-03-13 15:55:56,u5,service_account,api_call,system_scheduler,no,2,0,none,10.24.246.155,London,api_client,sess_56077b84bc,success,15,2026-03-13,0,0.0,allow
+evt_9c062bb044c4,2026-03-13 16:00:10,u4,manager,access_approve,internal_docs,yes,7,0,none,172.20.125.57,Los Angeles,managed_laptop,sess_a84224629b,success,16,2026-03-13,0,0.0,allow
+evt_745eea67f35c,2026-03-13 16:22:54,u2,admin,access_approve,iam_policy,yes,10,0,none,10.12.243.17,London,vpn_session,sess_890441f249,success,16,2026-03-13,0,0.0,allow
+evt_37b2ecc7df5a,2026-03-13 16:49:47,u5,service_account,token_issue,system_scheduler,no,2,0,none,10.24.67.216,New York,ci_cd_runner,sess_a88c435219,success,16,2026-03-13,0,0.0,allow
+evt_86873e873b8e,2026-03-13 16:52:05,u3,manager,access_approve,internal_docs,yes,15,0,none,10.12.202.154,Austin,vpn_session,sess_eccbd23f4a,success,16,2026-03-13,0,0.0,allow
+evt_49b0a40744c4,2026-03-13 17:20:12,u5,service_account,api_call,backup_service,no,0,0,none,10.12.31.41,New York,ci_cd_runner,sess_f513cd6f1f,success,17,2026-03-13,1,2.0,allow
+evt_47b1d069969f,2026-03-13 17:29:14,u4,manager,access_approve,finance_report,yes,3,0,none,10.24.253.51,Unknown,vpn_session,sess_dc9a905fa3,success,17,2026-03-13,0,0.0,allow
+evt_8ea48cdb28fc,2026-03-13 17:37:11,u3,manager,read_report,finance_report,no,13,0,none,172.20.98.75,San Diego,vpn_session,sess_b34250f85d,success,17,2026-03-13,0,0.0,allow
+evt_ed1e7f4647fe,2026-03-13 17:59:22,u1,admin,policy_update,identity_console,yes,6,0,none,10.24.14.91,New York,admin_workstation,sess_6ec6dd790d,success,17,2026-03-13,2,2.6,allow
+evt_a7a7fc8fbe23,2026-03-13 18:03:03,u2,admin,user_create,identity_console,yes,9,0,none,172.16.119.199,Austin,admin_workstation,sess_b626b20fae,success,18,2026-03-13,0,0.0,allow
+evt_fac8dad80ec6,2026-03-13 18:28:10,u6,service_account,api_call,system_scheduler,no,1,0,none,172.20.42.198,Austin,ci_cd_runner,sess_3eefc7c256,success,18,2026-03-13,1,2.0,allow
+evt_2ebe2a94ddd3,2026-03-13 18:34:09,u5,service_account,api_call,api_gateway,no,0,0,none,172.20.123.206,Austin,server_instance,sess_baeb0fe6e3,success,18,2026-03-13,1,2.0,allow
+evt_80c017a494b3,2026-03-13 18:44:23,u2,admin,role_change,iam_policy,yes,2,0,none,192.168.248.89,Unknown,admin_workstation,sess_a08283a742,success,18,2026-03-13,2,2.6,allow
+evt_8a06451b5244,2026-03-13 19:42:48,u1,admin,user_create,iam_policy,yes,12,0,none,172.20.152.102,Austin,managed_laptop,sess_123c652d52,success,19,2026-03-13,3,3.9000000000000004,allow
+evt_610147b7c527,2026-03-13 20:33:49,u2,admin,role_change,user_directory,yes,10,0,none,172.20.90.64,Los Angeles,vpn_session,sess_c773e7738c,success,20,2026-03-13,5,6.5,escalate
+evt_64f78c9b32e9,2026-03-13 20:42:19,u5,service_account,api_call,api_gateway,no,0,0,none,10.12.189.78,Los Angeles,server_instance,sess_64fc322a58,success,20,2026-03-13,2,4.0,step_up
+evt_7ee43401333f,2026-03-14 05:10:29,u5,service_account,token_issue,system_scheduler,no,2,0,none,10.12.85.132,Austin,api_client,sess_6a868c7315,success,5,2026-03-14,1,2.0,allow
+evt_6831ed579f55,2026-03-14 08:30:46,u5,service_account,system_sync,api_gateway,no,1,0,none,10.24.97.229,Los Angeles,api_client,sess_10ffa37c20,success,8,2026-03-14,1,2.0,allow
+evt_1baf98a7b380,2026-03-14 09:15:45,u2,admin,role_change,user_directory,yes,8,0,none,192.168.55.184,San Diego,vpn_session,sess_0d19036bd5,success,9,2026-03-14,4,5.2,step_up
+evt_e457a9755956,2026-03-14 09:52:47,u4,manager,read_report,finance_report,yes,10,0,none,172.16.17.43,Los Angeles,vpn_session,sess_436ba336de,success,9,2026-03-14,0,0.0,allow
+evt_a34890062b8f,2026-03-14 10:02:49,u3,manager,team_update,team_portal,yes,6,0,none,192.168.71.133,London,managed_laptop,sess_3f50512bb5,success,10,2026-03-14,0,0.0,allow
+evt_e845b5625ca6,2026-03-14 10:29:20,u3,manager,team_update,team_portal,yes,4,0,none,192.168.152.127,Austin,vpn_session,sess_b4341a2c50,success,10,2026-03-14,0,0.0,allow
+evt_6527e3707b7e,2026-03-14 10:43:33,u4,manager,access_approve,team_portal,no,13,0,none,172.16.89.235,New York,managed_laptop,sess_b228f206e9,success,10,2026-03-14,0,0.0,allow
+evt_31bbe9ebf664,2026-03-14 10:52:27,u4,manager,team_update,internal_docs,yes,7,0,none,172.20.184.127,San Diego,vpn_session,sess_80d787828b,success,10,2026-03-14,0,0.0,allow
+evt_15da76caeada,2026-03-14 11:21:19,u3,manager,read_report,internal_docs,no,3,0,none,10.12.26.204,San Diego,managed_laptop,sess_8a0ec505cd,success,11,2026-03-14,0,0.0,allow
+evt_f21d0863daa4,2026-03-14 11:25:11,u6,service_account,api_call,backup_service,no,2,0,none,10.24.218.42,London,api_client,sess_cf2980982a,success,11,2026-03-14,0,0.0,allow
+evt_265f6a1dcab4,2026-03-14 11:30:45,u6,service_account,token_issue,system_scheduler,no,1,0,none,172.20.102.224,Unknown,ci_cd_runner,sess_fd126d2167,success,11,2026-03-14,1,2.0,allow
+evt_222d996f39d6,2026-03-14 11:32:03,u3,manager,access_approve,team_portal,no,4,0,none,172.20.130.26,Unknown,managed_laptop,sess_39aff9e610,success,11,2026-03-14,0,0.0,allow
+evt_130f1beb9343,2026-03-14 11:37:27,u1,admin,user_create,user_directory,yes,7,0,none,172.16.192.80,San Diego,admin_workstation,sess_85f2665ed6,success,11,2026-03-14,0,0.0,allow
+evt_f56a80139bcc,2026-03-14 11:47:22,u1,admin,role_change,user_directory,yes,6,0,none,10.12.1.167,San Diego,vpn_session,sess_9ca439a5df,success,11,2026-03-14,2,2.6,allow
+evt_318b74361ea9,2026-03-14 11:50:52,u3,manager,team_update,internal_docs,yes,7,0,none,192.168.81.50,New York,managed_laptop,sess_5aee592ea4,success,11,2026-03-14,0,0.0,allow
+evt_3e96eb7c6e10,2026-03-14 12:23:06,u4,manager,read_report,internal_docs,yes,15,0,none,10.24.213.155,Los Angeles,vpn_session,sess_d376bd48dc,success,12,2026-03-14,0,0.0,allow
+evt_990564ec69f0,2026-03-14 12:43:36,u1,admin,role_change,iam_policy,yes,8,0,none,172.16.17.230,San Diego,managed_laptop,sess_192a11ef42,success,12,2026-03-14,4,5.2,step_up
+evt_299a7c7ea7b8,2026-03-14 12:48:04,u6,service_account,system_sync,api_gateway,no,0,0,none,10.12.230.95,New York,ci_cd_runner,sess_ec993eb238,success,12,2026-03-14,1,2.0,allow
+evt_b644b1e639ea,2026-03-14 12:48:51,u2,admin,access_approve,prod_db,yes,10,0,none,10.24.253.2,New York,vpn_session,sess_e929090e2f,success,12,2026-03-14,0,0.0,allow
+evt_cb2c1314b0c4,2026-03-14 13:01:38,u1,admin,policy_update,identity_console,yes,3,0,none,172.20.213.41,Los Angeles,managed_laptop,sess_382698f437,success,13,2026-03-14,2,2.6,allow
+evt_0def9edd2105,2026-03-14 13:16:07,u6,service_account,token_issue,api_gateway,no,0,0,none,10.24.67.30,Austin,ci_cd_runner,sess_d78056fa01,success,13,2026-03-14,1,2.0,allow
+evt_f1f7b88891ff,2026-03-14 13:48:31,u1,admin,access_approve,prod_db,yes,10,0,none,10.12.131.29,Austin,admin_workstation,sess_f25afdcf67,success,13,2026-03-14,0,0.0,allow
+evt_06f33b964426,2026-03-14 13:50:45,u6,service_account,system_sync,system_scheduler,no,0,0,none,192.168.196.213,New York,server_instance,sess_643bd9c372,success,13,2026-03-14,1,2.0,allow
+evt_2419363f0a24,2026-03-14 13:59:04,u3,manager,read_report,team_portal,yes,5,0,none,10.12.108.125,Los Angeles,vpn_session,sess_1a86c86b3d,success,13,2026-03-14,0,0.0,allow
+evt_e4dc0de9329e,2026-03-14 14:10:37,u4,manager,access_approve,team_portal,no,14,0,none,172.16.239.37,Los Angeles,vpn_session,sess_9712fc59c4,success,14,2026-03-14,0,0.0,allow
+evt_a89b9bebab67,2026-03-14 14:36:18,u1,admin,access_approve,identity_console,yes,7,0,none,172.20.72.220,Unknown,managed_laptop,sess_144513624c,success,14,2026-03-14,0,0.0,allow
+evt_225e0cc58a1a,2026-03-14 15:01:39,u4,manager,team_update,finance_report,no,13,0,none,172.20.202.191,Austin,vpn_session,sess_8ffc255bc1,success,15,2026-03-14,0,0.0,allow
+evt_09ef369c22da,2026-03-14 15:11:12,u2,admin,role_change,prod_db,yes,8,0,none,172.16.254.192,Unknown,managed_laptop,sess_6e8b74dbbf,success,15,2026-03-14,2,2.6,allow
+evt_585b6bdf61b4,2026-03-14 15:28:36,u3,manager,read_report,internal_docs,no,4,0,none,172.20.149.99,San Diego,managed_laptop,sess_8a297e074e,success,15,2026-03-14,0,0.0,allow
+evt_e757a85d0f8f,2026-03-14 15:28:58,u1,admin,access_approve,iam_policy,yes,11,0,none,10.24.186.133,London,managed_laptop,sess_16dce43dd9,success,15,2026-03-14,2,2.6,allow
+evt_c36f22aeaa0d,2026-03-14 15:39:40,u6,service_account,api_call,system_scheduler,no,0,0,none,172.20.34.27,Los Angeles,server_instance,sess_7dc94d3138,success,15,2026-03-14,1,2.0,allow
+evt_e98fcedce13d,2026-03-14 15:40:46,u6,service_account,system_sync,backup_service,no,1,0,none,172.16.155.158,Unknown,api_client,sess_e74387d61d,success,15,2026-03-14,1,2.0,allow
+evt_c00a2a1c619c,2026-03-14 15:55:17,u4,manager,read_report,team_portal,no,8,0,none,172.16.92.8,Austin,vpn_session,sess_d2aa4b75fe,success,15,2026-03-14,0,0.0,allow
+evt_4c1c142a53b4,2026-03-14 16:09:45,u6,service_account,system_sync,system_scheduler,no,0,0,none,10.12.154.142,San Diego,api_client,sess_14bf24058b,success,16,2026-03-14,1,2.0,allow
+evt_3a2974a80e8b,2026-03-14 16:17:01,u3,manager,team_update,internal_docs,yes,4,0,none,10.24.145.143,Unknown,managed_laptop,sess_af18b59729,success,16,2026-03-14,0,0.0,allow
+evt_1789208f6860,2026-03-14 16:22:41,u6,service_account,system_sync,api_gateway,no,1,0,none,10.12.237.73,San Diego,server_instance,sess_945370b2f8,success,16,2026-03-14,1,2.0,allow
+evt_99f508681629,2026-03-14 16:59:57,u1,admin,token_issue,user_directory,yes,7,0,none,10.24.246.100,Unknown,admin_workstation,sess_53e8cff0b3,success,16,2026-03-14,0,0.0,allow
+evt_6e42af957a8d,2026-03-14 17:09:19,u5,service_account,api_call,system_scheduler,no,2,0,none,192.168.38.154,San Diego,ci_cd_runner,sess_a8ad945a9d,success,17,2026-03-14,0,0.0,allow
+evt_03fef1e41a03,2026-03-14 17:53:59,u1,admin,policy_update,identity_console,yes,4,0,none,10.12.102.149,San Diego,managed_laptop,sess_a8197f03cf,success,17,2026-03-14,2,2.6,allow
+evt_76b7d4c58877,2026-03-14 17:55:18,u5,service_account,token_issue,system_scheduler,no,1,0,none,172.20.223.8,San Diego,server_instance,sess_90fe1b4f10,success,17,2026-03-14,1,2.0,allow
+evt_e8bd1dcef5fa,2026-03-14 19:04:53,u5,service_account,system_sync,backup_service,no,2,0,none,10.12.0.221,San Diego,api_client,sess_b74e6e8c7a,success,19,2026-03-14,1,2.0,allow
+evt_415979b1ae05,2026-03-14 20:52:23,u5,service_account,system_sync,system_scheduler,no,2,0,none,172.20.178.50,Los Angeles,api_client,sess_39e8d911d3,success,20,2026-03-14,1,2.0,allow
+evt_9190f44a9438,2026-03-14 20:56:09,u5,service_account,token_issue,backup_service,no,1,0,none,172.16.73.185,New York,ci_cd_runner,sess_f8ffdbc51d,success,20,2026-03-14,2,4.0,step_up
+evt_977aab6804b1,2026-03-14 22:07:09,u1,admin,role_change,root_account,no,0,1,fast_approval,172.16.191.192,Unknown,vpn_session,sess_6e8e26a6b7,success,22,2026-03-14,6,7.800000000000001,escalate
+evt_e9293bd780ad,2026-03-15 00:44:33,u1,admin,access_approve,sensitive_dataset,no,2,1,unusual_target,10.24.222.254,Austin,admin_workstation,sess_6ebe2785a0,success,0,2026-03-15,3,3.9000000000000004,allow
+evt_9371815b1357,2026-03-15 00:58:59,u6,service_account,token_issue,backup_service,no,1,0,none,10.12.184.52,San Diego,api_client,sess_c4a20d6beb,success,0,2026-03-15,2,4.0,step_up
+evt_18e2f00667b5,2026-03-15 07:16:52,u5,service_account,api_call,system_scheduler,no,0,0,none,172.20.17.159,London,api_client,sess_0b547a84fa,success,7,2026-03-15,2,4.0,step_up
+evt_52bc0b0c4da5,2026-03-15 07:30:12,u5,service_account,system_sync,system_scheduler,no,1,0,none,172.20.119.28,Unknown,api_client,sess_1549d5918d,success,7,2026-03-15,2,4.0,step_up
+evt_9d71eda57cce,2026-03-15 07:38:30,u6,service_account,token_issue,system_scheduler,no,2,0,none,172.20.188.180,Austin,ci_cd_runner,sess_77d4a27354,success,7,2026-03-15,1,2.0,allow
+evt_aa292f55c377,2026-03-15 08:38:09,u6,service_account,system_sync,backup_service,no,2,0,none,10.12.169.197,Austin,server_instance,sess_5df59004d3,success,8,2026-03-15,0,0.0,allow
+evt_1b23c10be7d7,2026-03-15 08:50:03,u6,service_account,token_issue,system_scheduler,no,2,0,none,10.24.137.58,London,server_instance,sess_4683bc6252,success,8,2026-03-15,0,0.0,allow
+evt_dca39b95b0e8,2026-03-15 08:58:47,u3,manager,read_report,internal_docs,yes,3,0,none,172.20.195.54,Austin,managed_laptop,sess_de3158e6bf,success,8,2026-03-15,0,0.0,allow
+evt_6585dfa728a9,2026-03-15 08:59:03,u4,manager,access_approve,team_portal,no,13,0,none,172.16.219.226,San Diego,managed_laptop,sess_0b1a238bac,success,8,2026-03-15,0,0.0,allow
+evt_3495be21455c,2026-03-15 09:24:17,u1,admin,access_approve,prod_db,yes,2,0,none,172.20.82.40,San Diego,vpn_session,sess_620c8cfdd3,success,9,2026-03-15,0,0.0,allow
+evt_6936f56c972c,2026-03-15 10:04:43,u1,admin,token_issue,prod_db,yes,9,0,none,10.24.122.141,Los Angeles,admin_workstation,sess_a72054dc1f,success,10,2026-03-15,0,0.0,allow
+evt_d16de0ad6b95,2026-03-15 10:22:08,u5,service_account,system_sync,api_gateway,no,0,0,none,10.24.83.168,San Diego,server_instance,sess_06ddd966af,success,10,2026-03-15,1,2.0,allow
+evt_abeb8677647a,2026-03-15 10:24:40,u3,manager,team_update,internal_docs,no,5,0,none,192.168.30.156,San Diego,vpn_session,sess_2f74d5b131,success,10,2026-03-15,0,0.0,allow
+evt_e9a4770eeb2a,2026-03-15 10:33:34,u3,manager,team_update,team_portal,yes,9,0,none,10.12.135.134,San Diego,managed_laptop,sess_9f05f28d4d,success,10,2026-03-15,0,0.0,allow
+evt_9e61aa81d3b8,2026-03-15 11:09:02,u3,manager,access_approve,team_portal,no,10,0,none,10.24.5.108,London,managed_laptop,sess_11da7cec45,success,11,2026-03-15,0,0.0,allow
+evt_bd6c47450358,2026-03-15 11:25:49,u3,manager,team_update,internal_docs,yes,10,0,none,10.12.180.172,New York,managed_laptop,sess_b5d8608c04,success,11,2026-03-15,0,0.0,allow
+evt_b6e27df42aae,2026-03-15 11:30:28,u2,admin,user_create,user_directory,yes,7,0,none,10.24.133.160,New York,admin_workstation,sess_51627ad0c7,success,11,2026-03-15,2,2.6,allow
+evt_6d7001495433,2026-03-15 11:45:00,u2,admin,user_create,iam_policy,yes,5,0,none,172.16.29.90,Austin,managed_laptop,sess_80ae7f852b,success,11,2026-03-15,0,0.0,allow
+evt_fa7372856bdc,2026-03-15 12:12:31,u2,admin,policy_update,identity_console,yes,4,0,none,192.168.63.191,New York,managed_laptop,sess_7d2e6b6c40,success,12,2026-03-15,2,2.6,allow
+evt_c918ef369147,2026-03-15 12:18:36,u3,manager,access_approve,team_portal,yes,15,0,none,10.12.235.141,New York,vpn_session,sess_974d51eb27,success,12,2026-03-15,0,0.0,allow
+evt_56551520bbb0,2026-03-15 12:35:13,u3,manager,team_update,finance_report,yes,11,0,none,10.12.223.112,New York,managed_laptop,sess_b8538432a7,success,12,2026-03-15,0,0.0,allow
+evt_a2112615187e,2026-03-15 12:46:16,u3,manager,team_update,team_portal,yes,13,0,none,192.168.30.235,London,managed_laptop,sess_0f62d88124,success,12,2026-03-15,0,0.0,allow
+evt_a72b336a484f,2026-03-15 13:03:55,u2,admin,user_create,iam_policy,no,4,0,none,172.16.253.62,Austin,vpn_session,sess_28e860a52c,success,13,2026-03-15,0,0.0,allow
+evt_fac87c1ffa6c,2026-03-15 13:12:36,u4,manager,access_approve,internal_docs,yes,13,0,none,172.16.104.144,New York,vpn_session,sess_e039df147c,success,13,2026-03-15,0,0.0,allow
+evt_0e3eda2468cb,2026-03-15 13:19:55,u3,manager,read_report,internal_docs,no,4,0,none,192.168.254.132,New York,vpn_session,sess_e8200424c9,success,13,2026-03-15,0,0.0,allow
+evt_bd6acaf81e12,2026-03-15 13:26:50,u2,admin,policy_update,identity_console,no,2,0,none,10.24.68.154,Unknown,vpn_session,sess_b95aa89cef,success,13,2026-03-15,2,2.6,allow
+evt_59cc0171ff8f,2026-03-15 13:27:29,u4,manager,access_approve,finance_report,yes,8,0,none,172.20.96.242,San Diego,managed_laptop,sess_40fdb6b8d4,success,13,2026-03-15,0,0.0,allow
+evt_8afd887e6a78,2026-03-15 13:43:42,u4,manager,team_update,team_portal,yes,9,0,none,10.24.39.163,London,vpn_session,sess_c709df5aa2,success,13,2026-03-15,0,0.0,allow
+evt_eed12d40cf98,2026-03-15 13:46:08,u4,manager,team_update,internal_docs,yes,5,0,none,10.12.251.222,London,vpn_session,sess_38d0d1eb5a,success,13,2026-03-15,0,0.0,allow
+evt_70cea7f45c91,2026-03-15 13:47:33,u4,manager,team_update,finance_report,yes,15,0,none,192.168.156.47,New York,vpn_session,sess_3652df6d66,success,13,2026-03-15,0,0.0,allow
+evt_514f415ab9b5,2026-03-15 14:14:46,u3,manager,read_report,finance_report,yes,6,0,none,10.12.160.159,London,managed_laptop,sess_c012de69d2,success,14,2026-03-15,0,0.0,allow
+evt_e71a6cc09ae6,2026-03-15 14:23:24,u4,manager,access_approve,team_portal,no,5,0,none,172.16.163.92,Austin,vpn_session,sess_f50f4d9580,success,14,2026-03-15,0,0.0,allow
+evt_a94f79cfaa04,2026-03-15 14:27:10,u4,manager,team_update,finance_report,no,13,0,none,10.24.157.209,London,vpn_session,sess_9ba9158d71,success,14,2026-03-15,0,0.0,allow
+evt_06eecbc71b93,2026-03-15 15:00:06,u4,manager,read_report,internal_docs,yes,8,0,none,10.12.250.159,San Diego,managed_laptop,sess_754947ac0f,success,15,2026-03-15,0,0.0,allow
+evt_82515b8207bd,2026-03-15 15:20:41,u1,admin,user_create,iam_policy,no,4,0,none,192.168.149.64,New York,vpn_session,sess_353e127673,success,15,2026-03-15,2,2.6,allow
+evt_5b091bb0ce8f,2026-03-15 15:28:22,u6,service_account,system_sync,backup_service,no,2,0,none,10.24.22.183,San Diego,api_client,sess_598fad32e1,success,15,2026-03-15,0,0.0,allow
+evt_6ea785b701c3,2026-03-15 16:17:35,u6,service_account,api_call,system_scheduler,no,0,0,none,10.12.159.214,San Diego,api_client,sess_20d92eabee,success,16,2026-03-15,1,2.0,allow
+evt_931f92a57dc3,2026-03-15 16:26:50,u2,admin,policy_update,prod_db,no,4,0,none,172.16.103.216,Los Angeles,vpn_session,sess_b9a0be5af5,success,16,2026-03-15,2,2.6,allow
+evt_8f275ca89068,2026-03-15 16:36:46,u2,admin,access_approve,identity_console,yes,10,0,none,192.168.78.236,Unknown,vpn_session,sess_6e7730450f,success,16,2026-03-15,0,0.0,allow
+evt_878824334c23,2026-03-15 17:45:33,u6,service_account,system_sync,api_gateway,no,2,0,none,192.168.247.101,Unknown,api_client,sess_8f3d7e5a30,success,17,2026-03-15,0,0.0,allow
+evt_221f75284ae1,2026-03-15 19:25:07,u1,admin,user_create,user_directory,yes,10,0,none,172.16.61.181,New York,admin_workstation,sess_6088b41ec5,success,19,2026-03-15,1,1.3,allow
+evt_506d5c28756a,2026-03-15 19:40:02,u2,admin,token_issue,prod_db,yes,10,0,none,192.168.254.121,Los Angeles,admin_workstation,sess_3ad1a6a58e,success,19,2026-03-15,1,1.3,allow
+evt_eca4bbfeccfd,2026-03-15 21:01:50,u6,service_account,system_sync,api_gateway,no,1,0,none,10.24.101.21,London,server_instance,sess_4c26771845,success,21,2026-03-15,2,4.0,step_up
+evt_b1f4e4b9f6bb,2026-03-16 01:24:48,u6,service_account,system_sync,api_gateway,no,2,0,none,10.24.16.94,London,api_client,sess_28d115b646,success,1,2026-03-16,1,2.0,allow
+evt_98fa812cbfc3,2026-03-16 05:24:29,u5,service_account,api_call,system_scheduler,no,0,0,none,172.20.44.245,Austin,server_instance,sess_081ac4cfab,success,5,2026-03-16,2,4.0,step_up
+evt_a3720bc00974,2026-03-16 06:25:38,u6,service_account,system_sync,api_gateway,no,2,0,none,10.24.151.230,Austin,api_client,sess_ba685df5b0,success,6,2026-03-16,1,2.0,allow
+evt_dfa34fece0c3,2026-03-16 08:41:09,u1,admin,policy_update,iam_policy,no,3,0,none,172.20.109.10,London,managed_laptop,sess_8376a031ce,success,8,2026-03-16,4,5.2,step_up
+evt_8e7d47330a52,2026-03-16 09:19:04,u2,admin,token_issue,user_directory,yes,5,0,none,172.20.21.239,Unknown,vpn_session,sess_e9552584d7,success,9,2026-03-16,2,2.6,allow
+evt_c2a1bd57f63f,2026-03-16 09:22:23,u1,admin,token_issue,user_directory,yes,5,0,none,192.168.126.45,Austin,managed_laptop,sess_b5f48a625e,success,9,2026-03-16,0,0.0,allow
+evt_3a238e1f84a9,2026-03-16 09:45:01,u6,service_account,api_call,system_scheduler,no,1,0,none,10.24.209.91,Los Angeles,ci_cd_runner,sess_79ba7c343b,success,9,2026-03-16,1,2.0,allow
+evt_d58919883ee8,2026-03-16 09:51:26,u3,manager,team_update,internal_docs,yes,14,0,none,10.12.218.191,London,vpn_session,sess_cd85038e1a,success,9,2026-03-16,0,0.0,allow
+evt_7896b48e16ee,2026-03-16 10:10:38,u2,admin,policy_update,identity_console,no,10,0,none,10.12.28.216,Austin,admin_workstation,sess_0ea67cff81,success,10,2026-03-16,2,2.6,allow
+evt_2502c9f2643e,2026-03-16 10:40:35,u4,manager,read_report,finance_report,yes,9,0,none,172.20.114.50,Austin,vpn_session,sess_4b8f771c14,success,10,2026-03-16,0,0.0,allow
+evt_30a1f964d881,2026-03-16 10:48:18,u2,admin,policy_update,identity_console,yes,2,0,none,172.20.228.51,Austin,managed_laptop,sess_7969b4c5f1,success,10,2026-03-16,2,2.6,allow
+evt_f0bbe2cb1737,2026-03-16 10:55:22,u2,admin,user_create,iam_policy,yes,11,0,none,172.20.203.152,San Diego,vpn_session,sess_1662cace59,success,10,2026-03-16,0,0.0,allow
+evt_4126eec149ca,2026-03-16 11:01:42,u5,service_account,system_sync,backup_service,no,0,0,none,10.12.8.64,New York,server_instance,sess_685fe4214c,success,11,2026-03-16,1,2.0,allow
+evt_7f6aac98eb9d,2026-03-16 11:02:03,u2,admin,policy_update,prod_db,yes,5,0,none,172.20.231.41,New York,vpn_session,sess_f3eb8a9a20,success,11,2026-03-16,2,2.6,allow
+evt_214d45edd510,2026-03-16 11:06:02,u5,service_account,api_call,api_gateway,no,0,0,none,192.168.238.136,New York,server_instance,sess_7568ebdbc1,success,11,2026-03-16,1,2.0,allow
+evt_49e99ac0026c,2026-03-16 11:10:12,u3,manager,read_report,team_portal,no,5,0,none,192.168.27.73,Unknown,managed_laptop,sess_9fd259c60b,success,11,2026-03-16,0,0.0,allow
+evt_e3b6a462cc30,2026-03-16 11:14:48,u3,manager,read_report,internal_docs,no,11,0,none,172.20.146.101,New York,vpn_session,sess_08b5650d95,success,11,2026-03-16,0,0.0,allow
+evt_26c9c657e0eb,2026-03-16 11:37:44,u4,manager,access_approve,internal_docs,yes,14,0,none,172.20.54.62,London,managed_laptop,sess_d4a6e23bae,success,11,2026-03-16,0,0.0,allow
+evt_ffedd0a04328,2026-03-16 11:40:37,u3,manager,read_report,finance_report,yes,3,0,none,10.12.4.58,London,managed_laptop,sess_26610f7dd3,success,11,2026-03-16,0,0.0,allow
+evt_ca4f580b0cf2,2026-03-16 11:41:20,u3,manager,access_approve,finance_report,yes,11,0,none,192.168.228.22,Los Angeles,managed_laptop,sess_576c9bf2f6,success,11,2026-03-16,0,0.0,allow
+evt_e094af4b5069,2026-03-16 12:00:58,u4,manager,access_approve,finance_report,no,11,0,none,10.24.31.16,Unknown,vpn_session,sess_650d5c1b69,success,12,2026-03-16,0,0.0,allow
+evt_d9d52b15cf6a,2026-03-16 12:27:51,u1,admin,user_create,user_directory,yes,4,0,none,172.16.237.205,London,vpn_session,sess_d36257a013,success,12,2026-03-16,0,0.0,allow
+evt_e807cfa96ae8,2026-03-16 12:58:11,u1,admin,token_issue,user_directory,yes,2,0,none,172.20.83.64,Austin,admin_workstation,sess_385e61b44e,success,12,2026-03-16,0,0.0,allow
+evt_04f2b10704aa,2026-03-16 13:01:40,u4,manager,read_report,team_portal,yes,10,0,none,192.168.100.126,Los Angeles,vpn_session,sess_84eb43b8d6,success,13,2026-03-16,0,0.0,allow
+evt_2fe76c6fe5f3,2026-03-16 13:14:15,u3,manager,team_update,finance_report,yes,9,0,none,172.20.80.216,London,vpn_session,sess_2c30c8c57c,success,13,2026-03-16,0,0.0,allow
+evt_7ddb35c4abdf,2026-03-16 13:22:03,u2,admin,role_change,iam_policy,no,7,0,none,172.20.63.129,Los Angeles,vpn_session,sess_4d2d1a6bd5,success,13,2026-03-16,2,2.6,allow
+evt_149c7cdad98f,2026-03-16 13:22:37,u3,manager,access_approve,internal_docs,yes,12,0,none,10.24.128.29,San Diego,vpn_session,sess_1826422393,success,13,2026-03-16,0,0.0,allow
+evt_7cafd9502236,2026-03-16 13:24:21,u3,manager,team_update,team_portal,no,15,0,none,10.12.89.173,London,managed_laptop,sess_4dcf2c6201,success,13,2026-03-16,0,0.0,allow
+evt_8ab649a1b021,2026-03-16 13:25:50,u4,manager,team_update,team_portal,yes,11,0,none,10.12.40.85,Los Angeles,vpn_session,sess_28ffd8326e,success,13,2026-03-16,0,0.0,allow
+evt_849ad669cdf6,2026-03-16 13:49:05,u2,admin,role_change,prod_db,no,3,0,none,172.16.188.223,New York,admin_workstation,sess_f7ed7f411a,success,13,2026-03-16,2,2.6,allow
+evt_9ebaaf87f3b7,2026-03-16 14:04:52,u1,admin,role_change,identity_console,yes,11,0,none,10.24.219.51,London,managed_laptop,sess_f682160b8e,success,14,2026-03-16,2,2.6,allow
+evt_a4618ffbcb91,2026-03-16 14:15:32,u4,manager,read_report,team_portal,yes,14,0,none,192.168.96.171,New York,vpn_session,sess_a75554205f,success,14,2026-03-16,0,0.0,allow
+evt_d549e9e8575c,2026-03-16 14:15:44,u5,service_account,api_call,backup_service,no,0,0,none,192.168.53.136,Los Angeles,ci_cd_runner,sess_6ccc501736,success,14,2026-03-16,1,2.0,allow
+evt_037d7823474d,2026-03-16 14:15:49,u6,service_account,api_call,api_gateway,no,2,0,none,172.20.76.15,New York,api_client,sess_be89d69f8a,success,14,2026-03-16,0,0.0,allow
+evt_d1ab0be40f3c,2026-03-16 14:24:52,u1,admin,token_issue,prod_db,no,3,0,none,172.16.199.157,Austin,admin_workstation,sess_3acbbb46a9,success,14,2026-03-16,0,0.0,allow
+evt_54035233223c,2026-03-16 14:31:00,u5,service_account,api_call,backup_service,no,0,0,none,10.12.219.232,San Diego,server_instance,sess_fb51103707,success,14,2026-03-16,1,2.0,allow
+evt_e2b866241fc1,2026-03-16 15:03:53,u1,admin,token_issue,user_directory,yes,5,0,none,172.16.126.36,San Diego,managed_laptop,sess_2736f43577,success,15,2026-03-16,0,0.0,allow
+evt_ba3c3ed8457c,2026-03-16 15:06:16,u1,admin,role_change,prod_db,yes,11,0,none,192.168.207.207,New York,admin_workstation,sess_b6f2365f76,success,15,2026-03-16,2,2.6,allow
+evt_9769139688d0,2026-03-16 16:21:50,u3,manager,team_update,finance_report,yes,7,0,none,172.16.70.139,Los Angeles,managed_laptop,sess_4c0930f49e,success,16,2026-03-16,0,0.0,allow
+evt_39567be1f119,2026-03-16 16:25:15,u1,admin,policy_update,prod_db,yes,6,0,none,10.24.20.200,London,managed_laptop,sess_bafb9ac332,success,16,2026-03-16,2,2.6,allow
+evt_f89cc9d9e49c,2026-03-16 16:55:36,u3,manager,access_approve,team_portal,yes,5,0,none,172.16.214.248,San Diego,vpn_session,sess_e1ef3b3f34,success,16,2026-03-16,0,0.0,allow
+evt_feee4d7a7484,2026-03-16 17:11:45,u3,manager,team_update,team_portal,yes,12,0,none,10.12.91.29,Unknown,managed_laptop,sess_d117748623,success,17,2026-03-16,0,0.0,allow
+evt_97cab118c8de,2026-03-16 17:17:48,u3,manager,access_approve,finance_report,yes,11,0,none,10.24.166.152,Los Angeles,vpn_session,sess_dc92bcea72,success,17,2026-03-16,0,0.0,allow
+evt_4c1813335c9b,2026-03-16 17:51:36,u4,manager,team_update,internal_docs,yes,10,0,none,10.12.255.250,London,managed_laptop,sess_a0ec87d7e9,success,17,2026-03-16,0,0.0,allow
+evt_7ca7d57afaef,2026-03-16 17:54:29,u5,service_account,api_call,api_gateway,no,1,0,none,172.16.174.239,Unknown,api_client,sess_3b39ca856c,success,17,2026-03-16,1,2.0,allow
+evt_1bd0401d63af,2026-03-16 18:11:37,u2,admin,role_change,iam_policy,yes,5,0,none,10.24.247.179,Unknown,vpn_session,sess_3d40cae192,success,18,2026-03-16,2,2.6,allow
+evt_cd8ad7c375f0,2026-03-16 18:36:04,u4,manager,access_approve,team_portal,yes,14,0,none,10.24.160.33,San Diego,managed_laptop,sess_0afb60eda9,success,18,2026-03-16,0,0.0,allow
+evt_245e8e9c3876,2026-03-16 19:33:43,u6,service_account,token_issue,api_gateway,no,1,0,none,10.24.162.197,Los Angeles,server_instance,sess_57e198fceb,success,19,2026-03-16,2,4.0,step_up
+evt_8d797a0e5475,2026-03-16 21:51:33,u6,service_account,token_issue,system_scheduler,no,2,0,none,10.12.154.124,London,ci_cd_runner,sess_39058277f4,success,21,2026-03-16,1,2.0,allow
+evt_f860af57eb25,2026-03-17 03:20:10,u2,admin,policy_update,sensitive_dataset,no,0,1,burst_behavior,192.168.255.28,Unknown,managed_laptop,sess_1a0c42ffa7,success,3,2026-03-17,6,7.800000000000001,escalate
+evt_0476aa113cf3,2026-03-17 04:03:09,u5,service_account,system_sync,system_scheduler,no,0,0,none,10.24.52.247,Los Angeles,ci_cd_runner,sess_24cdf348bc,success,4,2026-03-17,2,4.0,step_up
+evt_2a895bc65880,2026-03-17 05:28:55,u4,manager,read_report,iam_policy,yes,0,1,fast_approval,10.24.7.205,London,vpn_session,sess_d292c3d318,success,5,2026-03-17,4,4.4,step_up
+evt_e99f471c0e5f,2026-03-17 05:43:54,u6,service_account,api_call,api_gateway,no,1,0,none,172.16.153.101,Unknown,api_client,sess_b466cc1869,success,5,2026-03-17,2,4.0,step_up
+evt_7d7b41e7ab17,2026-03-17 07:08:03,u6,service_account,api_call,backup_service,no,2,0,none,172.16.109.46,Los Angeles,ci_cd_runner,sess_9c42048d50,success,7,2026-03-17,1,2.0,allow
+evt_bcb4b4225484,2026-03-17 09:14:32,u4,manager,team_update,team_portal,no,12,0,none,192.168.180.113,London,vpn_session,sess_7cf68fff0c,success,9,2026-03-17,0,0.0,allow
+evt_9881c0a2fbb4,2026-03-17 09:27:35,u5,service_account,system_sync,api_gateway,no,0,0,none,10.24.109.143,Unknown,api_client,sess_2032ae2169,success,9,2026-03-17,1,2.0,allow
+evt_2377c07f4ad5,2026-03-17 09:56:02,u6,service_account,api_call,backup_service,no,1,0,none,172.20.110.160,New York,api_client,sess_2a56e53eea,success,9,2026-03-17,1,2.0,allow
+evt_986c19714ecd,2026-03-17 10:03:38,u4,manager,access_approve,team_portal,yes,14,0,none,172.16.32.93,London,vpn_session,sess_1413b628c0,success,10,2026-03-17,0,0.0,allow
+evt_eadabc4016fe,2026-03-17 10:14:04,u5,service_account,api_call,backup_service,no,1,0,none,172.16.17.140,San Diego,server_instance,sess_ea826c861e,success,10,2026-03-17,1,2.0,allow
+evt_9011713c9df4,2026-03-17 10:15:30,u2,admin,access_approve,prod_db,yes,10,0,none,10.12.78.73,London,managed_laptop,sess_d750bf1669,success,10,2026-03-17,0,0.0,allow
+evt_27372af169b3,2026-03-17 11:14:43,u4,manager,read_report,team_portal,yes,4,0,none,192.168.172.15,San Diego,managed_laptop,sess_beb3d9eba6,success,11,2026-03-17,0,0.0,allow
+evt_d34f8675cc29,2026-03-17 11:19:40,u4,manager,access_approve,finance_report,no,13,0,none,10.12.31.65,New York,vpn_session,sess_6730aa89ab,success,11,2026-03-17,0,0.0,allow
+evt_478649154d5c,2026-03-17 11:22:01,u4,manager,read_report,internal_docs,yes,11,0,none,172.16.114.196,Austin,vpn_session,sess_de59af93fc,success,11,2026-03-17,0,0.0,allow
+evt_3707321450b7,2026-03-17 11:24:20,u5,service_account,system_sync,api_gateway,no,2,0,none,172.20.230.202,London,server_instance,sess_824af193d9,success,11,2026-03-17,0,0.0,allow
+evt_9b4b2a70cffd,2026-03-17 12:26:17,u6,service_account,system_sync,system_scheduler,no,1,0,none,172.16.0.16,Unknown,ci_cd_runner,sess_8085b1b677,success,12,2026-03-17,1,2.0,allow
+evt_f4f24595382f,2026-03-17 12:43:42,u4,manager,read_report,team_portal,no,10,0,none,10.12.35.193,Unknown,managed_laptop,sess_da5d13ce6b,success,12,2026-03-17,0,0.0,allow
+evt_511870f3c7e2,2026-03-17 12:49:01,u4,manager,read_report,team_portal,yes,5,0,none,192.168.167.164,San Diego,managed_laptop,sess_61035fac13,success,12,2026-03-17,0,0.0,allow
+evt_5b1c6918d3eb,2026-03-17 13:12:51,u2,admin,role_change,prod_db,yes,7,0,none,10.12.53.201,San Diego,managed_laptop,sess_80c0555eae,success,13,2026-03-17,2,2.6,allow
+evt_993fed647c98,2026-03-17 13:24:51,u1,admin,policy_update,iam_policy,yes,11,0,none,10.24.244.161,Unknown,managed_laptop,sess_e15b7e4615,success,13,2026-03-17,4,5.2,step_up
+evt_aab0037c900c,2026-03-17 13:26:14,u6,service_account,system_sync,system_scheduler,no,0,0,none,10.12.132.199,New York,api_client,sess_13f6c1f947,success,13,2026-03-17,1,2.0,allow
+evt_aea52507c665,2026-03-17 13:34:21,u3,manager,access_approve,internal_docs,yes,10,0,none,10.12.179.104,London,vpn_session,sess_c0b812d08b,success,13,2026-03-17,0,0.0,allow
+evt_b59691cc3274,2026-03-17 14:03:36,u4,manager,read_report,internal_docs,yes,4,0,none,192.168.237.44,London,managed_laptop,sess_8c8cfb2c7d,success,14,2026-03-17,0,0.0,allow
+evt_f68af96325bd,2026-03-17 14:06:39,u3,manager,read_report,finance_report,yes,5,0,none,172.16.213.157,London,vpn_session,sess_96453419b8,success,14,2026-03-17,0,0.0,allow
+evt_1a850339a1a3,2026-03-17 14:18:12,u3,manager,access_approve,team_portal,yes,14,0,none,10.24.109.189,New York,managed_laptop,sess_fce2766e35,success,14,2026-03-17,0,0.0,allow
+evt_180317edc2d7,2026-03-17 14:25:23,u3,manager,access_approve,team_portal,yes,9,0,none,192.168.142.25,Los Angeles,vpn_session,sess_ef37b8241a,success,14,2026-03-17,0,0.0,allow
+evt_babebaf1d5b0,2026-03-17 14:27:04,u2,admin,user_create,prod_db,yes,2,0,none,192.168.180.246,San Diego,admin_workstation,sess_4ba0d1d3bc,success,14,2026-03-17,0,0.0,allow
+evt_fc9bb6106fa1,2026-03-17 14:28:55,u4,manager,read_report,team_portal,yes,6,0,none,10.24.38.210,New York,vpn_session,sess_0ae684e70d,success,14,2026-03-17,0,0.0,allow
+evt_e80a6979b374,2026-03-17 14:30:48,u1,admin,policy_update,user_directory,yes,6,0,none,172.20.201.29,San Diego,admin_workstation,sess_3332379163,success,14,2026-03-17,2,2.6,allow
+evt_4b899fb49780,2026-03-17 14:42:07,u4,manager,team_update,finance_report,yes,12,0,none,172.20.106.99,San Diego,managed_laptop,sess_a5f147bb93,success,14,2026-03-17,0,0.0,allow
+evt_89768a0441af,2026-03-17 15:29:46,u1,admin,policy_update,user_directory,yes,8,0,none,10.12.179.221,Los Angeles,admin_workstation,sess_6cdfead3eb,success,15,2026-03-17,2,2.6,allow
+evt_8a404bea6063,2026-03-17 15:29:57,u1,admin,policy_update,user_directory,yes,10,0,none,10.12.254.206,Los Angeles,admin_workstation,sess_6aad08f378,success,15,2026-03-17,2,2.6,allow
+evt_6a6dd6a1fcc3,2026-03-17 15:41:21,u1,admin,user_create,prod_db,yes,10,0,none,10.12.22.151,New York,managed_laptop,sess_be271d60e1,success,15,2026-03-17,0,0.0,allow
+evt_885ffac131aa,2026-03-17 16:02:50,u1,admin,user_create,iam_policy,yes,12,0,none,172.16.192.39,London,admin_workstation,sess_f2e53b9520,success,16,2026-03-17,2,2.6,allow
+evt_d0097b447c80,2026-03-17 16:06:59,u5,service_account,token_issue,system_scheduler,no,1,0,none,172.16.133.223,Austin,ci_cd_runner,sess_a90ccf5541,success,16,2026-03-17,1,2.0,allow
+evt_d37948b79722,2026-03-17 16:19:00,u1,admin,user_create,prod_db,no,7,0,none,10.12.128.206,Los Angeles,vpn_session,sess_9af701f537,success,16,2026-03-17,0,0.0,allow
+evt_6bbec0ebe99e,2026-03-17 16:45:44,u2,admin,access_approve,user_directory,yes,5,0,none,10.12.16.23,London,vpn_session,sess_b61bca4532,success,16,2026-03-17,2,2.6,allow
+evt_defd99d5bb9c,2026-03-17 17:44:53,u5,service_account,system_sync,system_scheduler,no,0,0,none,172.20.130.183,London,api_client,sess_f1a43a3fec,success,17,2026-03-17,1,2.0,allow
+evt_851831f08895,2026-03-17 18:02:33,u2,admin,role_change,prod_db,yes,4,0,none,172.16.148.224,San Diego,vpn_session,sess_0b948ae8f7,success,18,2026-03-17,2,2.6,allow
+evt_392fc635d9b6,2026-03-17 18:22:40,u4,manager,access_approve,internal_docs,yes,9,0,none,10.12.39.19,London,vpn_session,sess_c11982bf4b,success,18,2026-03-17,0,0.0,allow
+evt_7ffbfd8d3fef,2026-03-17 19:28:27,u6,service_account,token_issue,backup_service,no,0,0,none,10.12.150.233,Los Angeles,server_instance,sess_53d68398dd,success,19,2026-03-17,2,4.0,step_up
+evt_62076cafd73b,2026-03-17 20:09:44,u2,admin,role_change,user_directory,yes,3,0,none,172.16.185.236,San Diego,vpn_session,sess_e56d7202fd,success,20,2026-03-17,5,6.5,escalate
+evt_da6557338934,2026-03-17 20:34:38,u1,admin,access_approve,identity_console,yes,5,0,none,172.16.20.215,Unknown,vpn_session,sess_311cdbc95e,success,20,2026-03-17,1,1.3,allow
+evt_11f2f22ad048,2026-03-18 00:10:06,u3,manager,policy_update,sensitive_dataset,no,0,1,high_risk_action,172.16.26.217,Austin,managed_laptop,sess_ac7cce7b8b,success,0,2026-03-18,6,6.6000000000000005,escalate
+evt_2e4694545fd3,2026-03-18 00:57:40,u3,manager,role_change,iam_policy,no,0,1,after_hours_activity,10.12.174.47,San Diego,vpn_session,sess_c983456e3a,success,0,2026-03-18,6,6.6000000000000005,escalate
+evt_ba113ecdd3b4,2026-03-18 01:07:35,u1,admin,token_issue,sensitive_dataset,no,0,1,after_hours_activity,10.24.57.10,Austin,vpn_session,sess_63aa27c220,success,1,2026-03-18,4,5.2,step_up
+evt_2d56e6c67225,2026-03-18 01:47:59,u6,service_account,system_sync,api_gateway,no,0,1,after_hours_activity,172.16.194.11,Unknown,server_instance,sess_c059ca56fc,success,1,2026-03-18,2,4.0,step_up
+evt_1cfc93407657,2026-03-18 02:15:00,u4,manager,read_report,root_account,no,2,1,after_hours_activity,10.12.126.46,New York,vpn_session,sess_877cbbe152,success,2,2026-03-18,3,3.3000000000000003,allow
+evt_ebfb41d3f953,2026-03-18 03:45:23,u6,service_account,api_call,api_gateway,no,1,0,none,10.24.181.32,Los Angeles,ci_cd_runner,sess_7ef35957e6,success,3,2026-03-18,2,4.0,step_up
+evt_2b29293c018a,2026-03-18 05:08:56,u3,manager,role_change,root_account,no,1,1,fast_approval,192.168.230.169,Austin,managed_laptop,sess_a10330ca37,success,5,2026-03-18,6,6.6000000000000005,escalate
+evt_274c885a7cf8,2026-03-18 05:09:09,u5,service_account,token_issue,system_scheduler,no,2,0,none,172.20.11.179,Austin,server_instance,sess_602694bb89,success,5,2026-03-18,1,2.0,allow
+evt_bbc2f4ba89c5,2026-03-18 05:51:12,u5,service_account,system_sync,backup_service,no,1,0,none,10.24.149.111,San Diego,server_instance,sess_90a651187c,success,5,2026-03-18,2,4.0,step_up
+evt_c368ee13b08c,2026-03-18 08:16:23,u2,admin,access_approve,user_directory,yes,11,0,none,10.12.67.209,London,managed_laptop,sess_fd64f6a524,success,8,2026-03-18,2,2.6,allow
+evt_fbd900c42633,2026-03-18 09:45:38,u1,admin,token_issue,iam_policy,yes,2,0,none,10.12.166.179,New York,vpn_session,sess_4ff4f4b67c,success,9,2026-03-18,2,2.6,allow
+evt_127820b34cc2,2026-03-18 09:50:52,u2,admin,policy_update,identity_console,no,8,0,none,172.20.94.54,San Diego,managed_laptop,sess_a6c9078858,success,9,2026-03-18,2,2.6,allow
+evt_c8b880a689aa,2026-03-18 10:03:00,u4,manager,read_report,finance_report,yes,4,0,none,172.20.14.242,London,vpn_session,sess_834345643f,success,10,2026-03-18,0,0.0,allow
+evt_cef043f64d21,2026-03-18 10:53:07,u4,manager,access_approve,internal_docs,no,7,0,none,172.16.199.242,London,managed_laptop,sess_93f4828086,success,10,2026-03-18,0,0.0,allow
+evt_4c0eac41d541,2026-03-18 11:14:02,u4,manager,access_approve,internal_docs,yes,13,0,none,10.24.141.223,New York,vpn_session,sess_e167c3bba0,success,11,2026-03-18,0,0.0,allow
+evt_b6ae7308c8cb,2026-03-18 11:33:51,u4,manager,team_update,finance_report,yes,9,0,none,172.20.197.145,Los Angeles,managed_laptop,sess_37f4b9478b,success,11,2026-03-18,0,0.0,allow
+evt_fafc322bba76,2026-03-18 11:46:59,u4,manager,access_approve,team_portal,yes,12,0,none,10.24.255.23,San Diego,vpn_session,sess_89447af30d,success,11,2026-03-18,0,0.0,allow
+evt_9faac3783e56,2026-03-18 11:49:11,u3,manager,access_approve,team_portal,yes,5,0,none,10.24.37.68,Unknown,vpn_session,sess_605bd79453,success,11,2026-03-18,0,0.0,allow
+evt_775cb54910f9,2026-03-18 12:25:58,u1,admin,access_approve,identity_console,yes,6,0,none,10.12.7.162,Austin,admin_workstation,sess_11f671eb80,success,12,2026-03-18,0,0.0,allow
+evt_40fb28e52371,2026-03-18 12:30:13,u6,service_account,api_call,api_gateway,no,1,0,none,10.24.14.195,Los Angeles,server_instance,sess_f4fce7aa3e,success,12,2026-03-18,1,2.0,allow
+evt_bdf6a67744d0,2026-03-18 13:10:29,u4,manager,access_approve,internal_docs,no,11,0,none,192.168.7.47,Austin,vpn_session,sess_20a1ad4f1e,success,13,2026-03-18,0,0.0,allow
+evt_7adf84453cfa,2026-03-18 14:02:52,u6,service_account,system_sync,system_scheduler,no,0,0,none,10.12.229.251,San Diego,ci_cd_runner,sess_30167fcd8b,success,14,2026-03-18,1,2.0,allow
+evt_693781a5459a,2026-03-18 14:04:16,u2,admin,user_create,prod_db,yes,6,0,none,10.12.37.57,New York,managed_laptop,sess_4d2de5ed8e,success,14,2026-03-18,0,0.0,allow
+evt_ecf9043bdacd,2026-03-18 14:14:55,u2,admin,user_create,iam_policy,yes,8,0,none,172.20.254.78,Austin,admin_workstation,sess_c5162b6d23,success,14,2026-03-18,0,0.0,allow
+evt_7438464ceb71,2026-03-18 14:19:21,u2,admin,role_change,prod_db,yes,5,0,none,10.24.3.124,Austin,managed_laptop,sess_caea3dea37,success,14,2026-03-18,2,2.6,allow
+evt_3862cdc056f3,2026-03-18 14:21:39,u2,admin,policy_update,iam_policy,yes,6,0,none,10.12.138.75,London,managed_laptop,sess_f2e262ec49,success,14,2026-03-18,2,2.6,allow
+evt_e9f5eab4c5d9,2026-03-18 14:44:28,u6,service_account,system_sync,system_scheduler,no,2,0,none,172.16.164.57,San Diego,api_client,sess_22c05674db,success,14,2026-03-18,0,0.0,allow
+evt_1bc01c605cd2,2026-03-18 14:53:39,u2,admin,role_change,identity_console,yes,2,0,none,172.16.137.66,Austin,vpn_session,sess_6bad30cde2,success,14,2026-03-18,2,2.6,allow
+evt_dd57ce97d176,2026-03-18 15:14:25,u4,manager,read_report,team_portal,no,10,0,none,172.20.108.121,San Diego,vpn_session,sess_508d6c5534,success,15,2026-03-18,0,0.0,allow
+evt_5c834bb2ecff,2026-03-18 15:28:22,u2,admin,role_change,iam_policy,no,11,0,none,172.16.47.66,New York,managed_laptop,sess_96087c807a,success,15,2026-03-18,2,2.6,allow
+evt_cea69821e299,2026-03-18 15:41:27,u2,admin,role_change,identity_console,yes,11,0,none,192.168.210.132,Unknown,admin_workstation,sess_7f45013830,success,15,2026-03-18,2,2.6,allow
+evt_6a226b723962,2026-03-18 15:42:03,u5,service_account,token_issue,backup_service,no,0,0,none,172.16.56.65,New York,server_instance,sess_ee37952b3a,success,15,2026-03-18,1,2.0,allow
+evt_198e5d432149,2026-03-18 15:43:56,u2,admin,policy_update,user_directory,yes,5,0,none,172.16.245.228,New York,vpn_session,sess_58485cbdde,success,15,2026-03-18,4,5.2,step_up
+evt_e0d7fa7628ef,2026-03-18 15:51:35,u2,admin,user_create,prod_db,no,8,0,none,10.24.43.177,San Diego,vpn_session,sess_dcb928d52c,success,15,2026-03-18,0,0.0,allow
+evt_53eac02e8b64,2026-03-18 16:05:16,u1,admin,user_create,identity_console,yes,11,0,none,172.16.171.24,Los Angeles,managed_laptop,sess_0d5847741c,success,16,2026-03-18,0,0.0,allow
+evt_186c1c7661e9,2026-03-18 16:32:03,u6,service_account,system_sync,system_scheduler,no,2,0,none,172.20.58.138,San Diego,ci_cd_runner,sess_6c507de6df,success,16,2026-03-18,0,0.0,allow
+evt_6f571c89e9ec,2026-03-18 16:40:01,u2,admin,access_approve,identity_console,yes,11,0,none,192.168.251.40,Unknown,admin_workstation,sess_357183c342,success,16,2026-03-18,0,0.0,allow
+evt_916d992f55b6,2026-03-18 16:56:39,u1,admin,role_change,iam_policy,yes,3,0,none,192.168.97.120,Los Angeles,admin_workstation,sess_3db45cfe74,success,16,2026-03-18,4,5.2,step_up
+evt_86434de5639b,2026-03-18 17:03:49,u3,manager,access_approve,finance_report,yes,5,0,none,192.168.50.13,London,managed_laptop,sess_2c4d5c64b0,success,17,2026-03-18,0,0.0,allow
+evt_5936a7247059,2026-03-18 17:16:53,u6,service_account,system_sync,system_scheduler,no,0,0,none,172.16.17.109,Austin,api_client,sess_20acb8117a,success,17,2026-03-18,1,2.0,allow
+evt_6bd6f922e33e,2026-03-18 17:44:53,u5,service_account,api_call,backup_service,no,0,0,none,172.20.57.22,New York,api_client,sess_e19cd8e8e0,success,17,2026-03-18,1,2.0,allow
+evt_868fbda6e040,2026-03-18 17:59:15,u6,service_account,token_issue,system_scheduler,no,2,0,none,172.20.9.40,London,ci_cd_runner,sess_f6ead8b4c9,success,17,2026-03-18,0,0.0,allow
+evt_15ec77b188bb,2026-03-18 18:33:02,u4,manager,read_report,internal_docs,yes,6,0,none,172.20.9.118,Austin,vpn_session,sess_4e8f4ec0c0,success,18,2026-03-18,0,0.0,allow
+evt_a51f4489a6c4,2026-03-18 20:30:04,u6,service_account,api_call,api_gateway,no,1,0,none,172.20.169.240,San Diego,api_client,sess_5c604f5034,success,20,2026-03-18,2,4.0,step_up
+evt_175b21d76120,2026-03-18 20:33:15,u5,service_account,token_issue,system_scheduler,no,0,0,none,10.24.8.171,London,ci_cd_runner,sess_2f22047b06,success,20,2026-03-18,2,4.0,step_up
+evt_2945a4351e48,2026-03-18 20:39:49,u6,service_account,system_sync,system_scheduler,no,0,0,none,192.168.237.232,Austin,api_client,sess_eee8391060,success,20,2026-03-18,2,4.0,step_up
+evt_9392c95eaaae,2026-03-18 21:35:58,u6,service_account,api_call,system_scheduler,no,2,0,none,192.168.101.48,Austin,ci_cd_runner,sess_66fa458cc3,success,21,2026-03-18,1,2.0,allow
+evt_05b304fd7f56,2026-03-18 21:39:07,u6,service_account,api_call,api_gateway,no,2,0,none,172.20.6.119,San Diego,ci_cd_runner,sess_20eb0e0df3,success,21,2026-03-18,1,2.0,allow
+evt_c9a597ea6c95,2026-03-18 21:46:42,u6,service_account,system_sync,api_gateway,no,2,0,none,10.12.92.228,Los Angeles,api_client,sess_aaaa804a4e,success,21,2026-03-18,1,2.0,allow
+evt_ed6cd4f2da23,2026-03-18 22:26:12,u6,service_account,token_issue,backup_service,no,2,0,none,172.20.226.17,Los Angeles,ci_cd_runner,sess_4aa11bdab6,success,22,2026-03-18,1,2.0,allow
+evt_01522cef04ab,2026-03-18 23:00:00,u2,admin,policy_update,iam_policy,no,2,1,after_hours_activity,172.16.231.44,Austin,admin_workstation,sess_d88daae1a3,success,23,2026-03-18,3,3.9000000000000004,allow
+evt_e174d64b93a2,2026-03-18 23:01:00,u1,admin,policy_update,prod_db,no,1,1,high_risk_action,10.24.23.19,Unknown,vpn_session,sess_f1e3264794,success,23,2026-03-18,4,5.2,step_up
+evt_6f10f20c23d2,2026-03-18 23:02:00,u6,service_account,api_call,backup_service,no,0,1,after_hours_activity,172.16.222.247,New York,api_client,sess_f698fa2748,success,23,2026-03-18,2,4.0,step_up
+evt_736f7d1f62f9,2026-03-18 23:03:00,u2,admin,access_approve,prod_db,no,1,1,burst_behavior,172.16.146.109,London,managed_laptop,sess_abcf36f0c0,success,23,2026-03-18,2,2.6,allow
+evt_2054d4352ff9,2026-03-18 23:04:00,u1,admin,role_change,prod_db,no,2,1,unusual_target,10.24.83.71,London,vpn_session,sess_c95ffac7e4,success,23,2026-03-18,3,3.9000000000000004,allow
+evt_6f30afa5bce3,2026-03-18 23:05:00,u4,manager,read_report,iam_policy,no,0,1,after_hours_activity,172.20.100.173,London,managed_laptop,sess_29e93ebbb0,success,23,2026-03-18,4,4.4,step_up
+evt_1ad770b6ac70,2026-03-18 23:06:00,u2,admin,access_approve,root_account,no,0,1,burst_behavior,172.20.186.79,Unknown,vpn_session,sess_b578e50910,success,23,2026-03-18,4,5.2,step_up
+evt_36c5b265ebd2,2026-03-18 23:07:00,u6,service_account,api_call,identity_console,no,1,1,unusual_target,10.12.95.161,Los Angeles,ci_cd_runner,sess_97da3031da,success,23,2026-03-18,4,8.0,block
+evt_ce507d3343a1,2026-03-18 23:08:00,u3,manager,read_report,sensitive_dataset,no,0,1,fast_approval,192.168.183.213,New York,managed_laptop,sess_7b6eabd36d,success,23,2026-03-18,4,4.4,step_up
+evt_db25c8dfa7ae,2026-03-18 23:09:00,u2,admin,policy_update,sensitive_dataset,no,0,1,burst_behavior,172.20.65.72,San Diego,managed_laptop,sess_7754a3e09c,success,23,2026-03-18,6,7.800000000000001,escalate
+evt_877dc5ba7cb4,2026-03-18 23:11:12,u6,service_account,system_sync,system_scheduler,no,0,0,none,172.20.48.160,New York,api_client,sess_a623b90559,success,23,2026-03-18,2,4.0,step_up
+evt_322254474efb,2026-03-19 00:42:04,u5,service_account,token_issue,system_scheduler,no,2,0,none,10.12.221.184,Austin,ci_cd_runner,sess_1b827a5b10,success,0,2026-03-19,1,2.0,allow
+evt_710ca8c5f123,2026-03-19 00:50:47,u6,service_account,system_sync,backup_service,no,0,0,none,192.168.92.229,Austin,ci_cd_runner,sess_b734bbbf7b,success,0,2026-03-19,2,4.0,step_up
+evt_23135ba3c5f6,2026-03-19 01:11:37,u1,admin,access_approve,prod_db,yes,2,1,burst_behavior,172.20.184.66,Austin,admin_workstation,sess_1816ba34cc,success,1,2026-03-19,1,1.3,allow
+evt_ca7e050645da,2026-03-19 01:25:22,u4,manager,role_change,root_account,no,1,1,high_risk_action,172.20.203.103,London,vpn_session,sess_691132c6bf,success,1,2026-03-19,6,6.6000000000000005,escalate
+evt_0c0eeabcb9c3,2026-03-19 02:33:08,u5,service_account,system_sync,system_scheduler,no,1,0,none,10.12.75.50,Unknown,api_client,sess_c92e3d98dd,success,2,2026-03-19,2,4.0,step_up
+evt_ae1ff68bb123,2026-03-19 03:09:39,u5,service_account,system_sync,api_gateway,no,2,0,none,10.12.10.122,Austin,ci_cd_runner,sess_73070489f6,success,3,2026-03-19,1,2.0,allow
+evt_3f3194cc0b7c,2026-03-19 04:50:56,u5,service_account,token_issue,backup_service,no,1,0,none,10.12.137.139,Los Angeles,api_client,sess_f59065cfc0,success,4,2026-03-19,2,4.0,step_up
+evt_70475ae38e57,2026-03-19 04:56:44,u3,manager,read_report,root_account,no,0,1,fast_approval,172.16.99.37,London,vpn_session,sess_9bb3e85661,success,4,2026-03-19,4,4.4,step_up
+evt_dbcf2ce291e6,2026-03-19 05:43:05,u5,service_account,system_sync,api_gateway,no,1,0,none,10.24.102.123,Unknown,server_instance,sess_206947c5e1,success,5,2026-03-19,2,4.0,step_up
+evt_4ac629ad33a3,2026-03-19 07:12:08,u1,admin,role_change,user_directory,yes,2,0,none,192.168.51.212,Los Angeles,managed_laptop,sess_ca573b5e89,success,7,2026-03-19,3,3.9000000000000004,allow
+evt_190a0116a33e,2026-03-19 08:59:47,u5,service_account,system_sync,api_gateway,no,2,0,none,172.16.235.15,London,server_instance,sess_2274b9b572,success,8,2026-03-19,0,0.0,allow
+evt_d76ccce72911,2026-03-19 09:00:15,u4,manager,team_update,finance_report,yes,15,0,none,172.16.233.205,San Diego,vpn_session,sess_fc1e341def,success,9,2026-03-19,0,0.0,allow
+evt_d9ab6ccdd861,2026-03-19 09:58:59,u1,admin,role_change,prod_db,no,3,0,none,172.16.223.178,Los Angeles,managed_laptop,sess_b615e550a4,success,9,2026-03-19,2,2.6,allow
+evt_f0a874a411f7,2026-03-19 10:02:44,u3,manager,read_report,finance_report,no,7,0,none,192.168.166.180,Unknown,vpn_session,sess_0b5c5ac8ae,success,10,2026-03-19,0,0.0,allow
+evt_e6298031e197,2026-03-19 10:19:59,u4,manager,access_approve,finance_report,no,6,0,none,192.168.135.87,Unknown,managed_laptop,sess_88eb62767c,success,10,2026-03-19,0,0.0,allow
+evt_e9ed43592cff,2026-03-19 10:20:21,u2,admin,token_issue,user_directory,yes,7,0,none,10.24.61.205,London,managed_laptop,sess_1f58c57435,success,10,2026-03-19,2,2.6,allow
+evt_042e7f20dd25,2026-03-19 10:46:14,u3,manager,read_report,internal_docs,no,8,0,none,172.16.24.218,Los Angeles,vpn_session,sess_0df5dab85f,success,10,2026-03-19,0,0.0,allow
+evt_27839900b4f6,2026-03-19 10:59:40,u4,manager,access_approve,team_portal,no,14,0,none,172.20.162.155,Los Angeles,managed_laptop,sess_f3d3925bc2,success,10,2026-03-19,0,0.0,allow
+evt_f31ecb57765a,2026-03-19 11:03:10,u4,manager,team_update,team_portal,yes,10,0,none,192.168.171.25,New York,managed_laptop,sess_c9f5f65faa,success,11,2026-03-19,0,0.0,allow
+evt_6bc389fcc09f,2026-03-19 11:09:10,u2,admin,policy_update,user_directory,yes,11,0,none,172.16.102.187,Unknown,admin_workstation,sess_e828368abe,success,11,2026-03-19,4,5.2,step_up
+evt_793e4bbc6f42,2026-03-19 11:19:52,u3,manager,read_report,team_portal,yes,6,0,none,10.24.176.140,Los Angeles,managed_laptop,sess_b23ebcaad4,success,11,2026-03-19,0,0.0,allow
+evt_b80f52d43d2f,2026-03-19 11:31:52,u5,service_account,token_issue,api_gateway,no,1,0,none,10.24.81.54,New York,ci_cd_runner,sess_8b78171a91,success,11,2026-03-19,1,2.0,allow
+evt_42c5b066d952,2026-03-19 11:45:45,u3,manager,team_update,finance_report,yes,10,0,none,192.168.149.220,San Diego,vpn_session,sess_abbd2e3835,success,11,2026-03-19,0,0.0,allow
+evt_d7a279967068,2026-03-19 12:05:32,u3,manager,access_approve,internal_docs,yes,4,0,none,10.12.54.230,Los Angeles,vpn_session,sess_a9d7c47bfa,success,12,2026-03-19,0,0.0,allow
+evt_01f79f10496b,2026-03-19 12:10:45,u2,admin,policy_update,user_directory,yes,3,0,none,172.20.224.199,Unknown,admin_workstation,sess_93c219e546,success,12,2026-03-19,4,5.2,step_up
+evt_9cf817d1b864,2026-03-19 13:09:29,u3,manager,read_report,finance_report,yes,13,0,none,172.20.87.122,Unknown,managed_laptop,sess_b13dd6a96f,success,13,2026-03-19,0,0.0,allow
+evt_562448dd665b,2026-03-19 13:17:09,u4,manager,access_approve,finance_report,no,12,0,none,192.168.30.209,Los Angeles,managed_laptop,sess_ef0a955f9f,success,13,2026-03-19,0,0.0,allow
+evt_072a3f42ee96,2026-03-19 13:21:52,u5,service_account,system_sync,system_scheduler,no,2,0,none,192.168.140.48,London,api_client,sess_b7bd7e1c78,success,13,2026-03-19,0,0.0,allow
+evt_5896cee87ffc,2026-03-19 13:53:23,u3,manager,team_update,finance_report,yes,13,0,none,10.24.211.15,San Diego,vpn_session,sess_c180d3eafd,success,13,2026-03-19,0,0.0,allow
+evt_8c9131523fb9,2026-03-19 14:04:34,u4,manager,team_update,team_portal,yes,3,0,none,10.12.97.65,Austin,vpn_session,sess_dbcf84821e,success,14,2026-03-19,0,0.0,allow
+evt_21168697e366,2026-03-19 14:20:54,u3,manager,team_update,internal_docs,no,13,0,none,172.20.191.244,Austin,managed_laptop,sess_13c2b725e3,success,14,2026-03-19,0,0.0,allow
+evt_fcd4c08ffffb,2026-03-19 15:37:30,u2,admin,role_change,iam_policy,yes,8,0,none,172.16.244.206,New York,admin_workstation,sess_afa709894d,success,15,2026-03-19,2,2.6,allow
+evt_252148ed9e8a,2026-03-19 15:40:13,u2,admin,token_issue,prod_db,yes,6,0,none,10.24.138.161,London,admin_workstation,sess_f9e1100b35,success,15,2026-03-19,0,0.0,allow
+evt_c4d60c0510b6,2026-03-19 15:42:26,u4,manager,access_approve,team_portal,yes,13,0,none,192.168.208.230,New York,vpn_session,sess_768a8eeb3f,success,15,2026-03-19,0,0.0,allow
+evt_5905f584249b,2026-03-19 15:42:55,u1,admin,policy_update,iam_policy,yes,9,0,none,172.20.210.14,Unknown,vpn_session,sess_0184921bee,success,15,2026-03-19,4,5.2,step_up
+evt_65c104d97b30,2026-03-19 15:44:18,u3,manager,read_report,team_portal,no,12,0,none,172.16.213.71,New York,managed_laptop,sess_9ff4326f70,success,15,2026-03-19,0,0.0,allow
+evt_4a751e44d363,2026-03-19 15:48:37,u4,manager,access_approve,internal_docs,yes,10,0,none,172.16.221.16,Los Angeles,vpn_session,sess_57ac6d26d7,success,15,2026-03-19,0,0.0,allow
+evt_d003e58dd963,2026-03-19 16:10:09,u1,admin,token_issue,user_directory,yes,8,0,none,172.20.235.14,Los Angeles,managed_laptop,sess_7a92040403,success,16,2026-03-19,0,0.0,allow
+evt_ffc14bd362f5,2026-03-19 16:21:19,u5,service_account,api_call,system_scheduler,no,0,0,none,172.16.124.16,New York,api_client,sess_bffbea77ff,success,16,2026-03-19,1,2.0,allow
+evt_de33baed9094,2026-03-19 16:27:59,u2,admin,user_create,iam_policy,yes,6,0,none,172.20.164.187,Los Angeles,vpn_session,sess_771210c899,success,16,2026-03-19,0,0.0,allow
+evt_4dd0d91f2195,2026-03-19 16:54:26,u1,admin,policy_update,user_directory,yes,11,0,none,10.12.46.145,New York,vpn_session,sess_1248c5af0c,success,16,2026-03-19,2,2.6,allow
+evt_66711e02365a,2026-03-19 17:28:56,u3,manager,read_report,team_portal,yes,4,0,none,10.12.227.15,Los Angeles,vpn_session,sess_6c412e3176,success,17,2026-03-19,0,0.0,allow
+evt_670a1781f852,2026-03-19 17:36:42,u5,service_account,api_call,backup_service,no,0,0,none,10.24.51.19,Unknown,server_instance,sess_fcf60b12dd,success,17,2026-03-19,1,2.0,allow
+evt_1e8e2a755ead,2026-03-19 17:47:35,u4,manager,access_approve,finance_report,no,12,0,none,10.12.248.67,Los Angeles,managed_laptop,sess_873096b61f,success,17,2026-03-19,0,0.0,allow
+evt_9de6d386c6bb,2026-03-19 17:58:51,u4,manager,access_approve,internal_docs,yes,14,0,none,10.24.84.101,Unknown,managed_laptop,sess_d7ac08cd49,success,17,2026-03-19,0,0.0,allow
+evt_b64e8207774f,2026-03-19 18:09:43,u1,admin,policy_update,identity_console,yes,10,0,none,10.24.86.23,London,admin_workstation,sess_ed0660acd4,success,18,2026-03-19,2,2.6,allow
+evt_b58e0ab8fcd1,2026-03-19 18:27:27,u3,manager,team_update,finance_report,yes,13,0,none,172.20.209.125,San Diego,vpn_session,sess_a2a3db1775,success,18,2026-03-19,0,0.0,allow
+evt_3d210a6df449,2026-03-19 18:32:54,u2,admin,role_change,iam_policy,yes,8,0,none,10.12.10.169,London,admin_workstation,sess_d2ca4d8e3a,success,18,2026-03-19,2,2.6,allow
+evt_8722f14f5f98,2026-03-19 19:16:47,u5,service_account,token_issue,api_gateway,no,1,0,none,172.20.158.199,San Diego,ci_cd_runner,sess_9681127cac,success,19,2026-03-19,2,4.0,step_up
+evt_08e69994369c,2026-03-19 19:55:20,u1,admin,token_issue,user_directory,yes,2,0,none,192.168.206.189,Austin,managed_laptop,sess_9abf45c609,success,19,2026-03-19,1,1.3,allow
+evt_c41bed33a537,2026-03-19 20:15:41,u1,admin,token_issue,iam_policy,yes,2,0,none,172.16.129.211,Unknown,managed_laptop,sess_157aba1826,success,20,2026-03-19,3,3.9000000000000004,allow
+evt_20e3108c3896,2026-03-19 22:01:50,u5,service_account,token_issue,backup_service,no,0,0,none,192.168.130.87,Unknown,api_client,sess_7190a30280,success,22,2026-03-19,2,4.0,step_up
+evt_b32b25767278,2026-03-20 02:56:12,u5,service_account,system_sync,system_scheduler,no,2,0,none,192.168.216.29,New York,server_instance,sess_ac459c7397,success,2,2026-03-20,1,2.0,allow
+evt_15c0097eb487,2026-03-20 03:03:05,u5,service_account,system_sync,system_scheduler,no,2,0,none,192.168.191.36,San Diego,api_client,sess_303ff9a038,success,3,2026-03-20,1,2.0,allow
+evt_50618d6fbe4b,2026-03-20 05:55:16,u4,manager,role_change,sensitive_dataset,yes,0,1,high_risk_action,172.16.61.123,Unknown,vpn_session,sess_89c01043e2,success,5,2026-03-20,6,6.6000000000000005,escalate
+evt_1a4b706e64d6,2026-03-20 08:05:33,u1,admin,access_approve,prod_db,no,2,0,none,192.168.3.89,London,vpn_session,sess_d503dda552,success,8,2026-03-20,0,0.0,allow
+evt_0e26eadeecf6,2026-03-20 08:51:02,u3,manager,team_update,finance_report,no,5,0,none,192.168.26.225,Los Angeles,vpn_session,sess_00386b6f27,success,8,2026-03-20,0,0.0,allow
+evt_4806a60c0d3b,2026-03-20 09:09:06,u2,admin,policy_update,iam_policy,no,12,0,none,10.24.218.208,London,admin_workstation,sess_1e7e8003d6,success,9,2026-03-20,2,2.6,allow
+evt_33cfb87af291,2026-03-20 09:20:41,u6,service_account,system_sync,backup_service,no,1,0,none,192.168.238.41,New York,server_instance,sess_5b77d0a185,success,9,2026-03-20,1,2.0,allow
+evt_9666d6803b7e,2026-03-20 09:42:27,u3,manager,team_update,finance_report,yes,15,0,none,172.20.2.213,New York,vpn_session,sess_8fc181a38c,success,9,2026-03-20,0,0.0,allow
+evt_a33dd3f57914,2026-03-20 09:44:22,u3,manager,read_report,internal_docs,yes,13,0,none,10.12.48.83,Austin,managed_laptop,sess_a54694e229,success,9,2026-03-20,0,0.0,allow
+evt_4c702d63d173,2026-03-20 10:19:08,u3,manager,team_update,team_portal,no,12,0,none,172.20.41.37,Los Angeles,managed_laptop,sess_9f0a990aff,success,10,2026-03-20,0,0.0,allow
+evt_42d123540214,2026-03-20 10:27:41,u5,service_account,system_sync,api_gateway,no,0,0,none,172.16.160.89,Los Angeles,ci_cd_runner,sess_8a397ec4c2,success,10,2026-03-20,1,2.0,allow
+evt_f03f4e7893b9,2026-03-20 10:27:44,u3,manager,read_report,team_portal,yes,10,0,none,172.16.116.173,New York,managed_laptop,sess_95c2ee97e0,success,10,2026-03-20,0,0.0,allow
+evt_9d467e1afd81,2026-03-20 10:30:33,u2,admin,access_approve,prod_db,yes,2,0,none,192.168.223.155,San Diego,admin_workstation,sess_b38ce783d3,success,10,2026-03-20,0,0.0,allow
+evt_68f0ee06a246,2026-03-20 11:15:04,u4,manager,team_update,team_portal,no,14,0,none,10.12.42.150,San Diego,vpn_session,sess_f0fbf35b69,success,11,2026-03-20,0,0.0,allow
+evt_e5f6fe9ae9a0,2026-03-20 11:24:02,u5,service_account,token_issue,backup_service,no,2,0,none,10.24.42.62,Austin,ci_cd_runner,sess_053267fe12,success,11,2026-03-20,0,0.0,allow
+evt_9bbe152ecb3b,2026-03-20 11:26:30,u4,manager,read_report,internal_docs,yes,14,0,none,10.24.32.159,Unknown,vpn_session,sess_d10ce4d1cb,success,11,2026-03-20,0,0.0,allow
+evt_fd36d02766a0,2026-03-20 11:35:16,u4,manager,access_approve,internal_docs,no,9,0,none,172.20.160.97,London,managed_laptop,sess_897e2f83ed,success,11,2026-03-20,0,0.0,allow
+evt_1d9297ccdb53,2026-03-20 11:40:21,u6,service_account,token_issue,backup_service,no,1,0,none,10.24.202.244,London,ci_cd_runner,sess_c231a3e722,success,11,2026-03-20,1,2.0,allow
+evt_9811719c8f3b,2026-03-20 11:57:20,u2,admin,policy_update,user_directory,yes,2,0,none,10.12.118.96,Los Angeles,managed_laptop,sess_2ce3b48987,success,11,2026-03-20,4,5.2,step_up
+evt_bff31126bf9d,2026-03-20 11:59:49,u5,service_account,api_call,backup_service,no,2,0,none,192.168.154.81,Austin,ci_cd_runner,sess_65cbbfc830,success,11,2026-03-20,0,0.0,allow
+evt_399cbf833b34,2026-03-20 12:03:03,u1,admin,access_approve,user_directory,no,11,0,none,10.12.115.215,San Diego,vpn_session,sess_31544bd90b,success,12,2026-03-20,0,0.0,allow
+evt_c5e5370a2b38,2026-03-20 12:03:55,u5,service_account,api_call,backup_service,no,2,0,none,172.20.8.221,San Diego,server_instance,sess_5a7a385c15,success,12,2026-03-20,0,0.0,allow
+evt_80086c1af145,2026-03-20 12:05:57,u3,manager,team_update,finance_report,no,10,0,none,172.20.246.79,Austin,vpn_session,sess_7796720349,success,12,2026-03-20,0,0.0,allow
+evt_12aa464b3fe9,2026-03-20 12:15:49,u5,service_account,token_issue,api_gateway,no,1,0,none,10.12.66.184,New York,api_client,sess_68ae00bebd,success,12,2026-03-20,1,2.0,allow
+evt_2140f0c2a9f3,2026-03-20 12:15:59,u3,manager,access_approve,team_portal,yes,7,0,none,10.12.78.227,Austin,managed_laptop,sess_143f6d7be6,success,12,2026-03-20,0,0.0,allow
+evt_4daedd307307,2026-03-20 12:16:44,u6,service_account,api_call,system_scheduler,no,2,0,none,172.16.186.14,San Diego,server_instance,sess_6018e818d2,success,12,2026-03-20,0,0.0,allow
+evt_915855332a87,2026-03-20 12:21:02,u6,service_account,system_sync,backup_service,no,2,0,none,10.12.192.226,New York,server_instance,sess_6edb8a8a5b,success,12,2026-03-20,0,0.0,allow
+evt_e022652bb665,2026-03-20 12:49:25,u1,admin,token_issue,user_directory,yes,4,0,none,172.20.170.1,Los Angeles,admin_workstation,sess_acbdce9e34,success,12,2026-03-20,0,0.0,allow
+evt_af92c66a0628,2026-03-20 13:11:11,u1,admin,role_change,identity_console,yes,11,0,none,172.16.70.220,London,admin_workstation,sess_8e244ce0d3,success,13,2026-03-20,2,2.6,allow
+evt_83652b77effb,2026-03-20 14:07:09,u4,manager,read_report,internal_docs,yes,4,0,none,10.12.179.137,Unknown,managed_laptop,sess_2279797bcb,success,14,2026-03-20,0,0.0,allow
+evt_183f41fb0ee0,2026-03-20 14:16:18,u1,admin,token_issue,identity_console,yes,5,0,none,172.16.84.98,Austin,admin_workstation,sess_5fbcd34b90,success,14,2026-03-20,0,0.0,allow
+evt_b9d2e1779beb,2026-03-20 14:30:02,u3,manager,access_approve,finance_report,yes,5,0,none,192.168.149.183,Austin,vpn_session,sess_3933659b0a,success,14,2026-03-20,0,0.0,allow
+evt_c5afb514a468,2026-03-20 14:34:56,u3,manager,read_report,finance_report,yes,5,0,none,172.16.41.201,London,vpn_session,sess_b00330fdcf,success,14,2026-03-20,0,0.0,allow
+evt_e4f28aa8f97e,2026-03-20 14:47:45,u1,admin,access_approve,identity_console,yes,12,0,none,172.16.197.120,New York,vpn_session,sess_a81b012b3f,success,14,2026-03-20,0,0.0,allow
+evt_406a04bda51f,2026-03-20 14:54:04,u2,admin,role_change,iam_policy,no,10,0,none,172.20.126.216,San Diego,admin_workstation,sess_6e4de465e0,success,14,2026-03-20,2,2.6,allow
+evt_217014714ca2,2026-03-20 14:59:19,u4,manager,access_approve,team_portal,yes,9,0,none,192.168.68.140,Unknown,managed_laptop,sess_3a1becb659,success,14,2026-03-20,0,0.0,allow
+evt_c70db942216a,2026-03-20 15:01:49,u1,admin,user_create,prod_db,yes,5,0,none,172.16.3.123,Austin,vpn_session,sess_c0f2e84d5b,success,15,2026-03-20,0,0.0,allow
+evt_446b65b3a5f1,2026-03-20 15:13:18,u3,manager,access_approve,internal_docs,yes,13,0,none,10.12.86.40,New York,managed_laptop,sess_0a3dd4c085,success,15,2026-03-20,0,0.0,allow
+evt_7a8f453b6f4b,2026-03-20 15:33:49,u2,admin,token_issue,iam_policy,no,9,0,none,10.12.200.242,London,managed_laptop,sess_d9625bafce,success,15,2026-03-20,0,0.0,allow
+evt_50667db5bf46,2026-03-20 15:37:58,u3,manager,access_approve,finance_report,yes,14,0,none,10.24.29.184,Los Angeles,vpn_session,sess_e67f0850b8,success,15,2026-03-20,0,0.0,allow
+evt_6eb60ca5dee0,2026-03-20 15:39:12,u1,admin,access_approve,user_directory,yes,9,0,none,172.16.223.146,Austin,managed_laptop,sess_643cfe79a0,success,15,2026-03-20,0,0.0,allow
+evt_0cadc37ec03e,2026-03-20 16:02:58,u1,admin,access_approve,user_directory,yes,11,0,none,192.168.255.102,Austin,admin_workstation,sess_56cba98fa6,success,16,2026-03-20,0,0.0,allow
+evt_f736ecabdff2,2026-03-20 16:15:12,u6,service_account,system_sync,api_gateway,no,1,0,none,172.16.59.142,London,api_client,sess_99717c259a,success,16,2026-03-20,1,2.0,allow
+evt_d8c96f440982,2026-03-20 16:50:13,u2,admin,policy_update,prod_db,no,6,0,none,192.168.149.102,London,managed_laptop,sess_fc950ff187,success,16,2026-03-20,2,2.6,allow
+evt_19e663bc35dc,2026-03-20 16:57:29,u5,service_account,token_issue,system_scheduler,no,2,0,none,10.12.64.25,Los Angeles,ci_cd_runner,sess_83ceef15ce,success,16,2026-03-20,0,0.0,allow
+evt_59e4b6a63370,2026-03-20 18:11:53,u4,manager,read_report,finance_report,yes,11,0,none,10.24.244.142,New York,vpn_session,sess_d727e2fba7,success,18,2026-03-20,0,0.0,allow
+evt_6831cc2d2b18,2026-03-20 18:45:01,u3,manager,team_update,internal_docs,yes,15,0,none,10.12.111.60,New York,managed_laptop,sess_e735fac56d,success,18,2026-03-20,0,0.0,allow
+evt_60fa3daf2395,2026-03-20 19:08:06,u6,service_account,token_issue,backup_service,no,0,0,none,172.20.95.124,Unknown,api_client,sess_3efaf298aa,success,19,2026-03-20,2,4.0,step_up
+evt_b14f9da0af51,2026-03-20 20:13:48,u5,service_account,token_issue,api_gateway,no,2,0,none,172.16.160.101,Los Angeles,ci_cd_runner,sess_68c523709a,success,20,2026-03-20,1,2.0,allow
+evt_5294203ef413,2026-03-21 00:17:37,u4,manager,role_change,root_account,no,0,1,high_risk_action,192.168.162.75,New York,managed_laptop,sess_f931b2d501,success,0,2026-03-21,6,6.6000000000000005,escalate
+evt_56bf0bd604af,2026-03-21 03:30:04,u5,service_account,api_call,backup_service,no,2,0,none,172.20.177.118,New York,api_client,sess_a1d6036e55,success,3,2026-03-21,1,2.0,allow
+evt_d68f50d98bb2,2026-03-21 06:34:22,u5,service_account,api_call,backup_service,no,2,0,none,172.16.72.213,Los Angeles,server_instance,sess_7345f36ad9,success,6,2026-03-21,1,2.0,allow
+evt_513059a70006,2026-03-21 07:12:23,u6,service_account,system_sync,backup_service,no,1,0,none,172.16.104.238,Austin,server_instance,sess_6e38013be7,success,7,2026-03-21,2,4.0,step_up
+evt_5b2f4fb6cc1a,2026-03-21 09:09:44,u4,manager,read_report,internal_docs,yes,3,0,none,172.20.103.1,New York,vpn_session,sess_15cb4321bf,success,9,2026-03-21,0,0.0,allow
+evt_71b0554aea03,2026-03-21 09:18:02,u2,admin,user_create,iam_policy,yes,6,0,none,10.12.29.243,Unknown,admin_workstation,sess_d1e4fcbfda,success,9,2026-03-21,0,0.0,allow
+evt_488f8b3dcb51,2026-03-21 09:42:26,u5,service_account,system_sync,system_scheduler,no,2,0,none,172.20.168.87,Austin,api_client,sess_6d6175daa1,success,9,2026-03-21,0,0.0,allow
+evt_8a1df5332bcc,2026-03-21 10:09:10,u4,manager,read_report,team_portal,yes,12,0,none,172.16.254.71,London,vpn_session,sess_4a76972b5a,success,10,2026-03-21,0,0.0,allow
+evt_fd61f831b62e,2026-03-21 10:32:51,u4,manager,team_update,internal_docs,no,9,0,none,192.168.236.227,Los Angeles,managed_laptop,sess_eb841ca6cf,success,10,2026-03-21,0,0.0,allow
+evt_8a204568bb8d,2026-03-21 10:45:51,u1,admin,user_create,prod_db,no,8,0,none,172.16.168.59,Los Angeles,vpn_session,sess_89a99a60eb,success,10,2026-03-21,0,0.0,allow
+evt_98e78de1ce40,2026-03-21 10:49:16,u4,manager,access_approve,finance_report,yes,3,0,none,10.12.70.23,London,managed_laptop,sess_40b5ede762,success,10,2026-03-21,0,0.0,allow
+evt_fa0b65aa6901,2026-03-21 11:11:18,u1,admin,access_approve,identity_console,no,9,0,none,10.12.154.233,Los Angeles,vpn_session,sess_a570518db5,success,11,2026-03-21,0,0.0,allow
+evt_2c36f3fa1b82,2026-03-21 11:13:22,u1,admin,role_change,user_directory,no,4,0,none,10.12.98.141,Los Angeles,managed_laptop,sess_6799afb8c1,success,11,2026-03-21,2,2.6,allow
+evt_23242a8a0e6f,2026-03-21 11:34:19,u6,service_account,token_issue,system_scheduler,no,0,0,none,10.24.216.158,Austin,ci_cd_runner,sess_900fec2cc1,success,11,2026-03-21,1,2.0,allow
+evt_ee499b2abac4,2026-03-21 11:35:42,u5,service_account,system_sync,system_scheduler,no,2,0,none,172.16.2.67,New York,ci_cd_runner,sess_4d1be80420,success,11,2026-03-21,0,0.0,allow
+evt_20e69770c769,2026-03-21 11:48:00,u3,manager,read_report,finance_report,yes,12,0,none,10.12.39.177,New York,vpn_session,sess_908863a0ac,success,11,2026-03-21,0,0.0,allow
+evt_77e4b1095115,2026-03-21 11:52:11,u4,manager,team_update,team_portal,no,9,0,none,172.20.59.25,Unknown,managed_laptop,sess_72c524db8e,success,11,2026-03-21,0,0.0,allow
+evt_c1d6323a9d0c,2026-03-21 11:58:46,u6,service_account,token_issue,backup_service,no,2,0,none,10.12.152.136,New York,ci_cd_runner,sess_d97ec38522,success,11,2026-03-21,0,0.0,allow
+evt_a4a86838beb3,2026-03-21 12:14:46,u4,manager,read_report,internal_docs,no,8,0,none,172.16.143.192,Austin,managed_laptop,sess_1ade6c23d6,success,12,2026-03-21,0,0.0,allow
+evt_ced895ae3d44,2026-03-21 12:49:06,u1,admin,role_change,user_directory,yes,7,0,none,172.16.252.224,Los Angeles,admin_workstation,sess_c0a32499e3,success,12,2026-03-21,2,2.6,allow
+evt_7c7662ccfa47,2026-03-21 13:05:30,u1,admin,user_create,user_directory,yes,9,0,none,172.20.91.221,San Diego,managed_laptop,sess_81c0439666,success,13,2026-03-21,0,0.0,allow
+evt_c9028977a2ea,2026-03-21 13:29:36,u4,manager,access_approve,team_portal,no,15,0,none,10.12.65.127,Austin,vpn_session,sess_b8b7fb3205,success,13,2026-03-21,0,0.0,allow
+evt_6683fb370173,2026-03-21 13:40:11,u4,manager,access_approve,internal_docs,yes,15,0,none,10.12.208.56,London,managed_laptop,sess_9a4d4ff3a2,success,13,2026-03-21,0,0.0,allow
+evt_693b76da611b,2026-03-21 13:45:17,u6,service_account,token_issue,backup_service,no,2,0,none,10.24.201.130,New York,ci_cd_runner,sess_033710dbde,success,13,2026-03-21,0,0.0,allow
+evt_3d2220771f26,2026-03-21 13:52:17,u4,manager,read_report,internal_docs,no,12,0,none,10.24.13.216,Unknown,managed_laptop,sess_ceaa0a784b,success,13,2026-03-21,0,0.0,allow
+evt_90d2cd32ac0d,2026-03-21 14:26:51,u2,admin,token_issue,iam_policy,yes,7,0,none,10.12.70.19,Los Angeles,managed_laptop,sess_2ee7348b69,success,14,2026-03-21,0,0.0,allow
+evt_49b6d9739d65,2026-03-21 14:53:48,u3,manager,read_report,team_portal,yes,4,0,none,192.168.225.61,Austin,vpn_session,sess_1d0b9f1f35,success,14,2026-03-21,0,0.0,allow
+evt_b04258544c63,2026-03-21 14:55:52,u4,manager,team_update,team_portal,yes,3,0,none,10.24.91.138,Unknown,vpn_session,sess_a896d3202f,success,14,2026-03-21,0,0.0,allow
+evt_4b4f82c7517f,2026-03-21 14:58:59,u1,admin,access_approve,identity_console,yes,9,0,none,172.16.204.127,San Diego,managed_laptop,sess_fc2ffbcf88,success,14,2026-03-21,0,0.0,allow
+evt_cb508ff83029,2026-03-21 15:12:23,u5,service_account,token_issue,backup_service,no,0,0,none,172.20.98.77,Austin,server_instance,sess_2ecbc9b463,success,15,2026-03-21,1,2.0,allow
+evt_64e67e5071d9,2026-03-21 15:27:49,u3,manager,access_approve,finance_report,yes,6,0,none,172.20.149.77,Austin,managed_laptop,sess_4ad8beddd2,success,15,2026-03-21,0,0.0,allow
+evt_09f8c0633a61,2026-03-21 15:32:28,u6,service_account,token_issue,api_gateway,no,0,0,none,10.12.39.240,San Diego,ci_cd_runner,sess_5a0f196c78,success,15,2026-03-21,1,2.0,allow
+evt_6c3f4b6cf282,2026-03-21 16:41:57,u2,admin,role_change,identity_console,yes,7,0,none,10.24.97.59,Austin,vpn_session,sess_d31f08e279,success,16,2026-03-21,2,2.6,allow
+evt_6d30485a1f10,2026-03-21 16:58:23,u2,admin,policy_update,prod_db,yes,6,0,none,192.168.208.59,New York,managed_laptop,sess_dd0a0a7803,success,16,2026-03-21,2,2.6,allow
+evt_27dee1ad4404,2026-03-21 18:12:27,u2,admin,user_create,prod_db,yes,9,0,none,10.12.89.72,San Diego,admin_workstation,sess_a4559b2432,success,18,2026-03-21,0,0.0,allow
+evt_1e7838891123,2026-03-21 19:56:40,u6,service_account,token_issue,api_gateway,no,0,0,none,172.20.168.96,London,server_instance,sess_f227cd62c4,success,19,2026-03-21,2,4.0,step_up
+evt_c34b59d46864,2026-03-21 19:58:33,u2,admin,role_change,iam_policy,yes,2,0,none,172.20.210.169,San Diego,admin_workstation,sess_897281323a,success,19,2026-03-21,3,3.9000000000000004,allow
+evt_116179ff04e9,2026-03-21 20:07:00,u5,service_account,token_issue,api_gateway,no,1,0,none,172.16.35.196,San Diego,server_instance,sess_09830c3fa9,success,20,2026-03-21,2,4.0,step_up
+evt_740fa29ecdf1,2026-03-21 21:47:08,u6,service_account,api_call,system_scheduler,no,0,0,none,172.16.114.167,Austin,server_instance,sess_94c47a105c,success,21,2026-03-21,2,4.0,step_up
+evt_c5e25f486f12,2026-03-21 23:19:35,u6,service_account,api_call,identity_console,no,0,1,burst_behavior,192.168.148.100,New York,ci_cd_runner,sess_5cc4ffdf35,success,23,2026-03-21,4,8.0,block

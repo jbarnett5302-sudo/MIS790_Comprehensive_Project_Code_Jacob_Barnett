@@ -1,0 +1,15 @@
+Value,False Positive Count,Breakdown Type
+admin,27,Role
+service_account,58,Role
+api_call,16,Action
+policy_update,16,Action
+role_change,11,Action
+system_sync,22,Action
+token_issue,20,Action
+api_gateway,19,Target
+backup_service,14,Target
+iam_policy,16,Target
+system_scheduler,25,Target
+user_directory,11,Target
+escalate,4,Decision
+step_up,81,Decision
